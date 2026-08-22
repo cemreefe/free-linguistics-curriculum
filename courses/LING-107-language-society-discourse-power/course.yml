@@ -1,0 +1,216 @@
+schema_version: 1
+course_id: LING-107
+course_title: "Language in Society: Discourse and Power"
+status: source-faithful-scaffold
+
+framework:
+  fheq_level: 4
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_units_reference: 4
+  source_unit_policy_hours: 120
+  source_scheduled_class_hours_observed: 34.83
+  workload_gap_hours: 30
+  workload_status: source-volume-below-local-target-and-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+  decision_status: comparison-courses-support-an-introductory-linguistics-prerequisite-but-local-level-and-scope-require-review
+
+primary_source:
+  institution: Stanford University
+  department: Linguistics
+  course_code: LINGUIST 150
+  course_title: Language in Society
+  instructor_names:
+    - Annette D'Onofrio
+  term: Spring 2016
+  source_url: https://web.stanford.edu/class/linguist150/
+  syllabus_url: https://web.stanford.edu/class/linguist150/syllabus.html
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified; course pages state copyright Stanford University 2016
+
+current_catalogue_source:
+  institution: Stanford University
+  course_code: LINGUIST 150
+  course_title: Language and Society
+  term: 2026-27 bulletin
+  source_url: https://bulletin.stanford.edu/courses/1207101
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: current scope, three-to-four-unit value, degree use, difference-and-power designation, and progression evidence
+
+comparison_sources:
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LINGUIS 150A
+    course_title: Concepts, Theories, and Methodologies of Sociolinguistics
+    instructor_names: []
+    term: current undergraduate catalogue
+    source_url: https://undergraduate.catalog.berkeley.edu/courses/1627331
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: copyright UC Regents; no open reuse licence identified
+  - institution: University of Southampton
+    department: Languages, Cultures and Linguistics
+    course_code: LING2012
+    course_title: "Language, Power and Institutions: how linguistic practices can shape our lives"
+    instructor_names:
+      - Michael Kranert
+    term: 2026-27
+    source_url: https://cdn.southampton.ac.uk/courses/2026-27/modules/ling2012
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: copyright University of Southampton; no open reuse licence identified
+
+supplemental_open_sources:
+  - title: Essentials of Linguistics, second edition - Chapter 2, Language, Power, and Privilege
+    authors:
+      - Catherine Anderson
+      - Bronwyn Bjorkman
+      - Derek Denis
+      - Julianne Doner
+      - Margaret Grant
+      - Nathan Sanders
+      - Ai Taniguchi
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/chapter-2-language-power-and-privilege/
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    role: open introductory material on identity, prescription, privilege, discrimination, institutional power, and language policy
+  - title: Essentials of Linguistics, second edition - Chapter 9, Reclaiming Indigenous Languages
+    authors:
+      - Catherine Anderson
+      - Bronwyn Bjorkman
+      - Derek Denis
+      - Julianne Doner
+      - Margaret Grant
+      - Nathan Sanders
+      - Ai Taniguchi
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/chapter-9-reclaiming-indigenous-languages/
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    role: open first-person and scholarly material on reclamation, reconciliation, teaching, and community responsibility
+  - title: Essentials of Linguistics, second edition - Chapter 10, Language Variation and Change
+    authors:
+      - Catherine Anderson
+      - Bronwyn Bjorkman
+      - Derek Denis
+      - Julianne Doner
+      - Margaret Grant
+      - Nathan Sanders
+      - Ai Taniguchi
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/chapter-10-language-variation-and-change/
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    role: open variationist concepts, methods, quantitative interpretation, social correlations, social meaning, exercises, and stated outcomes
+
+workload_policy_source:
+  institution: Stanford University
+  title: Unit of Credit
+  source_url: https://bulletin.stanford.edu/academic-polices/courses/unit-of-credit
+  retrieved_on: 2026-08-22
+  evidence: each unit represents approximately three hours of work per week and one additional unit represents about 30 hours per quarter
+
+local_use:
+  status: reference-spine-with-open-supplements
+  changes:
+    - Preserved the Stanford ten-week topic and assessment order without turning comparison topics into local teaching content.
+    - Used the four-unit Stanford route because it includes the final research paper and is the most demanding documented version.
+    - Treated the peer questionnaire as historical assessment evidence only because no local ethics approval, consent process, secure data system, or responsible investigator exists.
+    - Recorded public-recording analysis as blocked pending media-rights, privacy, provenance, accessibility, and research-ethics decisions.
+    - Used Berkeley to expose multilingualism, contact, policy, and planning breadth absent from the Stanford sequence.
+    - Used Southampton to expose institution-focused discourse analysis and a full 150-hour Level 5 comparison, not to silently raise the Level 4 source to that scope.
+    - Added openly licensed textbook chapters as supplements rather than presenting them as a taught-course replacement.
+    - Recorded the remaining scope, rights, assessment, feedback, workload, accessibility, ethics, progression, and review gaps.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Stanford LINGUIST 150 Spring 2016 schedule
+    kind: dated-course-sequence
+    source_url: https://web.stanford.edu/class/linguist150/
+    creator: Annette D'Onofrio
+    licence_name: no open reuse licence identified; page states copyright Stanford University 2016
+    local_status: reference-only
+    local_path: null
+  - title: Stanford LINGUIST 150 Spring 2016 syllabus
+    kind: syllabus-and-assessment-architecture
+    source_url: https://web.stanford.edu/class/linguist150/syllabus.html
+    creator: Annette D'Onofrio
+    licence_name: no open reuse licence identified; page states copyright Stanford University 2016
+    local_status: reference-only
+    local_path: null
+  - title: Stanford quantitative analysis assignment
+    kind: authentic-assessment-brief
+    source_url: https://web.stanford.edu/class/linguist150/assignments/QA.html
+    creator: Annette D'Onofrio
+    licence_name: no open reuse licence identified; page states copyright Stanford University 2016
+    local_status: linked-as-historical-evidence-blocked-for-operation
+    local_path: null
+  - title: Stanford style assignment
+    kind: authentic-assessment-brief
+    source_url: https://web.stanford.edu/class/linguist150/assignments/Style.html
+    creator: Annette D'Onofrio
+    licence_name: no open reuse licence identified; page states copyright Stanford University 2016
+    local_status: linked-as-historical-evidence-blocked-for-operation
+    local_path: null
+  - title: Stanford final paper assignment
+    kind: authentic-assessment-brief
+    source_url: https://web.stanford.edu/class/linguist150/assignments/Final.html
+    creator: Annette D'Onofrio
+    licence_name: no open reuse licence identified; page states copyright Stanford University 2016
+    local_status: linked-as-historical-evidence-blocked-for-operation
+    local_path: null
+  - title: Essentials of Linguistics 2e, Chapters 2, 9, and 10
+    kind: open-textbook-chapters
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/table-of-contents/
+    creator: Catherine Anderson and co-authors, with named chapter contributors
+    licence_name: CC BY-NC-SA 4.0 except where otherwise noted
+    local_status: linked
+    local_path: null
+
+third_party_exclusions:
+  - title: Stanford assigned books, articles, and media
+    reason: Citation in a public schedule does not grant permission to copy; no readings were imported.
+  - title: Stanford variation survey and aggregated class data
+    reason: The public brief references materials and a Google document that are not supplied as openly licensed reusable assets; participant data also requires ethics and data-governance review.
+  - title: Learner-selected public recordings
+    reason: Public availability does not settle copyright, platform terms, privacy, quotation, download, transcription, or accessible-alternative requirements.
+  - title: Southampton listed textbooks
+    reason: Bibliographic references are retained for comparison, but the commercial texts are not imported.
+
+known_gaps:
+  - The primary sequence is strong in variation, identity, style, discrimination, and societal power but does not sustain multilingualism, language contact, policy, planning, or institutional discourse at the depth implied by the full local title.
+  - The primary source is a Stanford course available for two or four units in 2016 and three or four units currently; its placement against a UK Level 4 module requires academic judgement.
+  - Stanford's current bulletin makes LINGUIST 150 a prerequisite for a separate discourse course, evidence that full discourse theory should not be claimed here without additional taught material.
+  - The copyrighted Stanford pages and assessment briefs may be linked and described but not copied or adapted without permission.
+  - No public marking rubric, grade descriptors, annotated exemplar, answer set, moderation process, or reassessment task accompanies the Stanford briefs.
+  - Source instructors supplied discussions, workshops, office hours, email response, topic approval, presentation questions, and revision; no accountable local equivalent exists.
+  - Stanford's four-unit model supports approximately 120 hours, leaving 30 hours against the local 150-hour target; task-level hours are not published.
+  - The participant questionnaire must not run locally without ethics approval, valid recruitment and consent, safeguarding, data minimisation, withdrawal, retention, security, and responsible-investigator arrangements.
+  - The public-recording and learner-chosen final projects need media-rights, privacy, sensitive-inference, provenance, quotation, community-responsibility, and research-ethics rules.
+  - No accessibility audit covers legacy pages, readings, charts, audio/video, presentation delivery, data collection, or equivalent assessment routes.
+  - The architecture now separates LING-206 Historical Linguistics and Language Change, but no named reviewer has approved the synchronic/diachronic boundary or residual overlap in transmission and diffusion.
+  - No named sociolinguist or discourse analyst has approved the source combination or omissions.

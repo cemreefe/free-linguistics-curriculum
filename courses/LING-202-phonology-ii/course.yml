@@ -1,0 +1,224 @@
+schema_version: 1
+course_id: LING-202
+course_title: "Phonology II: Prosodic Structure and Constraint-Based Analysis"
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 5
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_credit_value: 15
+  source_level: FHEQ Level 5
+  current_source_weekly_contact_hours: 3
+  historical_2024_enumerated_hours: 88
+  historical_2024_unallocated_hours_against_target: 62
+  workload_status: exact-credit-volume-supported-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: pass
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: not-applicable
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-102
+    - LING-103
+  progression_status: source-verified-level-5-step-after-introductory-phonetics-and-phonology
+  boundary:
+    included: prosodic hierarchy from mora to word, syllable structure and typology, weight, feet, prosodic morphology, cross-linguistic problem solving, and constraint-based analysis including Optimality Theory
+    excluded: introductory feature and rule analysis already credited in LING-103, acoustic laboratory work owned by LING-201, and independent research-level phonological theory reserved for Level 6
+
+primary_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0066
+  course_title: Intermediate Phonology
+  instructor_names:
+    - Andrew Mark Lamont
+  term: 2026-27
+  source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-phonology/PLIN0066
+  retrieved_on: 2026-08-22
+  source_status: current catalogue record last updated 10 March 2026
+  reuse_status: reference-only
+  licence_name: not identified
+
+comparison_sources:
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0062
+    course_title: Introduction to Phonology
+    instructor_names:
+      - Andrew Mark Lamont
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-phonology/PLIN0062
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: exact 15-credit FHEQ Level 4 prerequisite and lower-boundary control
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0070
+    course_title: Advanced Phonological Theory B
+    instructor_names:
+      - Andrew Mark Lamont
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/advanced-phonological-theory-b-PLIN0070
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: exact 15-credit FHEQ Level 6 research-paper and theory ceiling
+  - institution: Stanford University
+    department: Linguistics
+    course_code: LINGUIST 110
+    course_title: Introduction to Phonology
+    instructor_names: []
+    term: current catalogue
+    source_url: https://bulletin.stanford.edu/courses/1206711
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: current cross-linguistic core and advanced-prerequisite comparison
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LINGUIS 111
+    course_title: Phonology
+    instructor_names: []
+    term: current catalogue
+    source_url: https://undergraduate.catalog.berkeley.edu/courses/1139541
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: current upper-division cross-linguistic analysis and theory comparison
+
+continuity_sources:
+  - institution: University College London
+    course_code: PLIN0066
+    course_title: Intermediate Phonology
+    instructor_names:
+      - Andrew Mark Lamont
+    term: 2024-25
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0066_module_information_sheet_2024-25.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    use: Recent detailed source for rule-to-constraint teaching movement, assessment, feedback, and incomplete workload categories.
+  - institution: University College London
+    course_code: PLIN0066
+    course_title: Intermediate Phonetics and Phonology B
+    instructor_names:
+      - John Harris
+    term: 2018-19
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0066_2018-19.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    use: Complete taught ten-week prosodic sequence, formative-plus-summative architecture, reading list, and feedback model.
+
+supplementary_source_course:
+  institution: Massachusetts Institute of Technology
+  department: Linguistics and Philosophy
+  course_code: "24.901"
+  course_title: "Language and Its Structure I: Phonology"
+  instructor_names:
+    - Michael Kenstowicz
+  term: Fall 2010
+  source_url: https://ocw.mit.edu/courses/24-901-language-and-its-structure-i-phonology-fall-2010/
+  retrieved_on: 2026-08-22
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  use: Open lecture notes, five original problem-set files, audio, and broader theory comparison; not the local progression authority.
+
+supplementary_archive:
+  source_course: MIT 24.901 Fall 2010
+  url: https://ocw.mit.edu/courses/24-901-language-and-its-structure-i-phonology-fall-2010/24.901-fall-2010.zip
+  sha256: 7c8775999030e57291d43fa083ca9d6a38aa463ebf0f391f6358175cac44781b
+  verified_on: 2026-08-22
+  size_bytes_observed: 21112566
+  fetch_script: ../../scripts/fetch-mit-24-901.sh
+
+local_use:
+  status: adapted-reference-scaffold
+  changes:
+    - Replaced the broad historical MIT primary with the current exact-credit UCL Level 5 continuation of the programme's UCL-based introductory phonology.
+    - Retained the complete 2018-19 UCL prosodic order as a real taught sequence and recorded the 2024-25/current shift toward Optimality Theory, Harmonic Grammar, insertion, and deletion without inventing a current weekly timetable.
+    - Used current UCL Level 4 and Level 6 modules to define the lower and upper progression boundaries.
+    - Retained MIT materials as openly licensed supplementary teaching and practice rather than double-counting their introductory content.
+    - Recorded the current assessment forms, historical feedback design, and unresolved 62-hour historical workload gap.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Current UCL PLIN0066 catalogue record
+    kind: specification
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-phonology/PLIN0066
+    creator: University College London
+    licence_name: not identified
+    local_status: summarized-reference
+    local_path: null
+  - title: UCL PLIN0066 2024-25 information sheet
+    kind: recent-detailed-specification
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0066_module_information_sheet_2024-25.pdf
+    creator: Andrew Mark Lamont and University College London
+    licence_name: not identified
+    local_status: summarized-reference
+    local_path: null
+  - title: UCL PLIN0066 2018-19 information sheet
+    kind: historical-sequence-and-assessment
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0066_2018-19.pdf
+    creator: John Harris and University College London
+    licence_name: not identified
+    local_status: summarized-reference
+    local_path: null
+  - title: MIT 24.901 Fall 2010 open course package
+    kind: open-supplement
+    source_url: https://ocw.mit.edu/courses/24-901-language-and-its-structure-i-phonology-fall-2010/
+    creator: Michael Kenstowicz and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+
+third_party_exclusions:
+  - title: UCL Moodle lectures, tutorials, problem sets, coursework, criteria, and feedback records
+    reason: Restricted or absent from the public specifications; no open reuse licence identified.
+  - title: Understanding Phonology
+    authors: Carlos Gussenhoven and Haike Jacobs
+    edition: 2
+    publication_year: 2005
+    reason: Commercial historical core text; bibliographic reference only.
+  - title: English Sound Structure
+    authors: John Harris
+    publication_year: 1994
+    reason: Commercial historical core text; bibliographic reference only.
+  - title: Introductory Phonology
+    authors: Bruce Hayes
+    publication_year: 2008
+    reason: Commercial historical core text; bibliographic reference only.
+  - title: MIT textbook exercises and external readings
+    reason: The OCW licence does not transfer rights in commercial books or separately published scholarship.
+
+known_gaps:
+  - Current UCL aims and an analysis expectation are public but do not form a complete measurable outcome-to-assessment map.
+  - The current page publishes two coursework assessments and the 2024-25 sheet identifies two 1,000-word tasks at 50% each, but prompts, criteria, solutions, exemplars, moderation, and reassessment are absent.
+  - The exact ten-week order is historical; 2024-25 and 2026-27 sources confirm the prosodic/constraint identity and teaching movement but not a current week-by-week timetable.
+  - The 2024-25 workload categories total 88 hours, 62 below the 150-hour credit target; current task hours are not public.
+  - Current and recent sources differ in weekly contact description, and the 2018-19 sequence predates the explicit Harmonic Grammar component.
+  - Core readings and tutorial problem sets are restricted or commercially published and have no local access plan.
+  - No local lecture/tutorial, marking, feedback, moderation, or reassessment route exists.
+  - No accessibility audit covers audio, phonological representations, tableaux, diagrams, problem-set collaboration, PDFs, or alternative formats.
+  - Architecture-level progression passes, but the assessment standard between LING-103, LING-202, and any Level 6 phonology work still needs expert approval.
+  - No named phonologist or external reviewer has approved the scope, theory currency, level, assessment standard, or completion threshold.

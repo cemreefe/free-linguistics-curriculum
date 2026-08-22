@@ -1,0 +1,182 @@
+schema_version: 1
+course_id: LING-101
+course_title: Foundations of Linguistics
+status: source-faithful-scaffold
+
+framework:
+  fheq_level: 4
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  catalogue_units_reference: 4-0-8
+  catalogue_units_url: https://catalog.mit.edu/subjects/24/
+  source_teaching_weeks: 13
+  source_hours_estimate: 156
+  workload_status: volume-supported-delivery-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+primary_source:
+  institution: Massachusetts Institute of Technology
+  department: Linguistics and Philosophy
+  course_code: "24.900"
+  course_title: Introduction to Linguistics
+  instructor_names:
+    - Norvin W. Richards
+  term: Spring 2022
+  source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/
+  retrieved_on: 2026-08-21
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  source_terms_url: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+
+comparison_sources:
+  - institution: University of Southampton
+    department: Languages, Cultures and Linguistics
+    course_code: LING1001
+    course_title: "Elements of Linguistics: Sound, Structure and Meaning"
+    instructor_names:
+      - Glyn Hicks
+    term: 2026-27
+    source_url: https://www.southampton.ac.uk/courses/2026-27/modules/ling1001
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current exact Level 4/15-credit outcome control with measurable structural-analysis, theory, data-presentation, argument, synthesis, and academic-writing outcomes
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0006
+    course_title: Introduction to Language
+    instructor_names:
+      - Elena Titov
+    term: 2024-25
+    source_url: https://www.ucl.ac.uk/pals/sites/pals/files/plin0006_module_information_sheet_2024-25.pdf
+    retrieved_on: 2026-08-21
+    reuse_status: reference-only
+    licence_name: not identified
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LING 100
+    course_title: Introduction to Linguistic Science
+    instructor_names:
+      - Line Mikkelsen
+    term: Spring 2006
+    source_url: https://linguistics.berkeley.edu/~mikkelsen/ling100/100_06_syllabus.pdf
+    retrieved_on: 2026-08-21
+    reuse_status: reference-only
+    licence_name: not identified
+
+archive:
+  url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/24.900-spring-2022.zip
+  sha256: a1d4e991899ca243d228bbebac71d682b013d5d52e33d352209c17d1720e4686
+  verified_on: 2026-08-21
+  size_bytes_observed: 24389118
+  includes_video: false
+  fetch_script: ../../scripts/fetch-mit-24-900.sh
+
+local_use:
+  status: adapted
+  changes:
+    - Grouped the original 26 sessions into a 13-week self-study schedule without reordering them.
+    - Compared the source against introductory courses taught at UCL and UC Berkeley.
+    - Added current Southampton LING1001 as an exact-credit measurable-outcome control without importing its assessment or teaching files.
+    - Added explicit provenance and non-endorsement notices.
+    - Added an ethics gate around unsupervised language-consultant activities.
+    - Recorded missing recitation, feedback, and solution support as gaps.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Syllabus
+    kind: syllabus
+    source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/syllabus/
+    creator: Norvin W. Richards and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+
+  - title: Calendar
+    kind: schedule
+    source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/calendar/
+    creator: Norvin W. Richards and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: adapted
+    local_path: schedule.md
+  - title: Lecture notes
+    kind: lecture-notes
+    source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-notes/
+    creator: Norvin W. Richards and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+  - title: Lecture videos
+    kind: lecture-videos
+    source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-videos/
+    creator: Norvin W. Richards and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+  - title: Problem sets
+    kind: assignments
+    source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/problem-sets/
+    creator: Norvin W. Richards and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+  - title: Written assignments
+    kind: assignments
+    source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/assignments2/
+    creator: Norvin W. Richards and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+
+supplementary_sources:
+  - title: Essentials of Linguistics, 2nd edition
+    authors:
+      - Catherine Anderson
+      - Bronwyn Bjorkman
+      - Derek Denis
+      - Julianne Doner
+      - Margaret Grant
+      - Nathan Sanders
+      - Ai Taniguchi
+    publisher: eCampusOntario
+    publication_year: 2022
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/
+    retrieved_on: 2026-08-21
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+    notes: Not yet aligned to the MIT session sequence; embedded assets require individual checks.
+
+third_party_exclusions:
+  - title: Contemporary Linguistics - An Introduction
+    authors: William O'Grady, John Archibald, Mark Aronoff, and Janie Rees-Miller
+    edition_year: 2017
+    reason: Commercial optional textbook; bibliographic reference only.
+  - title: Articles and external resources on the MIT readings page
+    reason: Follow item-specific terms; links do not transfer the MIT OCW licence.
+
+known_gaps:
+  - MIT's source description does not enumerate measurable learning outcomes; current Southampton supplies exact-level structural-foundation outcomes, but no source-approved outcomes cover all of MIT's late dialect, change, endangerment, acquisition, and signed-language breadth.
+  - No sourced replacement for weekly recitations.
+  - No approved solution set or grading service.
+  - No reviewed public-self-study protocol for consultant-based fieldwork.
+  - No named academic reviewer has yet approved the self-study adaptation.

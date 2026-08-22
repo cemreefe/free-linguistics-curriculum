@@ -1,0 +1,172 @@
+schema_version: 1
+course_id: LING-208
+course_title: Research Methods and Statistics
+status: source-locked-scaffold-quantitative-depth-and-governance-fail
+
+framework:
+  fheq_level: 5
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_credits_uk: 15
+  source_scheduled_contact_hours: 22
+  source_recorded_event_hours: 23
+  source_recording_availability_hours: 21
+  workload_status: exact-credit-volume-but-task-allocation-and-contact-record-discrepancy-unresolved
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-108
+  decision_status: source-has-no-formal-prerequisite-but-local-academic-practice-to-capstone-progression-needs-review
+
+primary_source:
+  institution: University of Essex
+  department: Language and Linguistics
+  course_code: LG213-5-SP-CO
+  course_title: Research Methods for Language and Linguistics
+  instructor_names:
+    - Tracey Costley
+    - Karen Roehr-Brackin
+    - Stamatia Savvani
+    - Yuchen Zong
+  term: 2025-26 Spring
+  source_url: https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LG213&level=5&period=SP&campus=CO&year=25
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  external_examiner:
+    name: Conrad Hechter Heyns
+    institution: Goldsmiths, University of London
+    role: Director - Centre for Academic Language and Literacies
+
+current_continuity_source:
+  institution: University of Essex
+  course_code: LG213-5-SP-CO
+  course_title: Research Methods for Language and Linguistics
+  instructor_names:
+    - Karen Roehr-Brackin
+    - Stamatia Savvani
+  term: 2026-27 Spring
+  source_url: https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LG213&level=5&period=SP&campus=CO&year=26
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: verifies continuing title, Level 5 and 15-credit placement, indicative sequence, and unchanged quiz/proposal weights
+
+comparison_sources:
+  - institution: Keele University
+    department: School of Allied Health Professions and Pharmacy
+    course_code: SLT-20013
+    course_title: Research Methods and Statistics
+    instructor_names:
+      - Maxine Winstanley
+    term: 2025-26
+    source_url: https://www.keele.ac.uk/catalogue/current/slt-20013.htm
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: exact Level 5, 15-credit, 150-hour title/volume comparison with evidence review and statistical analysis report in a clinical programme
+  - institution: University of York
+    department: Language and Linguistic Science
+    course_code: LAN00058I
+    course_title: Linguistics as Data Science
+    instructor_names: []
+    term: 2026-27
+    source_url: https://www.york.ac.uk/students/studying/manage/programmes/module-catalogue/module/LAN00058I/latest/
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current undergraduate 20-credit quantitative-depth comparison for data management, visualisation, statistical modelling, and R
+  - institution: Massachusetts Institute of Technology
+    department: Brain and Cognitive Sciences and Linguistics and Philosophy
+    course_code: 9.59J
+    course_title: Lab in Psycholinguistics
+    instructor_names:
+      - Edward Gibson
+    term: Spring 2017
+    source_url: https://ocw.mit.edu/courses/9-59j-lab-in-psycholinguistics-spring-2017/
+    retrieved_on: 2026-08-22
+    reuse_status: openly-licensed-experimental-comparison
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    role: open R/data problem sets and staged literature-evaluation, proposal, replication, extension, presentation, and paper comparison
+
+local_use:
+  status: reference-spine
+  changes:
+    - Preserved Essex's completed 2025-26 aims, outcomes, twelve-session order, quiz/proposal weights, capstone-preparation role, named staffing, and external examination.
+    - Recorded stable 2026-27 continuity instead of assuming one year's record is timeless.
+    - Used Keele to test exact title, credit, level, hours, and a distinct statistics assessment; York to expose the volume of genuine R-based quantitative methods; and MIT to test reproducible experimental-project staging.
+    - Did not invent quiz questions, proposal requirements, ethics-application contents, readings, software tasks, datasets, criteria, feedback, or workload hours.
+    - Kept the broad methods title while recording that statistics and reproducibility depth are insufficiently evidenced.
+    - Distinguished teaching about research ethics from an authorised ethics-review and data-governance system.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Essex LG213 2025-26 public module record
+    kind: completed-current-module-specification
+    source_url: https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LG213&level=5&period=SP&campus=CO&year=25
+    creator: University of Essex and named staff as applicable
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: Essex LG213 Moodle teaching materials
+    kind: lectures-seminars-lab-quizzes-proposal-and-feedback
+    source_url: https://moodle.essex.ac.uk/course/search.php?search=LG213
+    creator: University of Essex and named staff as applicable
+    licence_name: no open reuse licence identified
+    local_status: restricted-not-imported
+    local_path: null
+  - title: MIT 9.59J course materials
+    kind: open-comparison-course
+    source_url: https://ocw.mit.edu/courses/9-59j-lab-in-psycholinguistics-spring-2017/
+    creator: Edward Gibson and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: linked-not-yet-item-audited
+    local_path: null
+
+third_party_exclusions:
+  - title: Essex quizzes and extended project proposal
+    reason: The public page gives labels, weights, and one due date, but not the tasks, criteria, feedback, or reassessment objects.
+  - title: Essex readings, slides, seminar tasks, Excel lab, qualitative-software work, and ethics-application teaching files
+    reason: Moodle materials are restricted and no reuse permission was identified.
+  - title: Learner proposals and research data
+    reason: These may contain personal, sensitive, community, or confidential information and require purpose-specific ethics, consent, ownership, security, retention, and reuse authority.
+  - title: Keele teaching and assessment files
+    reason: The public specification does not convey rights in the literature-review or statistical-report tasks.
+  - title: York teaching and assessment files
+    reason: The public module description does not convey reuse rights in R instruction, data, or assessments.
+  - title: MIT third-party readings and platform data
+    reason: MIT's page licence does not transfer rights in cited articles, and historical Mechanical Turk tasks/data require independent platform, privacy, participant, and ethics review.
+
+known_gaps:
+  - Essex publishes no bibliography, quiz questions, extended-proposal brief, criteria, exemplars, feedback process, moderation detail, or actual reassessment tasks.
+  - The source lists ten two-hour classes and two one-hour summer classes, totaling 22 scheduled hours, while the recording field reports 23 event hours; the discrepancy is unresolved and a full 150-hour task allocation is absent.
+  - Statistics receive one concepts session and one Excel lab; there is no public evidence of robust R-based data management, visualisation, modelling, effect estimation, uncertainty, diagnostics, power, transparent reporting, or reproducibility.
+  - Qualitative methods receive one session and named tools, but no public transcription, coding, reflexivity, reliability, audit-trail, or interpretation task is available.
+  - Corpora, acceptability judgements, response times, elicited production, questionnaires, and interviews are introduced, but field methods, community collaboration, archival work, and research with signed languages are not adequately evidenced.
+  - The ethics-approval session and proposal preparation do not create a local ethics committee, responsible investigator, data controller, safeguarding process, or approval authority.
+  - The boundary with LING-108 academic practice, method-bearing LING-201 and LING-207, LING-302 corpus work, and LING-399 capstone approval is unreviewed.
+  - Narrowing LING-302 removes the possibility of treating an advanced computational module as the missing robust-statistics spine; that programme gap now requires an explicit solution.
+  - No accessibility audit covers timed Moodle quizzes, Excel, specialist qualitative tools, statistical notation, graphs, lab access, transcription, interviews, participant tasks, or alternative project designs.
+  - No named linguistics-methods specialist, qualitative researcher, statistician, ethics reviewer, or accessibility reviewer has approved the local module.

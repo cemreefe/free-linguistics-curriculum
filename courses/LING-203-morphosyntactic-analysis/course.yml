@@ -1,0 +1,176 @@
+schema_version: 1
+course_id: LING-203
+course_title: Morphosyntactic Analysis
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 5
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_semester_credit_hours: 3
+  source_policy_total_hours: 126
+  workload_gap_hours: 24
+  workload_status: source-volume-below-local-target-and-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: partial
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-104
+    - LING-105
+  decision_status: rice-requires-only-introduction-but-local-progression-requires-morphology-and-syntax-with-overlap-review
+
+primary_source:
+  institution: Rice University
+  department: Linguistics
+  course_code: LING 300
+  course_title: Linguistic Analysis
+  instructor_names:
+    - Robert Englebretson
+  term: Fall 2026
+  source_url: https://www.ruf.rice.edu/~reng/300syllabus.pdf
+  retrieved_on: 2026-08-22
+  sha256_observed: 2e3853a4835f90be38d40299562dbf347b6d8298919e16cc6c315d660a4c9d76
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+
+current_catalogue_source:
+  institution: Rice University
+  course_code: LING 300
+  course_title: Linguistic Analysis
+  term: 2026-27 general announcements
+  source_url: https://ga.rice.edu/programs-study/departments-programs/social-sciences/linguistics/
+  supporting_url: https://linguistics.rice.edu/degree-requirements
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: current upper-level status, three-credit value, introductory prerequisite, catalogue scope, and required-core placement in the Rice Linguistics BA
+
+comparison_sources:
+  - institution: University of Warwick
+    department: Applied Linguistics
+    course_code: ET230-15
+    course_title: Morphology and Syntax
+    instructor_names:
+      - Ellen Smith-Dennis
+    term: 2021-22 catalogue
+    source_url: https://courses.warwick.ac.uk/modules/2021/ET230-15
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: University of Chicago
+    department: Linguistics
+    course_code: LING 21820
+    course_title: The Morphology-Syntax Interface
+    instructor_names:
+      - Jessica Kantarovich
+    term: Winter 2022
+    source_url: https://www.asc.ohio-state.edu/kantarovich.3/morphosyntax_interface_syllabus.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: The Chinese University of Hong Kong
+    department: Linguistics and Modern Languages
+    course_code: BMBL2002
+    course_title: "Sign Linguistics II: Morphology and Morpho-syntax"
+    instructor_names: []
+    term: 2024-25
+    source_url: https://ling.cuhk.edu.hk/files/lin_course_outlines/2425_1/BMBL2002.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+
+required_text:
+  citation: Thomas E. Payne (1997), Describing Morphosyntax - A Guide for Field Linguists
+  publisher: Cambridge University Press
+  isbn_observed_in_source: "9780521588058"
+  source_role: required textbook and chapter sequence for Rice LING 300
+  access_status: commercial-reference-only
+
+workload_policy_source:
+  institution: Rice University
+  title: Contact Hours and Credit Hours
+  source_url: https://registrar.rice.edu/facstaff/credit_hours
+  retrieved_on: 2026-08-22
+  evidence: a typical three-credit semester course represents approximately 126 hours, comprising 42 contact and 84 preparation hours
+
+local_use:
+  status: reference-spine
+  changes:
+    - Renamed the local module from Morphosyntax to Morphosyntactic Analysis to reflect Rice's functional-typological, data-oriented course rather than promising a single theory of the interface.
+    - Preserved the Fall 2026 Rice schedule, assessment weights, submit-discuss-revise homework cycle, language-sketch staging, and final-exam form.
+    - Used the official Rice catalogue and degree requirements to verify current upper-level and required-core placement after an introductory prerequisite.
+    - Kept the Payne textbook as a commercial reference and did not copy it.
+    - Used Warwick to test 15-credit Level 5 volume and introductory overlap, Chicago to test advanced interface demand, and CUHK to expose signed-language morphosyntax.
+    - Added LING-104 and LING-105 as provisional local prerequisites while recording that Rice itself requires only introduction and reteaches foundations.
+    - Treated consultant use in the language sketch as optional but blocked pending ethics, consent, privacy, community responsibility, and data-governance decisions.
+    - Recorded missing Canvas tasks, criteria, solutions, workload hours, local feedback, accessibility, progression, rights, and review.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Rice LING 300 Fall 2026 syllabus
+    kind: current-detailed-syllabus
+    source_url: https://www.ruf.rice.edu/~reng/300syllabus.pdf
+    creator: Robert Englebretson
+    licence_name: no open reuse licence identified
+    local_status: checksum-recorded-not-copied
+    local_path: null
+  - title: Rice LING 300 Canvas materials
+    kind: slides-handouts-homework-and-assessment-files
+    source_url: https://canvas.rice.edu/courses/89724
+    creator: Robert Englebretson and Rice University as applicable
+    licence_name: no open reuse licence identified
+    local_status: restricted-not-imported
+    local_path: null
+  - title: Describing Morphosyntax
+    kind: required-commercial-textbook
+    source_url: https://www.cambridge.org/core/books/describing-morphosyntax/
+    creator: Thomas E. Payne
+    licence_name: all rights reserved
+    local_status: citation-only
+    local_path: null
+
+third_party_exclusions:
+  - title: Rice homework language puzzles and take-home final
+    reason: The forms are public but the tasks are inside Canvas and no open permission was identified.
+  - title: Rice slides, handouts, language-sketch detailed brief, and Canvas announcements
+    reason: Restricted delivery assets; the public syllabus says slides are only rough outlines and cannot substitute for teaching.
+  - title: Payne textbook contents
+    reason: Required commercial book; chapter references may be retained but the contents may not be copied.
+  - title: Language-sketch reference grammars and learner-selected language data
+    reason: Each source has independent rights and provenance; consultant data additionally requires ethics and community-responsibility review.
+  - title: Chicago, Warwick, and CUHK readings and teaching files
+    reason: Comparison syllabi do not convey permission to copy listed scholarship or restricted materials.
+
+known_gaps:
+  - The Rice syllabus publishes only two substantive measurable outcomes plus a non-measurable appreciation statement; there is no outcome-to-assessment map or Level 5 performance standard.
+  - Rice requires only an introductory course, and its first five weeks revisit basic morphology and word classes already covered in local LING-104; genuine Level 5 progression must be demonstrated rather than assumed from course number.
+  - No open licence covers the syllabus, Canvas files, textbook, homework, exam, or language-sketch materials.
+  - Twelve homework sets, the detailed language-sketch brief, and the take-home final are not public; no rubrics, annotated exemplars, answer keys, or moderation evidence are available.
+  - The Rice credit policy supports approximately 126 hours, leaving 24 hours against the local 150-hour target; task-level hours are not published.
+  - The source model includes in-class comparison of analyses, optional revision, section-draft comments, office hours, and a 24-hour email aim; no accountable local equivalent exists.
+  - The language sketch permits consulting speakers but publishes no course-specific consent, privacy, compensation, safeguarding, community-benefit, data-retention, or review process.
+  - No accessibility audit covers the PDF, commercial text, Canvas, puzzle formats, interlinear glosses, word-processing restrictions, discussion, or take-home exam.
+  - The Payne textbook dates from 1997 and needs a currency and terminology review without erasing its functional-typological contribution.
+  - Signed-language morphosyntax is absent from the Rice spine; the CUHK comparison cannot be silently imported as replacement content.
+  - Boundaries with LING-104 Morphology I, LING-105 Syntax I, LING-204 Syntax II: Locality and Scope, and LING-301 Typology require approval.
+  - No named morphologist, syntactician, typologist, or field linguist has approved the source combination.

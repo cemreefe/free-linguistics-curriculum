@@ -1,0 +1,155 @@
+schema_version: 1
+course_id: DEPTH-1
+course_title: Advanced Syntactic Theory I
+status: source-faithful-scaffold-currency-progression-and-delivery-fail
+
+framework:
+  fheq_level: 6
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  current_mit_catalogue_units: 3-0-9
+  source_weekly_contact_hours: 3
+  catalogue_model_hours: 156
+  workload_status: current-catalogue-volume-supports-local-plan-but-source-task-allocation-is-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: partial
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-105
+    - LING-204
+  provisional_recommended:
+    - LING-104
+    - LING-203
+    - LING-205
+    - LING-301
+  decision_status: real-advanced-entry-is-established-but-overlap-with-the-local-two-course-syntax-spine-needs-item-level-review
+
+primary_source:
+  institution: Massachusetts Institute of Technology
+  department: Linguistics and Philosophy
+  course_code: "24.951"
+  course_title: Introduction to Syntax
+  instructor_names:
+    - Idan Landau
+    - Michel DeGraff
+  term: Fall 2003
+  level: graduate
+  source_url: https://ocw.mit.edu/courses/24-951-introduction-to-syntax-fall-2003/
+  retrieved_on: 2026-08-22
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  source_terms_url: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+
+current_continuity_source:
+  institution: Massachusetts Institute of Technology
+  course_code: "24.951"
+  course_title: Introduction to Syntax
+  term: 2026-27 catalogue
+  source_url: https://catalog.mit.edu/subjects/24/
+  retrieved_on: 2026-08-22
+  role: confirms current graduate status, 3-0-9 units, phrase-structure/lexicon/principles-and-parameters architecture, and direct prerequisite role for 24.952
+
+comparison_sources:
+  - institution: Stanford University
+    department: Department of Linguistics
+    course_code: LINGUIST 222A
+    course_title: Foundations of Syntactic Theory I
+    instructor_names:
+      - Boris Harizanov
+    term: 2026-27 Autumn
+    source_url: https://linguistics.stanford.edu/courses
+    catalogue_url: https://22-23.bulletin.stanford.edu/courses/1208511
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current first course in a live advanced sequence covering phrase structure, movement, case/agreement, control, argument structure, binding, and research-level written argument
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0063
+    course_title: Readings in Syntax
+    instructor_names: []
+    term: 2026-27 planned advanced offering
+    source_url: https://www.ucl.ac.uk/brain-sciences/pals/research/linguistics/study-linguistics/linguistics-plin-modules
+    supporting_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0063_2018-19.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current Level 6 offering plus detailed historical 15-credit control requiring two years of undergraduate syntax and sustained literature-led project work
+  - institution: University of Edinburgh
+    department: School of Philosophy, Psychology and Language Sciences
+    course_code: LASC10084
+    course_title: "Syntax: Theory and Practice"
+    instructor_names:
+      - Peter Ackema
+    term: 2026-27
+    source_url: https://www.drps.ed.ac.uk/26-27/dpt/cxlasc10084.htm
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current delivered SCQF Level 10 undergraduate control with explicit outcomes for current theory, core phenomena, syntactic argument, primary-literature comparison, and critical evaluation; also supplies a real two-assignment and feedback architecture
+
+archive:
+  url: https://ocw.mit.edu/courses/24-951-introduction-to-syntax-fall-2003/24.951-fall-2003.zip
+  sha256: 0d33b120cb9f7215769c876706dca0ccd998fb5627740d503561ee50bbcfa608
+  verified_on: 2026-08-22
+  size_bytes_observed: 12254076
+  source_pdf_count_observed: 32
+  fetch_script: ../../scripts/fetch-mit-24-951.sh
+
+local_use:
+  status: adapted-reference-spine
+  changes:
+    - Preserved MIT's complete 28-meeting order, seven public problem sets, group presentation requirement, short squib, collaborative problem-solving rule, reading map, and advanced-background expectation.
+    - Used MIT's current catalogue to confirm that 24.951 still exists as the first half of the 24.951-to-24.952 sequence and retains a 3-0-9 workload model.
+    - Used Stanford's live 2026-27 222A-to-222B sequence and current UCL Level 6 placement to test continuity and honours-level expectations.
+    - Used Edinburgh's delivered 2026-27 final-year module to source measurable outcomes for theory, phenomena, syntactic argumentation, and critical primary-literature comparison.
+    - Did not treat those comparison outcomes as a complete map to MIT's seven problems, presentations, and squib, and did not invent assessment weights, presentation topics, squib criteria, solutions, feedback, moderation, reassessment, or updated theoretical content.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: MIT 24.951 Fall 2003 offline course archive
+    kind: openly-licensed-taught-course-package
+    source_url: https://ocw.mit.edu/courses/24-951-introduction-to-syntax-fall-2003/24.951-fall-2003.zip
+    creator: Idan Landau, Michel DeGraff, credited contributors, and MIT OpenCourseWare as applicable
+    licence_name: CC BY-NC-SA 4.0 subject to third-party notices
+    local_status: checksum-recorded-fetch-on-demand
+    local_path: null
+
+third_party_exclusions:
+  - title: MIT reading list articles, chapters, books, manuscripts, and data excerpts
+    reason: The OCW course licence does not transfer rights in third-party publications or embedded data; access and reuse require item-level review.
+  - title: MIT source-course presentations and squibs
+    reason: The syllabus specifies these learner-produced activities but publishes neither the artefacts nor permission to reuse them.
+  - title: UCL, Stanford, and Edinburgh teaching and assessment files
+    reason: These are comparison records only and convey no permission to copy course materials.
+
+known_gaps:
+  - The taught primary is from 2003; current MIT and Stanford catalogues confirm the sequence, not the currency of every analysis, reading, notation, empirical claim, or problem set.
+  - Current Edinburgh publishes measurable final-year outcomes that fit the first-course function, but MIT supplies no outcome-to-assessment map and no expert has mapped Edinburgh's outcomes to its seven problems, presentations, and squib.
+  - Seven problem sets are public, but solutions, marking criteria, weights, moderation, and reassessment are absent.
+  - Group presentations and a short final squib are required, but their topic allocation, criteria, individual accountability, exemplars, and feedback are unavailable.
+  - The 3-0-9 catalogue model supports 156 hours over thirteen weeks, but the historical source has no task-level allocation and the current catalogue does not prove the 2003 workload distribution.
+  - LING-105 teaches introductory representations and LING-204 is now bounded to Level 5 locality and scope, but this source revisits phrase structure, binding, movement, case, and Minimalism; actual Level 6 assessment progression rather than repetition has not been demonstrated.
+  - The source reading list depends heavily on commercial and older literature; no lawful, accessible, current replacement map has been approved.
+  - No audit covers the provenance and diversity of language data, informal speaker judgements, theory-specific assumptions, dense notation, tree diagrams, scanned PDFs, presentation access, or alternative formats.
+  - No named syntactician or external reviewer has approved FHEQ Level 6 equivalence, the local scope, the overlap boundary, or progression into DEPTH-2.

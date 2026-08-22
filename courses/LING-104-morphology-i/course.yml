@@ -1,0 +1,182 @@
+schema_version: 1
+course_id: LING-104
+course_title: Morphology I
+status: source-faithful-scaffold
+
+framework:
+  fheq_level: 4
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  current_catalogue_units_reference: 5
+  current_catalogue_model_hours: 150
+  source_timetabled_class_hours: 32.5
+  source_section_hours_if_weekly: 10.83
+  workload_status: volume-supported-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: partial
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+  provisional_corequisites:
+    - LING-103
+    - LING-105
+  decision_status: introductory-comparisons-support-ling-101-but-detailed-ucsc-primary-requires-prior-phonology-and-syntax
+
+primary_source:
+  institution: University of California, Santa Cruz
+  department: Linguistics
+  course_code: LING 105
+  course_title: Morphology
+  instructor_names:
+    - Jorge Hankamer
+    - Stephanie Rich
+  term: Spring 2021
+  source_url: https://babel.ucsc.edu/~hank/105.html
+  syllabus_url: https://babel.ucsc.edu/~hank/105/105.syllabus
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  active_first_party_hosted_links_observed: 43
+  link_inventory: source-links.txt
+  link_check_script: ../../scripts/check-ucsc-ling105-links.sh
+
+current_catalogue_source:
+  institution: University of California, Santa Cruz
+  course_code: LING 105
+  course_title: Morphology
+  term: 2026-27 catalogue
+  source_url: https://catalog.ucsc.edu/current/general-catalog/courses/ling-linguistics/upper-division/ling-105
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: current scope, upper-division placement, prerequisites, five-credit value, and offering evidence
+
+comparison_sources:
+  - institution: Stanford University
+    department: Linguistics
+    course_code: LINGUIST 116A
+    course_title: Introduction to Word Formation
+    instructor_names: []
+    term: 2026-27 catalogue
+    source_url: https://linguistics.stanford.edu/courses/introduction-word-formation/1
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LING 115
+    course_title: Morphology
+    instructor_names: []
+    term: 2024-25 catalogue and current syllabus archive
+    source_url: https://guide.berkeley.edu/courses/linguis/
+    supporting_url: https://lx.berkeley.edu/academics/undergraduate-program/linguistics-course-syllabi-archive
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: University of California, Los Angeles
+    department: Linguistics
+    course_code: LING 105
+    course_title: Morphology
+    instructor_names: []
+    term: 2026-27 catalogue
+    source_url: https://catalog.registrar.ucla.edu/course/2024/ling105
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+
+supplemental_open_source:
+  title: Essentials of Linguistics, second edition - Chapter 5, Morphology
+  authors:
+    - Catherine Anderson
+    - Bronwyn Bjorkman
+    - Derek Denis
+    - Julianne Doner
+    - Margaret Grant
+    - Nathan Sanders
+    - Ai Taniguchi
+  source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/chapter-5-morphology/
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  role: open introductory exposition, exercises, and answer-supported checks; not a taught-course substitute
+
+workload_policy_source:
+  institution: University of California, Santa Cruz
+  title: Planning Your Academic Program
+  source_url: https://catalog.ucsc.edu/current/general-catalog/undergraduate-information/undergraduate-academic-program/planning-your-academic-program/
+  retrieved_on: 2026-08-22
+  evidence: five quarter credits at three hours per week per credit over ten weeks equals 150 hours
+
+local_use:
+  status: reference-spine-with-open-supplement
+  changes:
+    - Preserved the 2021 UCSC topic order and assessment forms without inventing replacement theory.
+    - Audited 43 active first-party-hosted links while distinguishing hosting from ownership or permission.
+    - Used the current UCSC catalogue and workload policy only for current scope, placement, prerequisites, credit, and volume evidence.
+    - Added current Stanford, Berkeley, and UCLA comparisons to test scope and prerequisite level.
+    - Narrowed the local title to Morphology I because the sources do not establish a separate full lexical-theory module.
+    - Recorded outcomes, rights, answers, feedback, access, ethics, workload allocation, progression, and review as gaps.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: UCSC LING 105 Spring 2021 course site and 43-link inventory
+    kind: taught-course-package
+    source_url: https://babel.ucsc.edu/~hank/105.html
+    creator: Jorge Hankamer, Stephanie Rich, named/unnamed students, and cited third parties as applicable
+    licence_name: no package-level open reuse licence identified; item-level rights vary
+    local_status: linked-and-audited-not-copied
+    local_path: source-links.txt
+  - title: UCSC LING 105 syllabus
+    kind: syllabus
+    source_url: https://babel.ucsc.edu/~hank/105/105.syllabus
+    creator: Jorge Hankamer
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: Essentials of Linguistics 2e, Chapter 5
+    kind: open-textbook-chapter
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/chapter-5-morphology/
+    creator: Catherine Anderson and co-authors
+    licence_name: CC BY-NC-SA 4.0 except where otherwise noted
+    local_status: linked
+    local_path: null
+
+third_party_exclusions:
+  - title: Readings hosted from the UCSC course page
+    reason: First-party hosting does not establish course ownership or an open licence; retain citation/link only after item-level review.
+  - title: Student-designed morphology problems
+    reason: Student authors retain rights unless permission says otherwise; use as reference evidence, not imported course content.
+  - title: Inactive files inside the commented historical section of the UCSC page
+    reason: Not represented as part of the active Spring 2021 delivery.
+  - title: Berkeley LING 115 syllabus archive contents
+    reason: The institutional archive link currently redirects to authenticated Box access; no files were imported.
+
+known_gaps:
+  - The detailed UCSC primary is upper-division and presupposes phonology plus syntax, while the local module is placed at Level 4.
+  - The source states goals but not a complete set of measurable learning outcomes mapped to assessments.
+  - No package-level open licence covers UCSC teaching files, readings, or student work.
+  - Most analytical problems lack public solutions, criteria, or annotated model reasoning.
+  - The source delivery had instructor and section feedback; no accountable local equivalent exists.
+  - The official credit model supports 150 total hours but the syllabus does not allocate those hours by task.
+  - The final problem-design task needs criteria, exemplars, data-provenance rules, and an ethics decision for any consultant or community data.
+  - Legacy HTML, plain-text files, PDFs, fonts, tree/table formats, and language data have not received an accessibility audit.
+  - The boundary with LING-203 Morphosyntactic Analysis is not approved.
+  - No named academic reviewer has approved the source combination.

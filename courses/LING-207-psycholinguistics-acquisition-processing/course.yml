@@ -1,0 +1,246 @@
+schema_version: 1
+course_id: LING-207
+course_title: Psycholinguistics
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 5
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_credits_uk: 15
+  source_recorded_contact_hours: 24
+  source_recorded_independent_hours: 126
+  workload_status: exact-source-total-and-category-allocation
+  workload_record: workload.md
+  reading_list_record: reading-list.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: partial
+  progression: pass
+  assessments: partial
+  workload: pass
+  feedback: fail
+  accessibility: fail
+  ethics: not-applicable
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+  provisional_recommended:
+    - LING-102
+    - LING-103
+    - LING-105
+    - LING-106
+    - LING-108
+  source_background:
+    - Southampton LING2002 asks learners to apply analytical tools acquired in their first year but publishes no linked prerequisite on the module page.
+    - Leeds LING2131 accepts one of general language structure, English structure, introductory psychology, or cognitive psychology, or equivalent.
+    - Leeds identifies Chapters 1–6 of Carol Genetti's How Languages Work as catch-up reading for learners without its language-structure course.
+  local_equivalence:
+    - LING-101 is the required general linguistics foundation and is at least as broad as the Leeds language-structure entry route.
+    - LING-102, LING-103, LING-105, and LING-106 reinforce the sound, grammar, and meaning knowledge applied in psycholinguistic evidence.
+    - LING-108 reinforces research reading and academic argument but is not used to claim experimental-method competence.
+  decision_status: pass-at-architecture-level-pending-assessment-level-expert-review
+
+primary_source:
+  institution: University of Southampton
+  department: Languages, Cultures and Linguistics
+  course_code: LING2002
+  course_title: Psycholinguistics
+  instructor_names:
+    - Sarah Rule
+  term: 2026-27
+  source_url: https://www.southampton.ac.uk/courses/2026-27/modules/ling2002
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: current exact Level 5 and 15-credit primary with stable scope and teaching form
+
+complete_published_continuity_source:
+  institution: University of Southampton
+  course_code: LING2002
+  course_title: Psycholinguistics
+  instructor_names:
+    - Sarah Rule
+  term: 2027-28
+  source_url: https://www.southampton.ac.uk/courses/2027-28/modules/ling2002
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: published continuation supplying outcomes, exact 24 plus 126 hour allocation, textbook box, formative exercise, 100 percent examination, referral, and repeat forms
+
+reading_list_source:
+  institution: University of Southampton
+  course_code: LING2002
+  title: LING2002 - Psycholinguistics
+  term: 2026-27
+  source_url: https://soton.rl.talis.com/lists/e047ad0c-3277-4b4e-b87a-a09cb9b72930.html
+  machine_record_url: https://soton.rl.talis.com/lists/e047ad0c-3277-4b4e-b87a-a09cb9b72930.json
+  last_updated: 2026-06-01
+  retrieved_on: 2026-08-22
+  item_count: 29
+  reuse_status: bibliographic-metadata-only
+  licence_name: no open reuse licence identified for listed works
+  local_record: reading-list.md
+
+comparison_sources:
+  - institution: University of Leeds
+    department: Linguistics
+    course_code: LING2131
+    course_title: Psycholinguistics
+    instructor_names:
+      - Chris Norton
+    term: 2025-26
+    source_url: https://catalogue.leeds.ac.uk/Module/UG/LING/2131/202526
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: completed broad undergraduate progression control accepting a single general language or psychology foundation, with six outcomes, 200 hours, essay and presentation assessment, and two formative-feedback tasks
+  - institution: University of Rochester
+    department: Brain and Cognitive Sciences
+    course_code: BCSC 152
+    course_title: Language and Psycholinguistics
+    instructor_names:
+      - Chung-Lin Martin Yang
+    term: Fall 2025
+    source_url: https://www2.bcs.rochester.edu/courses/crsinf/152/index.html
+    schedule_url: https://www2.bcs.rochester.edu/courses/crsinf/152/schedule.html
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current dated combined-survey sequence, textbook, assessment, signed-language evidence, and four-credit comparison
+  - institution: University of Essex
+    department: Language and Linguistics
+    course_code: LG215-5-SP-CO
+    course_title: English Language Processing
+    instructor_names:
+      - Stephanie Martin Vega
+    term: 2025-26 Spring
+    source_url: https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LG215&level=5&period=SP&campus=CO&year=25
+    retrieved_on: 2026-08-22
+    reuse_status: rejected-as-primary-reference-only
+    licence_name: no open reuse licence identified
+    role: deeper experiment-led comparison rejected as the local primary because it builds on separate child-development and adult-processing modules
+  - institution: University of Reading
+    department: Clinical Language Sciences and School of Psychology
+    course_code: PLMLAP
+    course_title: Language Acquisition and Processing
+    instructor_names:
+      - George Pontikas
+    term: 2026-27
+    source_url: https://www.reading.ac.uk/modules/documents?acyear=2026%252f7&modcode=PLMLAP&schoolcode=PCL+CLS%7CPCL+PSYCH
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: Level 7 ceiling for paired acquisition and processing scope, applied interpretation, 200 hours, test, formative work, and reassessment
+  - institution: Massachusetts Institute of Technology
+    department: Linguistics and Philosophy
+    course_code: "24.904"
+    course_title: Language Acquisition
+    instructor_names:
+      - Athulya Aravind
+    term: Spring 2022
+    source_url: https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/
+    retrieved_on: 2026-08-22
+    reuse_status: openly-licensed-acquisition-comparison
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    role: open acquisition-depth comparison with 24 sessions, readings, lecture notes, assessment forms, and final-paper brief
+  - institution: University of York
+    department: Language and Linguistic Science
+    course_code: LAN00027H
+    course_title: "Psycholinguistics: Language Processing"
+    instructor_names: []
+    term: 2026-27
+    source_url: https://www.york.ac.uk/students/studying/manage/programmes/module-catalogue/module/LAN00027H/latest
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current processing-depth ceiling with experimental methods, practical participation, exam, feedback, and reassessment
+
+local_use:
+  status: reference-spine
+  changes:
+    - Narrowed the title from Psycholinguistics: Acquisition and Processing to Psycholinguistics so the module is a coherent field introduction rather than a claim to two full subfield courses.
+    - Replaced Essex LG215 as primary because its two Level 4 domain foundations do not exist locally.
+    - Anchored level, credit, broad content, outcomes, teaching form, workload, textbook box, formative exercise, and examination in the published Southampton LING2002 record and its current continuity.
+    - Used Leeds only to validate a general-foundation entry route and to compare authentic assessment and feedback, not to import its extra 50 hours or tasks.
+    - Preserved Southampton's broad syllabus clusters and learning activities without inventing a weekly order.
+    - Limited local practical work to published, supplied, synthetic, or non-retained demonstration data; no participant recruitment, data collection, or student research experiment belongs to this version.
+    - Did not invent the Southampton formative exercise, exam, marking criteria, feedback, seminar plans, experiments, analytical tasks, or weekly readings.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Southampton LING2002 current module record
+    kind: current-exact-level-and-credit-module-specification
+    source_url: https://www.southampton.ac.uk/courses/2026-27/modules/ling2002
+    creator: University of Southampton and Sarah Rule as applicable
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: Southampton LING2002 complete published continuation
+    kind: outcomes-workload-readings-and-assessment-specification
+    source_url: https://www.southampton.ac.uk/courses/2027-28/modules/ling2002
+    creator: University of Southampton and Sarah Rule as applicable
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: Southampton LING2002 2026-27 reading list
+    kind: current-bibliographic-inventory
+    source_url: https://soton.rl.talis.com/lists/e047ad0c-3277-4b4e-b87a-a09cb9b72930.html
+    creator: University of Southampton and source-list contributors
+    licence_name: no open reuse licence identified for listed works
+    local_status: metadata-recorded-content-not-imported
+    local_path: reading-list.md
+  - title: Leeds LING2131 module record
+    kind: progression-assessment-feedback-and-volume-control
+    source_url: https://catalogue.leeds.ac.uk/Module/UG/LING/2131/202526
+    creator: University of Leeds and Chris Norton as applicable
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: MIT 24.904 Language Acquisition materials
+    kind: open-acquisition-depth-comparison
+    source_url: https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/
+    creator: Athulya Aravind and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: linked-not-yet-item-audited
+    local_path: null
+
+third_party_exclusions:
+  - title: Southampton formative exercise and examination
+    reason: The public module record names the forms but does not publish the questions, duration, conditions, criteria, exemplars, answers, feedback, or moderation files.
+  - title: Southampton lectures, seminars, experiments, and analytical tasks
+    reason: The public record describes these activities but does not provide teaching files or redistribution permission.
+  - title: Southampton reading-list works and digitised extracts
+    reason: Bibliographic metadata is recorded, but commercial books, handbook chapters, and digitised extracts are not open course assets and were not copied.
+  - title: Leeds essay, presentation, formative draft, and presentation-plan tasks
+    reason: The catalogue documents authentic forms and feedback but does not convey the task files or permission to reuse them.
+  - title: Essex experiment and participant data
+    reason: The former experiment-led primary is rejected; its protocol, data, and participant work are outside the local module.
+  - title: Rochester, Reading, and York teaching and assessment files
+    reason: Public course descriptions do not convey reuse permission.
+  - title: MIT third-party readings
+    reason: MIT's course-page licence does not transfer rights in cited research articles or the commercial Guasti textbook.
+
+known_gaps:
+  - The current 2026-27 Southampton page publishes exact placement and stable scope but leaves its outcomes, workload, reading, and assessment fields blank; the complete evidence comes from the same published 2027-28 continuation.
+  - Southampton publishes two broad content clusters rather than a dated or weekly teaching order; acquisition appears in outcomes and analytical activities but not as a separately ordered syllabus block.
+  - The weekly lecture and student-led seminar plans, experiments, acquisition-data tasks, speech-error tasks, and formative exercise are unavailable.
+  - The 100 percent exam lacks a public duration, question set, format, coverage map, criteria, answer strategy, grade standard, feedback route, and moderation record.
+  - The exact 150-hour allocation separates 24 teaching from 126 independent hours but does not divide independent study among reading, seminar preparation, analytical practice, formative work, revision, and examination.
+  - The 2026-27 reading list contains 29 records, many commercially restricted and some old or duplicated; only one item is explicitly mapped to a teaching week in the public metadata.
+  - Southampton's home BA includes first-year language acquisition, while Leeds independently validates comparable Level 5 breadth after one general language or psychology foundation; a psycholinguist must approve the local LING-101 entry standard at assessment level.
+  - No local accountable tutor, formative-feedback process, examiner, moderator, or reassessment process exists.
+  - No accessibility audit covers lecture and seminar material, experiments and demonstrations, first-language data, speech-error analysis, commercial readings, or examination alternatives.
+  - No named psycholinguist or external reviewer has approved the local module.

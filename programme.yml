@@ -1,0 +1,66 @@
+schema_version: 1
+programme_id: FLC-LING-HONS
+title: Free Linguistics Curriculum - Honours-Level Reference Programme
+status: design-not-approved
+claim_boundary: Workload and level references only; no academic credit or degree is awarded.
+programme_outcomes:
+  status: provisional-benchmark-derived
+  count: 14
+  record: docs/PROGRAMME_OUTCOMES.md
+reference_model:
+  uk_credits_total: 360
+  ects_equivalent_total: 180
+  notional_hours_total: 3600
+  uk_credit_hours: 10
+  standard_module_uk_credits: 15
+  project_uk_credits: 30
+
+stages:
+  - stage: foundation
+    fheq_level: 4
+    uk_credits: 120
+    modules:
+      - { id: LING-101, title: Foundations of Linguistics, credits: 15, implementation: scaffolded }
+      - { id: LING-102, title: Phonetics and Transcription, credits: 15, implementation: scaffolded }
+      - { id: LING-103, title: Phonology I, credits: 15, implementation: scaffolded }
+      - { id: LING-104, title: Morphology I, credits: 15, implementation: scaffolded }
+      - { id: LING-105, title: Syntax I, credits: 15, implementation: scaffolded }
+      - { id: LING-106, title: Semantics and Pragmatics I, credits: 15, implementation: scaffolded }
+      - { id: LING-107, title: "Language in Society: Discourse and Power", credits: 15, implementation: scaffolded }
+      - { id: LING-108, title: Core Issues and Academic Practice, credits: 15, implementation: scaffolded }
+  - stage: development
+    fheq_level: 5
+    uk_credits: 120
+    modules:
+      - { id: LING-201, title: Acoustic and Experimental Phonetics, credits: 15, implementation: scaffolded }
+      - { id: LING-202, title: "Phonology II: Prosodic Structure and Constraint-Based Analysis", credits: 15, implementation: scaffolded }
+      - { id: LING-203, title: Morphosyntactic Analysis, credits: 15, implementation: scaffolded }
+      - { id: LING-204, title: "Syntax II: Locality and Scope", credits: 15, implementation: scaffolded }
+      - { id: LING-205, title: Formal Semantics, credits: 15, implementation: scaffolded }
+      - { id: LING-206, title: Historical Linguistics and Language Change, credits: 15, implementation: scaffolded }
+      - { id: LING-207, title: Psycholinguistics, credits: 15, implementation: scaffolded }
+      - { id: LING-208, title: Research Methods and Statistics, credits: 15, implementation: scaffolded }
+  - stage: advanced
+    fheq_level: 6
+    uk_credits: 120
+    modules:
+      - { id: LING-301, title: Linguistic Typology and Diversity, credits: 15, implementation: scaffolded }
+      - { id: LING-302, title: Corpus Linguistics, credits: 15, implementation: scaffolded }
+      - { id: DEPTH-1, title: Advanced Syntactic Theory I, credits: 15, implementation: scaffolded }
+      - { id: DEPTH-2, title: Advanced Syntactic Theory II, credits: 15, implementation: scaffolded }
+      - { id: BREADTH-1, title: Linguistics of Sign Languages, credits: 15, implementation: scaffolded }
+      - { id: BREADTH-2, title: Language Documentation and Field Methods, credits: 15, implementation: scaffolded }
+      - { id: LING-399, title: Honours Research Project, credits: 30, implementation: scaffolded }
+
+parity_status:
+  volume_design: pass
+  coverage_design: provisional
+  progression_design: provisional
+  materials: fail
+  assessment: fail
+  feedback: fail
+  capstone: fail
+  accessibility: fail
+  academic_review: fail
+  external_review: fail
+  overall: fail

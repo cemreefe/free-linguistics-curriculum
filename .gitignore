@@ -1,0 +1,8 @@
+# Downloaded upstream course packages. Fetch scripts verify these separately.
+.sources/
+
+# Local operating-system metadata.
+.DS_Store
+
+# Temporary research and validation artifacts.
+tmp/

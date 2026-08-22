@@ -1,0 +1,153 @@
+schema_version: 1
+course_id: DEPTH-2
+course_title: Advanced Syntactic Theory II
+status: source-faithful-scaffold-currency-assessment-and-delivery-fail
+
+framework:
+  fheq_level: 6
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  current_mit_catalogue_units: 3-0-9
+  source_sessions: 26
+  source_weekly_contact_hours: 3
+  catalogue_model_hours: 156
+  workload_status: current-catalogue-volume-supports-local-plan-but-source-task-allocation-is-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: partial
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - DEPTH-1
+  inherited_required:
+    - LING-105
+    - LING-204
+  decision_status: source-and-current-catalogue-require-the-first-sequence-course-but-local-entry-awaits-depth-1-approval
+
+primary_source:
+  institution: Massachusetts Institute of Technology
+  department: Linguistics and Philosophy
+  course_code: "24.952"
+  course_title: Advanced Syntax
+  instructor_names:
+    - Daniel Fox
+    - Elena Anagnostopoulou
+  term: Spring 2007
+  level: graduate
+  source_url: https://ocw.mit.edu/courses/24-952-advanced-syntax-spring-2007/
+  retrieved_on: 2026-08-22
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  source_terms_url: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+
+current_continuity_source:
+  institution: Massachusetts Institute of Technology
+  course_code: "24.952"
+  course_title: Advanced Syntax
+  term: 2026-27 catalogue
+  source_url: https://catalog.mit.edu/subjects/24/
+  retrieved_on: 2026-08-22
+  role: confirms current graduate status, direct 24.951 prerequisite, 3-0-9 units, and continuing advanced movement/representation/universals function
+
+comparison_sources:
+  - institution: Stanford University
+    department: Department of Linguistics
+    course_code: LINGUIST 222B
+    course_title: Foundations of Syntactic Theory II
+    instructor_names:
+      - Boris Harizanov
+    term: 2026-27 Winter
+    source_url: https://linguistics.stanford.edu/courses
+    catalogue_url: https://bulletin.stanford.edu/courses/1408391
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current second sequence course focused on A-bar movement, locality, successive cyclicity, unbounded dependencies, cross-linguistic variation, and research-level argument
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0063
+    course_title: Readings in Syntax
+    instructor_names: []
+    term: 2026-27 planned advanced offering with 2024-25 detailed taught record
+    source_url: https://www.ucl.ac.uk/brain-sciences/pals/research/linguistics/study-linguistics/linguistics-plin-modules
+    supporting_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0063_module_information_sheet_2024-25.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current Level 6 advanced-syntax control; recent detailed offering requires two years of syntax and tests advanced theoretical claims, data analysis, theory comparison, presentation, proposal feedback, and a 3,000-word independent paper
+  - institution: University of Leeds
+    department: School of Languages, Cultures and Societies
+    course_code: LING5035M
+    course_title: Topics in Syntax
+    instructor_names:
+      - Valentina Brunetto
+    term: 2025-26
+    source_url: https://catalogue.leeds.ac.uk/Module/TP/LING/5035M/202526
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current advanced-outcome control for detailed comparative syntax, advanced terminology, formal argument, primary research, real-data analysis, and a 100-percent research squib; Level 7 rather than the local Level 6
+
+archive:
+  url: https://ocw.mit.edu/courses/24-952-advanced-syntax-spring-2007/24.952-spring-2007.zip
+  sha256: beb7a37498fb71a20c7a85557d9c23317bf6b9650355c3d32fd6d5cf8b9d14a8
+  verified_on: 2026-08-22
+  size_bytes_observed: 11815073
+  source_pdf_count_observed: 22
+  fetch_script: ../../scripts/fetch-mit-24-952.sh
+
+local_use:
+  status: adapted-reference-spine
+  changes:
+    - Preserved the explicit 24.951 prerequisite, complete 26-session movement/locality sequence, six public homework assignments, critical literature squib, required-reading map, and three-contact-hour pattern.
+    - Used current MIT catalogue continuity and Stanford's live 2026-27 222B continuation to verify that this is a genuine second advanced syntax course rather than an unrelated seminar.
+    - Used UCL's current Level 6 placement and detailed 2024-25 project architecture to test honours-level independence, theory/data comparison, and feedback expectations.
+    - Used current Leeds LING5035M to source explicit advanced-syntax outcomes for comparative analysis, formal argument, research-literature evaluation, and a research squib.
+    - Did not treat the Level 7 Leeds outcomes or the UCL transferable-skill inventory as a complete outcome map to MIT's six problems and squib, and did not invent grades, squib topics, missing notes, solutions, criteria, feedback, moderation, reassessment, or updated theory.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: MIT 24.952 Spring 2007 offline course archive
+    kind: openly-licensed-taught-course-package
+    source_url: https://ocw.mit.edu/courses/24-952-advanced-syntax-spring-2007/24.952-spring-2007.zip
+    creator: Daniel Fox, Elena Anagnostopoulou, credited contributors, and MIT OpenCourseWare as applicable
+    licence_name: CC BY-NC-SA 4.0 subject to third-party notices
+    local_status: checksum-recorded-fetch-on-demand
+    local_path: null
+
+third_party_exclusions:
+  - title: MIT reading list articles, chapters, books, manuscripts, and data excerpts
+    reason: The OCW licence does not transfer third-party rights; many required readings are commercial or separately hosted.
+  - title: Learner squibs and classroom discussion
+    reason: They are required by the syllabus but are not published or licensed for reuse.
+  - title: UCL and Stanford teaching and assessment files
+    reason: Comparison pages establish level and sequence but do not provide reusable task packages.
+
+known_gaps:
+  - The taught primary is from 2007; current catalogues confirm sequence continuity, not the currency of every phase/locality analysis, reading, empirical generalisation, or notation.
+  - Current Leeds supplies explicit advanced-syntax outcomes and recent UCL supplies exact Level 6 goals and skills, but neither is a complete outcome-to-assessment map for MIT's six problems and squib; the Leeds control is also Level 7.
+  - Six homework assignments are public, but solutions, weights, criteria, exemplars, feedback, moderation, and reassessment are absent.
+  - The literature squib has a meaningful general specification but no length, staged proposal, criteria, annotated exemplar, or feedback object.
+  - Notes are absent for several sessions, including portions of superiority, remnant movement, pied-piping, gapping, and parasitic gaps; required readings are expected to carry substantial teaching load.
+  - The current 3-0-9 model supports 156 hours, but the 2007 source has no task-level workload allocation.
+  - Local progression depends on DEPTH-1, which is itself unapproved; FHEQ Level 6 demand and non-duplication from LING-204's locality-and-scope work are not yet certified.
+  - Many readings are commercial or old; no complete lawful current reading set exists locally.
+  - No audit covers cross-linguistic data provenance, informal judgements, theory limitations, dense notation, tree diagrams, scanned PDFs, or accessible alternatives.
+  - No named syntactician or external reviewer has approved the pathway's currency, level, coverage, assessment, or completion standard.

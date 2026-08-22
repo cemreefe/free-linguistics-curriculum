@@ -1,0 +1,5 @@
+# Reference-only university records used by the capstone comparison
+https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0025_module_information_sheet_2022-23.pdf
+https://catalog.yale.edu/ycps/courses/ling/
+https://catalog.mit.edu/subjects/24/
+https://www.drps.ed.ac.uk/26-27/dpt/utlings.htm

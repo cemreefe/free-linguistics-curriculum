@@ -1,0 +1,177 @@
+schema_version: 1
+course_id: LING-103
+course_title: Phonology I
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 4
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_weekly_contact_hours: 3
+  source_credit_value: 15
+  workload_status: credit-supported-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: not-applicable
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  required:
+    - LING-101
+    - LING-102
+  decision_status: supported-by-ucl-and-ucla-source-sequences-awaiting-academic-review
+
+primary_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0062
+  course_title: Introduction to Phonology
+  instructor_names:
+    - Andrew Mark Lamont
+  term: 2026-27
+  source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-phonology/PLIN0062
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+
+supporting_source:
+  institution: University College London
+  course_code: PLIN0062
+  course_title: Introduction to Phonetics and Phonology B
+  instructor_names:
+    - Florian Breit
+  term: 2020-21
+  source_url: https://www.ucl.ac.uk/pals/sites/pals/files/plin0062_and_plin0074_module_information_sheet_1.pdf
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: public historical specification for sequence, assessments, teaching pattern, workload expectation, and feedback forms
+
+comparison_sources:
+  - institution: University of California, Los Angeles
+    department: Linguistics
+    course_code: LING 120A
+    course_title: Phonology I
+    instructor_names:
+      - Kie Zuraw
+    term: Fall 2026
+    source_url: https://linguistics.ucla.edu/undergraduate-courses/
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LINGUIS 111
+    course_title: Phonology
+    instructor_names: []
+    term: 2024-25 catalogue
+    source_url: https://guide.berkeley.edu/courses/linguis/
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: Massachusetts Institute of Technology
+    department: Linguistics and Philosophy
+    course_code: "24.901"
+    course_title: Language and Its Structure I - Phonology
+    instructor_names:
+      - Michael Kenstowicz
+    term: Fall 2010
+    source_url: https://ocw.mit.edu/courses/24-901-language-and-its-structure-i-phonology-fall-2010/
+    retrieved_on: 2026-08-22
+    reuse_status: open-reference-and-practice-comparison
+    licence_name: CC BY-NC-SA 4.0 subject to asset notices
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0066
+    course_title: Intermediate Phonology
+    instructor_names:
+      - Andrew Mark Lamont
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-phonology/PLIN0066
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+
+supplemental_open_source:
+  title: Essentials of Linguistics, second edition - Chapter 4, Phonology
+  authors:
+    - Catherine Anderson
+    - Bronwyn Bjorkman
+    - Derek Denis
+    - Julianne Doner
+    - Margaret Grant
+    - Nathan Sanders
+    - Ai Taniguchi
+  source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/4-phonology/
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  role: open introductory exposition, exercises, and answer-supported checks; not a taught-course substitute
+
+local_use:
+  status: reference-spine-with-open-supplement
+  changes:
+    - Used the current UCL catalogue for present level, scope, outcomes, and assessment count.
+    - Used the 2020-21 UCL specification only where it publishes fuller historical sequence and delivery evidence.
+    - Added UCLA and Berkeley comparisons, current UCL PLIN0066 as the exact Level 5 progression boundary, and MIT 24.901 as open practice evidence.
+    - Identified the exact open chapter supporting introductory analysis.
+    - Recorded restricted teaching files, commercial readings, missing briefs, feedback, accessibility, progression, workload allocation, and review as gaps.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Current UCL PLIN0062 module catalogue record
+    kind: official-module-specification
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-phonology/PLIN0062
+    creator: University College London
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: UCL PLIN0062 and PLIN0074 module information sheet
+    kind: historical-module-specification
+    source_url: https://www.ucl.ac.uk/pals/sites/pals/files/plin0062_and_plin0074_module_information_sheet_1.pdf
+    creator: Florian Breit and University College London
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: Essentials of Linguistics 2e, Chapter 4
+    kind: open-textbook-chapter
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/4-phonology/
+    creator: Catherine Anderson and co-authors
+    licence_name: CC BY-NC-SA 4.0 except where otherwise noted
+    local_status: linked
+    local_path: null
+
+third_party_exclusions:
+  - title: Introductory Phonology
+    authors: Bruce Hayes
+    publication_year: 2009
+    reason: Commercial UCL core text; bibliographic reference only.
+  - title: Understanding Phonology
+    authors: Carlos Gussenhoven and Haike Jacobs
+    reason: Commercial source reading; bibliographic reference only.
+  - title: UCL Moodle worksheets, recordings, problem sets, and examinations
+    reason: Restricted to enrolled users and absent from the public package.
+
+known_gaps:
+  - Public source files do not include the authentic problem sets, take-home examination, criteria, or solutions.
+  - The current 2026-27 topic envelope is broader than the dated 2020-21 schedule and requires a currency reconciliation.
+  - The source core text is commercial and the open chapter does not cover every advanced topic in the current envelope.
+  - No accountable local feedback route reproduces the source tutorial and tutor responses.
+  - The architectural boundary with LING-202 is source-supported, but its actual assessment demand is not approved by a phonologist.
+  - No task-level 150-hour map or accessibility audit exists.
+  - No named academic reviewer has approved the source combination.

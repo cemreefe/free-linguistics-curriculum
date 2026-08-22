@@ -1,0 +1,241 @@
+schema_version: 1
+course_id: LING-301
+course_title: Linguistic Typology and Diversity
+status: source-locked-scaffold-workload-allocation-and-cross-modal-fail
+
+framework:
+  fheq_level: 6
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_documented_hours: 103
+  source_hours_short_of_local_target: 47
+  source_contact_hours: 30
+  source_project_hours: 13
+  source_assignment_hours: 60
+  workload_status: volume-supported-by-authentic-150-hour-comparison-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-103
+    - LING-104
+    - LING-105
+    - LING-203
+    - LING-208
+  provisional_recommended:
+    - LING-102
+    - LING-106
+    - LING-107
+    - LING-206
+  decision_status: current-comparisons-require-core-phonology-morphology-syntax-and-analysis-but-local-level-6-progression-and-overlap-need-review
+
+primary_source:
+  institution: The Chinese University of Hong Kong
+  department: Linguistics and Modern Languages
+  course_code: LING4401
+  course_title: "Special Topics in Linguistics: Language Typology"
+  instructor_names:
+    - Alexander Smith
+  teaching_assistant_names:
+    - Wang Jiahong
+    - Xie Qian
+  term: First Term 2021-22
+  source_url: https://ling.cuhk.edu.hk/files/lin_course_outlines/2122_1/LING4401.pdf
+  retrieved_on: 2026-08-22
+  sha256_observed: 3f204987506ca4bfb538277b4bd1b137a6feeb7a751c1bcdd5a4e7499fd7c76c
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+
+comparison_sources:
+  - institution: University of Malta
+    department: Institute of Linguistics and Language Technology
+    course_code: LIN3010
+    course_title: Language Typology and Universals
+    instructor_names: []
+    term: 2026-27
+    source_url: https://www.um.edu.mt/courses/studyunit/LIN3010
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current explicit EQF/MQF Level 6 comparison for universals, sampling, genetic and areal bias, core prerequisites, readings, and assignment assessment
+  - institution: University of California, Santa Cruz
+    department: Linguistics
+    course_code: LING 124
+    course_title: Language Typology
+    instructor_names:
+      - Maziar Toosarvandani
+    term: 2026-27 catalogue
+    source_url: https://catalog.ucsc.edu/en/current/general-catalog/courses/ling-linguistics/upper-division
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current five-credit upper-division scope and phonology-plus-syntax prerequisite control
+  - institution: University of California, Santa Cruz
+    department: Linguistics
+    course_code: LING 124
+    course_title: Language Typology
+    instructor_names:
+      - Matt Wagers
+      - Steven Foley
+    term: Winter 2020
+    source_url: https://people.ucsc.edu/~mwagers/ling124-w20-syllabus.pdf
+    retrieved_on: 2026-08-22
+    sha256_observed: 24398780a666405b72a9a324b3d463f7e416771ae8bd9f912bd3a28327f1950b
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: detailed six-homework and staged unfamiliar-language-paper comparison with writing and interlinear-glossing conventions
+  - institution: Northwestern University
+    department: Linguistics
+    course_code: 341-0-20
+    course_title: Language Typology
+    instructor_names:
+      - Michael Tabatowski
+    term: Fall 2025
+    source_url: https://class-descriptions.northwestern.edu/5000/WCAS/LING/10904
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current upper-level phonology-morphology-syntax-semantics scope and homework-midterm-take-home-final comparison
+  - institution: Uppsala University
+    department: Linguistics and Philology
+    course_code: 5LN243
+    course_title: Language Typology
+    instructor_names: []
+    term: Spring 2026
+    source_url: https://www.uu.se/en/study/syllabus?query=52209
+    reading_list_url: https://www.uu.se/en/study/reading-list?query=10225
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current first-cycle 7.5-credit comparison with Croft 2003 as the compulsory text
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0036
+    course_title: Linguistics of Sign Languages
+    instructor_names: []
+    term: 2026-27 planned offering
+    source_url: https://www.ucl.ac.uk/brain-sciences/pals/research/linguistics/study-linguistics/linguistics-plin-modules
+    supporting_url: https://www.ucl.ac.uk/pals/sites/pals/files/plin0036_module_information_sheet_2024-25.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current 15-credit Level 6 cross-modal control showing that sign-language linguistics is a substantive advanced module, not an inferred addition to spoken-language typology
+
+source_readings:
+  primary_recommended:
+    - Bernard Comrie (1989), Language Universals and Linguistic Typology, second edition
+    - Jae Jung Song (ed.) (2011), The Oxford Handbook of Linguistic Typology
+  current_uppsala_compulsory:
+    - William Croft (2003), Typology and Universals, second edition
+  current_malta_main:
+    - Bernard Comrie (1989), Language Universals and Linguistic Typology, second edition
+  access_status: commercial-reference-only
+
+workload_policy_source:
+  institution: University of California, Santa Cruz
+  title: Planning Your Academic Program
+  source_url: https://catalog.ucsc.edu/current/general-catalog/undergraduate-information/undergraduate-academic-program/planning-your-academic-program/
+  retrieved_on: 2026-08-22
+  evidence: current five-credit LING 124 at three hours per week per credit over a ten-week quarter supports 150 hours
+
+supplemental_open_data:
+  - title: Grambank
+    source_url: https://grambank.clld.org/
+    release_url: https://doi.org/10.5281/zenodo.7740139
+    licence_name: CC BY 4.0
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    role: candidate open grammatical-feature data; no source assignment has yet been lawfully mapped to it
+  - title: Glottolog 5.3
+    source_url: https://glottolog.org/meta/downloads
+    release_url: https://doi.org/10.5281/zenodo.18840935
+    licence_name: CC BY 4.0
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    role: candidate open classification, identifier, and bibliography data for sampling checks; not a substitute for grammar consultation
+
+local_use:
+  status: reference-spine-with-open-data-candidates
+  changes:
+    - Preserved CUHK's published learning outcomes, nine-topic problem-set sequence, report and presentation architecture, take-home final, readings, staffing, and 103-hour allocation.
+    - Recorded the source's inconsistent reference to a midterm even though the assessment table allocates no midterm weight.
+    - Used current Malta evidence to test honours-level outcomes and genetic and areal sampling bias rather than silently adding those outcomes to the CUHK course.
+    - Used current UCSC, Northwestern, and Uppsala records to test scope, prerequisites, assessment genres, and textbook expectations.
+    - Reclassified workload from fail to partial because the detailed UCSC typology course and current UCSC credit policy jointly support an authentic 150-hour volume, while retaining CUHK's 47-hour task-allocation deficit as unresolved.
+    - Used UCL's separate Level 6 sign-language module to reject token or inferred cross-modal coverage.
+    - Identified Grambank and Glottolog as licensed data candidates without inventing exercises, sampling protocols, or answer keys.
+    - Did not invent weekly problems, report requirements, examination questions, criteria, feedback, reassessment, signed-language tasks, or a synthetic allocation for CUHK's 47 undocumented hours.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: CUHK LING4401 First Term 2021-22 course outline
+    kind: detailed-taught-course-outline
+    source_url: https://ling.cuhk.edu.hk/files/lin_course_outlines/2122_1/LING4401.pdf
+    creator: Alexander Smith and The Chinese University of Hong Kong as applicable
+    licence_name: no open reuse licence identified
+    local_status: checksum-recorded-not-copied
+    local_path: null
+  - title: UCSC LING 124 Winter 2020 syllabus
+    kind: detailed-comparison-syllabus
+    source_url: https://people.ucsc.edu/~mwagers/ling124-w20-syllabus.pdf
+    creator: Matt Wagers, Steven Foley, and the University of California as applicable
+    licence_name: no open reuse licence identified
+    local_status: checksum-recorded-not-copied
+    local_path: null
+  - title: Grambank current release
+    kind: open-typological-dataset
+    source_url: https://doi.org/10.5281/zenodo.7740139
+    creator: The Grambank Consortium
+    licence_name: CC BY 4.0
+    local_status: linked-not-imported-or-task-mapped
+    local_path: null
+  - title: Glottolog 5.3
+    kind: open-language-metadata-and-bibliography-dataset
+    source_url: https://doi.org/10.5281/zenodo.18840935
+    creator: Harald Hammarstroem, Robert Forkel, Martin Haspelmath, Sebastian Bank, and contributors
+    licence_name: CC BY 4.0
+    local_status: linked-not-imported-or-task-mapped
+    local_path: null
+
+third_party_exclusions:
+  - title: CUHK lecture notes, examples, practice problems, homework, report files, presentations, and take-home examination
+    reason: The outline says these existed or describes their forms, but the files are not public and no reuse permission was identified.
+  - title: CUHK firsthand language data
+    reason: The outline promises real and sometimes firsthand data without publishing provenance, consent, community authority, sensitivity, or reuse terms.
+  - title: Commercial typology books and handbook chapters
+    reason: Citations and course adoption do not convey permission to copy their contents.
+  - title: UCSC homework and final-paper teaching files
+    reason: The public syllabus describes six assignments and a paper but does not publish their prompts or license them for reuse.
+  - title: UCL sign-language teaching and assessment materials
+    reason: The current offering and historical scope sheet are comparison evidence only; they do not provide reusable course assets.
+  - title: Grambank and Glottolog source grammars and bibliographic works
+    reason: Dataset licences do not transfer rights in the underlying grammars, articles, or other cited works.
+
+known_gaps:
+  - CUHK's authentic source workload totals 103 hours, 47 short of the 150-hour local module target; UCSC independently supports the total volume but does not allocate CUHK's missing hours.
+  - The CUHK description mentions a midterm, but the assessment table and weights contain no midterm; the authoritative assessment architecture needs clarification.
+  - The nine homework prompts, report brief, presentation brief, take-home final, criteria, answers, exemplars, moderation, feedback, and reassessment are unavailable.
+  - CUHK recommends two commercial references but publishes no week-to-reading map; Uppsala and Malta reading choices are comparisons, not silent replacements.
+  - The primary sequence practises many structural domains but does not explicitly teach representative sampling, independence controls, database limitations, or genetic and areal bias at the depth required by current Malta outcomes.
+  - No primary task analyses signed-language data or compares signed and spoken modalities; UCL's separate 15-credit Level 6 module demonstrates the scale of the missing work.
+  - The boundary from LING-203 is unresolved because both courses include morphological typology, role relations, marking, voice, word order, relative clauses, and unfamiliar-language description.
+  - Original research in the source report could involve speakers, signers, communities, recordings, archives, or sensitive language data, but no local ethics or data-governance authority exists.
+  - No accessibility audit covers commercial books, interlinear glossing, dense unfamiliar-language data, maps, databases, presentations, take-home exams, or signed-language media.
+  - No named typologist, sign-language linguist, data-methods specialist, or accessibility reviewer has approved the local level, scope, prerequisites, source combination, or assessment coverage.

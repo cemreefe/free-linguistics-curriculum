@@ -1,0 +1,182 @@
+schema_version: 1
+course_id: LING-106
+course_title: Semantics and Pragmatics I
+status: source-faithful-scaffold
+
+framework:
+  fheq_level: 4
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_units: 4
+  source_weekly_class_hours: 2.67
+  source_policy_model_hours: 120
+  workload_status: source-volume-supported-thirty-hour-local-gap
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: partial
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  required:
+    - LING-101
+  recommended:
+    - LING-105
+  logic_support_required_if_no_prior_logic: true
+  decision_status: source-supported-awaiting-academic-review
+
+primary_source:
+  institution: Stanford University
+  department: Linguistics
+  course_code: LINGUIST 130A
+  course_title: Introduction to Semantics and Pragmatics
+  instructor_names:
+    - Christopher Potts
+  term: Winter 2025
+  source_url: https://web.stanford.edu/class/linguist130a/
+  retrieved_on: 2026-08-22
+  licence_name: CC BY-SA 4.0 on course-site footer; asset-level and third-party exceptions apply
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+  source_terms_url: https://www.stanford.edu/site/terms/
+
+comparison_sources:
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0001
+    course_title: Introduction to Semantics and Pragmatics A
+    instructor_names:
+      - Yasutada Sudo
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-semantics-and-pragmatics-a/PLIN0001
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0011
+    course_title: Introduction to Semantics and Pragmatics B
+    instructor_names:
+      - Nausika Pouscoulous
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-semantics-and-pragmatics-b/PLIN0011
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: Massachusetts Institute of Technology
+    department: Linguistics and Philosophy
+    course_code: "24.903"
+    course_title: Language and Its Structure III - Semantics and Pragmatics
+    instructor_names:
+      - Kai von Fintel
+    term: Spring 2005
+    source_url: https://ocw.mit.edu/courses/24-903-language-and-its-structure-iii-semantics-and-pragmatics-spring-2005/
+    retrieved_on: 2026-08-22
+    reuse_status: open-reference-and-progression-comparison
+    licence_name: CC BY-NC-SA 4.0 subject to asset notices
+
+supplemental_open_source:
+  title: Essentials of Linguistics, second edition - Chapters 7 and 8
+  authors:
+    - Catherine Anderson
+    - Bronwyn Bjorkman
+    - Derek Denis
+    - Julianne Doner
+    - Margaret Grant
+    - Nathan Sanders
+    - Ai Taniguchi
+  source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  role: open introductory exposition, exercises, and answer-supported checks
+
+archive:
+  source_url: https://web.stanford.edu/class/linguist130a/
+  manifest_sha256: 82b47dfff17fdcc273043146b0ee55e35c31169e536897444b8e11c7645bd606
+  verified_on: 2026-08-22
+  file_count_excluding_manifest: 48
+  size_bytes_observed: 11964416
+  fetch_script: ../../scripts/fetch-stanford-ling130a.sh
+  exclusions:
+    - restricted/readings
+    - Canvas
+    - Ed discussion forum
+    - Overleaf
+    - YouTube
+    - all external URLs
+
+local_use:
+  status: linked-and-archived-source-created-assets
+  changes:
+    - Preserved the source ten-week order and undergraduate assessment route.
+    - Archived only first-party relative course-created paths and recorded a manifest checksum.
+    - Excluded third-party readings and external services from the archive.
+    - Added current UCL comparisons and MIT 24.903 as the Level 5 progression boundary.
+    - Restricted natural/private data and human-data project options pending ethics review.
+    - Recorded outcomes, workload, criteria, feedback, accessibility, progression, and academic review as unresolved.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Course home and schedule
+    kind: syllabus-and-calendar
+    source_url: https://web.stanford.edu/class/linguist130a/
+    creator: Christopher Potts
+    licence_name: CC BY-SA 4.0 course-site footer
+    local_status: archived
+    local_path: null
+  - title: Topic handouts and semantic grammar code
+    kind: teaching-materials
+    source_url: https://web.stanford.edu/class/linguist130a/
+    creator: Christopher Potts
+    licence_name: CC BY-SA 4.0 course-site footer; asset audit incomplete
+    local_status: archived
+    local_path: null
+  - title: Seven assignments, two exams, and project guidance
+    kind: authentic-assessments
+    source_url: https://web.stanford.edu/class/linguist130a/
+    creator: Christopher Potts
+    licence_name: CC BY-SA 4.0 course-site footer; asset audit incomplete
+    local_status: archived
+    local_path: null
+  - title: Section exercises and solved practice
+    kind: formative-practice-and-solutions
+    source_url: https://web.stanford.edu/class/linguist130a/section.html
+    creator: Christopher Potts and Stanford teaching team
+    licence_name: CC BY-SA 4.0 course-site footer; asset audit incomplete
+    local_status: archived
+    local_path: null
+
+third_party_exclusions:
+  - title: Published articles and book chapters under restricted/readings
+    reason: Public reachability and a course-page licence do not transfer third-party publication rights.
+  - title: Canvas submissions and internal course information
+    reason: Restricted service; not public or reusable.
+  - title: Ed discussion and source-delivery feedback
+    reason: Restricted service and student interaction; not part of the public archive.
+  - title: YouTube screencasts and external podcasts
+    reason: Separate platform and asset-specific rights require independent audit.
+
+known_gaps:
+  - The source publishes a description but not a measurable undergraduate outcome set.
+  - Stanford's four-unit policy supports approximately 120 hours, leaving a 30-hour local gap.
+  - No complete marking rubric, summative solutions, moderation, or reassessment package is public.
+  - The relationship among assignments 5-7, the final exam, and the optional project needs source-owner or academic confirmation.
+  - The source human feedback system cannot be reproduced by public files.
+  - Natural/private examples, reference-game data, corpora, and experimental options require ethics and privacy decisions.
+  - PDFs, mathematical notation, videos, Python, and attendance-based exercises need an accessibility audit and equivalents.
+  - Progression into LING-205 must remove duplication and verify formal prerequisites.
+  - No named academic reviewer has approved the adaptation.

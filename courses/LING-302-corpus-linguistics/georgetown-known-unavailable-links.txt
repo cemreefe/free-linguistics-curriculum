@@ -1,0 +1,4 @@
+# Linked from the Spring 2026 Georgetown schedule but unavailable on 2026-08-22.
+# Relative to https://people.cs.georgetown.edu/nschneid/cosc5402/s26/
+19_srl_slides.pdf
+23_context.pdf

@@ -1,52 +1,132 @@
 # Free linguistics curriculum
 
-Free &amp; open source linguistics curriculum.
+An attributed, source-led linguistics curriculum assembled from real university
+courses and openly licensed scholarly material.
 
-### Required Subject Common to Both Tracks
-| Subject Code | Subject Name                            | Notes                                     | 
-|--------------|-----------------------------------------|-------------------------------------------|
-| 24.900       | Introduction to Linguistics (CI-H)      | 24.900 and 24.9000 are equivalent; credit cannot be received for both. |
-| 24.9000      | How Language Works                      |                                           |
+This project does **not** use generated prose as a substitute for academic course
+design. Its default workflow is to adopt or minimally adapt materials that have
+actually been taught, preserve their reading and assessment structure, and record
+the provenance and licence of every item.
 
----
+## Current status
 
-### Required Subjects for Linguistics Track
-| Subject Code | Subject Name                                             |
-|--------------|----------------------------------------------------------|
-| 24.901       | Language and Its Structure I: Phonology                  |
-| 24.902       | Language and Its Structure II: Syntax                    |
-| 24.903       | Language and Its Structure III: Semantics and Pragmatics |
-| 24.918       | Workshop in Linguistic Research (CI-M)                   |
+The repository is in its foundation stage:
 
----
+- the programme architecture has been benchmarked against six university
+  linguistics curricula and the 2023 QAA Linguistics benchmark;
+- reuse and provenance rules are in place;
+- all 23 module packages have source-faithful, source-locked, or governance
+  scaffolds, including a linked advanced-syntax pathway, dedicated signed-language
+  breadth, field methods, and the honours-project record;
+- a three-level, 360-credit reference architecture is defined; and
+- no module has yet passed academic review or become delivery-ready.
 
-### Linguistic Analysis (Choose One)
-| Subject Code | Subject Name                              | Notes          |
-|--------------|-------------------------------------------|----------------|
-| 24.909       | Field Methods in Linguistics (LAB, CI-M)  |                |
-| 24.910       | Advanced Topics in Linguistic Analysis (CI-M) |            |
-| 24.914       | Language Variation and Change (CI-M)      |                |
+See [the curriculum architecture](docs/CURRICULUM.md),
+[architecture review](docs/ARCHITECTURE_REVIEW.md),
+[degree-parity standard](docs/DEGREE_PARITY_STANDARD.md), current
+[parity audit](docs/PARITY_AUDIT.md), and
+[source-course roadmap](docs/SOURCE_ROADMAP.md). The per-module result is the
+[course completion and gap ledger](docs/COURSE_STATUS.md); the dependency-ordered
+remediation sequence is the [delivery-readiness critical path](docs/DELIVERY_READINESS_PLAN.md).
 
----
+The machine-readable structure is in [programme.yml](programme.yml), and the
+benchmark-derived graduate capabilities are in the
+[programme outcome map](docs/PROGRAMME_OUTCOMES.md). Programme assessment
+requirements are tracked in [the assessment map](docs/ASSESSMENT_MAP.md).
 
-### Philosophy, Cognition, and Computation (Choose One)
-| Subject Code | Subject Name                                      | Notes                       |
-|--------------|---------------------------------------------------|-----------------------------|
-| 6.4100       | Artificial Intelligence (formerly 6.034)          |                             |
-| 6.3900       | Introduction to Machine Learning (formerly 6.036) |                             |
-| 6.8611       | Quantitative Methods for Natural Language Processing (formerly 6.806) |         |
-| 9.19         | Computational Psycholinguistics                   |                             |
-| 24.08J       | Philosophical Issues in Brain Science (CI-H)      |                             |
-| 24.09        | Minds and Machines (CI-H)                         |                             |
-| 24.141       | Logic I (formerly 24.241)                         |                             |
-| 24.251       | Introduction to Philosophy of Language (CI-M)     |                             |
+## Curriculum shape
 
----
+The earlier twelve-course sketch was too small and insufficiently progressive for
+a full-degree comparison. The working target is now:
 
-### Experimental Results (Choose One)
-| Subject Code | Subject Name                                |
-|--------------|---------------------------------------------|
-| 24.904       | Language Acquisition                        |
-| 24.905J      | Psycholinguistics                           |
-| 24.906J      | The Linguistic Study of Bilingualism (CI-H) |
-| 24.915       | Linguistic Phonetics                        |
+- 360 UK credits / 180 ECTS-equivalent credits;
+- 3,600 notional hours;
+- eight Level 4 foundation modules;
+- eight Level 5 development modules;
+- six Level 6 taught modules, including linked advanced depth; and
+- one 30-credit honours research project.
+
+These are planning values, not awarded academic credit. A module counts only after
+its real-world source courses, materials, assessments, permissions, workload,
+support, and academic review have been documented.
+
+## Start the first course
+
+Open [LING-101 Foundations of Linguistics](courses/LING-101-foundations/README.md).
+The guide points directly to MIT's lecture notes, videos, assignments, and readings.
+
+To download MIT's official offline course package and verify it against the recorded
+SHA-256 digest:
+
+```sh
+bash scripts/fetch-mit-24-900.sh
+```
+
+The 24 MB package is unpacked under `.sources/`, which is intentionally ignored by
+Git. Videos remain available from MIT's download page and are not included in the
+offline archive.
+
+Additional source-faithful scaffolds are
+[LING-102 Phonetics and Transcription](courses/LING-102-phonetics-transcription/README.md),
+[LING-103 Phonology I](courses/LING-103-phonology-i/README.md),
+[LING-104 Morphology I](courses/LING-104-morphology-i/README.md),
+[LING-105 Syntax I](courses/LING-105-syntax-i/README.md),
+[LING-106 Semantics and Pragmatics I](courses/LING-106-semantics-pragmatics-i/README.md),
+[LING-107 Language in Society: Discourse and Power](courses/LING-107-language-society-discourse-power/README.md),
+[LING-108 Core Issues and Academic Practice](courses/LING-108-core-issues-academic-practice/README.md),
+[LING-201 Acoustic and Experimental Phonetics](courses/LING-201-acoustic-experimental-phonetics/README.md),
+[LING-202 Phonology II: Prosodic Structure and Constraint-Based Analysis](courses/LING-202-phonology-ii/README.md),
+[LING-203 Morphosyntactic Analysis](courses/LING-203-morphosyntactic-analysis/README.md),
+[LING-204 Syntax II: Locality and Scope](courses/LING-204-syntax-ii/README.md),
+[LING-205 Formal Semantics](courses/LING-205-formal-semantics/README.md),
+[LING-206 Historical Linguistics and Language Change](courses/LING-206-historical-linguistics-language-change/README.md),
+[LING-207 Psycholinguistics](courses/LING-207-psycholinguistics-acquisition-processing/README.md),
+[LING-208 Research Methods and Statistics](courses/LING-208-research-methods-statistics/README.md),
+[LING-301 Linguistic Typology and Diversity](courses/LING-301-linguistic-typology-diversity/README.md),
+[LING-302 Corpus Linguistics](courses/LING-302-corpus-linguistics/README.md),
+[DEPTH-1 Advanced Syntactic Theory I](courses/DEPTH-1-advanced-syntactic-theory-i/README.md),
+[DEPTH-2 Advanced Syntactic Theory II](courses/DEPTH-2-advanced-syntactic-theory-ii/README.md),
+[BREADTH-1 Linguistics of Sign Languages](courses/BREADTH-1-linguistics-of-sign-languages/README.md), and
+[BREADTH-2 Language Documentation and Field Methods](courses/BREADTH-2-language-documentation-field-methods/README.md).
+The [LING-399 Honours Research Project](courses/LING-399-honours-research-project/README.md)
+is a source-compared governance scaffold and remains unusable until qualified
+supervision, ethics review, and independent examination actually exist.
+
+## Validate the architecture
+
+Run all four structural checks after changing the programme or a course record:
+
+```sh
+ruby scripts/check-programme.rb
+ruby scripts/check-course-records.rb
+ruby scripts/check-course-status.rb
+ruby scripts/check-yaml-duplicates.rb
+```
+
+These checks detect inconsistent credits, levels, module IDs, source-comparison
+counts, parity-gate metadata, incomplete scaffold file sets, duplicate YAML
+keys, and drift between course records and the public completion ledger. Passing
+them does not turn a failed academic gate into a pass.
+
+## Rules of the project
+
+- Read [the reuse policy](docs/REUSE_POLICY.md) before importing anything.
+- Record each source using [the source record template](SOURCE_RECORD_TEMPLATE.yml).
+- Publicly visible does not mean openly licensed.
+- Commercial textbook references may be retained, but their contents may not be
+  copied without permission.
+- New academic content requires a named human reviewer with relevant expertise.
+- Contributions must follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Independence
+
+This project is independent. Attribution to a university or instructor identifies
+a source; it does not imply sponsorship, affiliation, approval, or endorsement.
+University names and logos must not be used as project branding.
+
+## Licence
+
+Except where an item says otherwise, educational content is available under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Small
+software utilities in `scripts/` are available under the MIT License. See
+[LICENSE.md](LICENSE.md) for details.

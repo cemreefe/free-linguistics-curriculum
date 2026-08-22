@@ -1,0 +1,47 @@
+# Active first-party-hosted links from UCSC LING 105 Spring 2021
+# Observed live (HTTP 200 after redirects): 2026-08-22
+# Relative to https://babel.ucsc.edu/~hank/
+# Hosting does not establish ownership or permission.
+105/105.syllabus
+105/ex2.hungarian.pdf
+105/2.turkish
+esperanto.pdf
+105/nida_aztec.pdf
+105/2.TURKISH
+105/3.turkish
+105/dinka.pdf
+105/wedel_tk_redup.pdf
+105/sr_3_30_21
+105/sr_4_6_21
+105/sr_4_13_21
+105/sr_5_4_21
+105/section_plan_5_11_21
+105/6.turkish
+105/7.turkish
+105/assignment3.key
+105/6.turkish.help
+105/7.turkish.help
+105/dont_try
+105/aggl_infl.pdf
+105/4.spanish
+105/5.spanish
+105/2.swahili
+105/swahili_exercise
+105/section_plan_4_27_21
+105/swahili_passive
+105/5.chamorro
+105/6.chamorro
+105/6.german
+105/7.german
+105/7.spanish
+105/8.exercise
+105/8.tzotzil
+105/105.problems/hungarian_morrison.pdf
+105/105.problems/hungarian_morrison_solution.pdf
+105/105.problems/maori_heekin.pdf
+105/105.problems/latin_peoples.pdf
+105/105.problems/italian_oleary.pdf
+105/105.problems/bavarian_sheets.pdf
+105/105.problems/german_kraus.pdf
+105/105.problems/turk_jap_causatives.pdf
+105/105.handout

@@ -1,0 +1,190 @@
+schema_version: 1
+course_id: LING-102
+course_title: Phonetics and Transcription
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 4
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_weekly_contact_hours: 3
+  source_credit_value: 15
+  workload_status: credit-and-comparison-supported-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: not-applicable
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  required:
+    - LING-101
+  decision_status: awaiting-academic-review
+
+primary_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0061
+  course_title: Introduction to Phonetics
+  instructor_names:
+    - James White
+  term: 2026-27
+  source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-phonetics-and-phonology-a/PLIN0061
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+
+supporting_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0061
+  course_title: Introduction to Phonetics
+  instructor_names:
+    - Jamie White
+  term: 2024-25
+  source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0061_module_information_sheet_2024-25.pdf
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: recent detailed source for the complete ten-week sequence, quiz and oral-production assessment forms, practice, feedback, textbook, and workload expectation
+
+comparison_sources:
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PALS0009
+    course_title: Principles of Phonetic Science
+    instructor_names:
+      - Chris Carignan
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-phonetics/PALS0009
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current exact-credit Level 4/5 instrumental-skills and progression-risk control
+  - institution: Stanford University
+    department: Linguistics
+    course_code: LINGUIST 105
+    course_title: Phonetics
+    instructor_names: []
+    term: current 2026-27 catalogue
+    source_url: https://bulletin.stanford.edu/courses/1208071
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LING 110
+    course_title: Introduction to Phonetics and Phonology
+    instructor_names:
+      - Keith Johnson
+    term: Autumn 2016
+    source_url: https://linguistics.berkeley.edu/~kjohnson/ling110/syllabus18.html
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: University of Warwick
+    department: Applied Linguistics
+    course_code: ET229-15
+    course_title: Phonetics and Phonology
+    instructor_names:
+      - Christopher Strelluf
+    term: 2021-22 catalogue
+    source_url: https://courses.warwick.ac.uk/modules/2021/ET229-15
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+
+supplemental_open_source:
+  title: Essentials of Linguistics, second edition - Chapter 3, Phonetics
+  authors:
+    - Catherine Anderson
+    - Bronwyn Bjorkman
+    - Derek Denis
+    - Julianne Doner
+    - Margaret Grant
+    - Nathan Sanders
+    - Ai Taniguchi
+  source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/3-phonetics/
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  role: open exposition, examples, exercises, audio, and answer-supported checks; not a taught-course substitute
+
+local_use:
+  status: reference-spine-with-open-supplement
+  changes:
+    - Preserved UCL's published Level 4 objectives, topic envelope, teaching pattern, and assessment split without inventing missing detail.
+    - Added the recent public UCL sheet for the complete ten-week order, nine-quiz and oral-production assessment form, practice model, feedback, textbook, and workload expectation.
+    - Added current UCL PALS0009 plus Stanford, Berkeley, and Warwick comparisons for scope, assessment, workload, and progression checks.
+    - Identified the exact open textbook chapter that can support the published content.
+    - Excluded consultant and participant research from the local source design; the UCL assessment requires learner production rather than human-subject research.
+    - Recorded missing teaching files, briefs, criteria, feedback, accessibility, workload allocation, and review as failures.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: UCL PLIN0061 module catalogue record
+    kind: official-module-specification
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-phonetics-and-phonology-a/PLIN0061
+    creator: University College London
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: UCL PLIN0061 2024-25 module information sheet
+    kind: recent-detailed-specification
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0061_module_information_sheet_2024-25.pdf
+    creator: Jamie White and University College London
+    licence_name: no open reuse licence identified
+    local_status: summarized-reference
+    local_path: null
+  - title: Essentials of Linguistics 2e, Chapter 3
+    kind: open-textbook-chapter
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/3-phonetics/
+    creator: Catherine Anderson and co-authors
+    licence_name: CC BY-NC-SA 4.0 except where otherwise noted
+    local_status: linked
+    local_path: null
+  - title: Berkeley LING 110 project handout
+    kind: authentic-assessment-brief
+    source_url: https://linguistics.berkeley.edu/~kjohnson/ling110/courseproject2016.pdf
+    creator: Keith Johnson
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+
+third_party_exclusions:
+  - title: Introducing Phonetic Science
+    authors: Michael Ashby and John Maidment
+    publication_year: 2005
+    reason: Commercial Berkeley source text; bibliographic reference only.
+  - title: Acoustic and Auditory Phonetics
+    authors: Keith Johnson
+    edition: 3
+    publication_year: 2012
+    reason: Commercial Berkeley source text; bibliographic reference only.
+  - title: UCL Moodle teaching and assessment files
+    reason: Restricted to enrolled users and not present in the public module record.
+
+known_gaps:
+  - The complete ten-week order and detailed assessment form are public in the recent 2024-25 sheet, but the actual videos, activities, nine quizzes, oral-exam instructions, scoring criteria, exemplars, and current reassessment task remain restricted or absent.
+  - Current and 2024-25 sources align on the 70/30 coursework/viva split and broad scope, but current continuity of every weekly and procedural detail still needs confirmation.
+  - The open textbook is strong exposition and practice but does not supply supervised oral production or laboratory teaching.
+  - No accountable route exists for correcting fine-grained transcription and production errors.
+  - No task-level 150-hour map has been approved.
+  - No audio, visual, motor, software, or file-format accessibility audit exists.
+  - Participant or consultant research is not part of the local source spine and cannot be imported from comparison courses without a separate ethics decision.
+  - The architecture boundary into LING-201/202 is source-backed, but the actual practical and analytical standards still need assessment-level approval.
+  - No named academic reviewer has approved the source combination.

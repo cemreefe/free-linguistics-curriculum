@@ -1,0 +1,65 @@
+schema_version: 1
+course_id: LING-000
+course_title: Replace with course title
+status: proposed
+
+framework:
+  fheq_level: null
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  workload_status: unverified
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: fail
+  learning_outcomes: fail
+  licence_audit: fail
+  teaching_sequence: fail
+  progression: fail
+  assessments: fail
+  workload: fail
+  feedback: fail
+  accessibility: fail
+  ethics: not-applicable
+  academic_review: fail
+  overall: fail
+
+primary_source:
+  institution: Replace with institution
+  department: Replace with department
+  course_code: Replace with source course code
+  course_title: Replace with source course title
+  instructor_names:
+    - Replace with instructor
+  term: Replace with term
+  source_url: https://example.edu/course
+  retrieved_on: YYYY-MM-DD
+  licence_name: Replace with licence or "all rights reserved"
+  licence_url: https://example.edu/licence
+
+comparison_sources:
+  - institution: Replace with institution
+    course_code: Replace with course code
+    source_url: https://example.edu/comparison-course
+    retrieved_on: YYYY-MM-DD
+
+local_use:
+  status: reference-only
+  changes: []
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Replace with asset title
+    kind: syllabus
+    source_url: https://example.edu/asset
+    creator: Replace with creator
+    licence_name: Replace with asset-specific licence
+    local_status: reference-only
+    local_path: null
+    notes: Replace with any exclusions or required attribution
+
+third_party_exclusions: []

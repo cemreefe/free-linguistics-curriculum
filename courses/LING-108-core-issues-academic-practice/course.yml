@@ -1,0 +1,182 @@
+schema_version: 1
+course_id: LING-108
+course_title: Core Issues and Academic Practice
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 4
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_current_credits_uk: 15
+  source_current_fheq_level: 4
+  source_historical_enumerated_hours: 161
+  source_historical_hours_variance_from_credit_target: 11
+  workload_status: volume-correct-at-credit-level-historical-task-total-inconsistent
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: partial
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required: []
+  decision_status: source-has-no-prerequisites-and-is-restricted-to-first-year-linguistics-students
+
+primary_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0007
+  course_title: Core Issues and Academic Skills in Linguistics
+  instructor_names:
+    - Tim Pritchard
+  term: 2026-27
+  source_url: https://www.ucl.ac.uk/module-catalogue/modules/core-issues-and-academic-skills-in-linguistics/PLIN0007
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+
+detailed_historical_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0007
+  course_title: Core Issues in Linguistics
+  instructor_names:
+    - Tim Pritchard
+    - Jisu Park
+  term: 2024-25
+  source_url: https://www.ucl.ac.uk/pals/sites/pals/files/plin0007_module_information_sheet_2024-25.pdf
+  retrieved_on: 2026-08-22
+  sha256_observed: 26d5782b1806f3d9fa5964dbf19a09d6e3470020eed59b5c75d9beab19d108ae
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: detailed scope, assessment forms and weights, workload, feedback, transferable skills, experiment-participation hurdle, and academic-integrity hurdle
+
+comparison_sources:
+  - institution: University of Southampton
+    department: Languages, Cultures and Linguistics
+    course_code: LANG1017
+    course_title: Academic Skills for Modern Languages and Linguistics Students
+    instructor_names:
+      - Anthony Campbell
+    term: 2026-27
+    source_url: https://www.southampton.ac.uk/courses/2026-27/modules/lang1017
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: copyright University of Southampton; no open reuse licence identified
+  - institution: University of Essex
+    department: Language and Linguistics
+    course_code: LG213
+    course_title: Research Methods for Language and Linguistics
+    instructor_names:
+      - Tracey Costley
+      - Karen Roehr-Brackin
+      - Stamatia Savvani
+      - Yuchen Zong
+    term: 2025-26
+    source_url: https://www1.essex.ac.uk/modules/Default.aspx?coursecode=LG213
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: copyright University of Essex; no open reuse licence identified
+  - institution: Massachusetts Institute of Technology
+    department: Linguistics and Philosophy
+    course_code: "24.900"
+    course_title: Introduction to Linguistics
+    instructor_names:
+      - Norvin W. Richards
+    term: Spring 2022
+    source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/
+    retrieved_on: 2026-08-22
+    reuse_status: already-allocated-programme-source-not-double-counted
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+comparison_bibliography:
+  - citation: Stella Cottrell (2008), The Study Skills Handbook
+    source_role: listed by Southampton LANG1017
+    access_status: commercial-reference-only
+  - citation: Peter Maier and Geraldine Price (2007), Effective Study Skills
+    source_role: listed by Southampton LANG1017
+    access_status: commercial-reference-only
+  - citation: Alison Wray, Aileen Bloomer, and Alison Wray (2013), Projects in Linguistics and Language Studies, third edition
+    source_role: listed by Essex LG213
+    access_status: commercial-reference-only
+  - citation: Robert J. Podesva and Devyani Sharma, eds. (2014), Research Methods in Linguistics
+    source_role: listed by Essex LG213
+    access_status: commercial-reference-only
+
+local_use:
+  status: reference-spine
+  changes:
+    - Renamed the local module from Academic Practice and Linguistic Data to Core Issues and Academic Practice because the primary source does not justify a complete data, reproducibility, or statistics course.
+    - Preserved UCL's current Level 4, 15-credit, first-year placement and its combined conceptual/academic-practice function.
+    - Recorded only the current and historical source topics; no weekly order was invented.
+    - Preserved both the current assessment architecture and the more detailed historical forms while identifying the change between them.
+    - Recorded the historical workload sum of 161 hours instead of silently forcing it to the 150-hour credit value.
+    - Treated experiment participation and the Academic Integrity Course as UCL institutional hurdles that cannot be operated locally.
+    - Used Southampton to test Level 4 academic-skills scope and Essex to define the later LING-208 methods boundary.
+    - Did not reallocate MIT 24.900 writing prompts from LING-101 or count the same assessment evidence twice.
+    - Moved reproducibility, data management, qualitative and quantitative methods, statistics, and ethics-application training to LING-208; its Essex source is now locked, but robust reproducibility/statistics and governance remain unresolved.
+    - Recorded rights, sequence, outcomes, prompts, criteria, workload, feedback, access, ethics, progression, and review gaps.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: UCL PLIN0007 current module catalogue record
+    kind: current-module-specification
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/core-issues-and-academic-skills-in-linguistics/PLIN0007
+    creator: University College London
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: UCL PLIN0007 module information sheet 2024-25
+    kind: historical-detailed-module-specification
+    source_url: https://www.ucl.ac.uk/pals/sites/pals/files/plin0007_module_information_sheet_2024-25.pdf
+    creator: Tim Pritchard, Jisu Park, and University College London
+    licence_name: no open reuse licence identified
+    local_status: checksum-recorded-not-copied
+    local_path: null
+  - title: MIT 24.900 written assignments and rubrics
+    kind: open-comparison-assessments
+    source_url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/assignments2/
+    creator: Norvin W. Richards and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: already-allocated-to-LING-101-not-duplicated
+    local_path: null
+
+third_party_exclusions:
+  - title: UCL Moodle lectures, tutorials, tasks, discussion forum, presentation activity, and Academic Integrity Course
+    reason: Restricted institutional delivery assets with no open reuse permission identified.
+  - title: UCL experimental participation system and studies
+    reason: Institutional research governance, participant protections, study choice, credit, safeguarding, accessibility, and complaints mechanisms cannot be inferred or reproduced from the public module sheet.
+  - title: Southampton and Essex commercial bibliography
+    reason: Bibliographic references are retained for comparison, but the books and platform copies are not imported.
+  - title: Essex Moodle quizzes and extended-project-proposal brief
+    reason: Assessment forms and weights are public, but the prompts and teaching materials remain restricted.
+
+known_gaps:
+  - UCL publishes aims, objectives, and transferable skills but not a concise outcome-to-assessment map with measurable performance standards.
+  - The current source lists indicative topics rather than a dated teaching sequence; the public historical sheet also omits weekly order and teaching files.
+  - No open licence permits copying or adapting UCL teaching or assessment content.
+  - The current catalogue records 90 percent across two coursework assessments and 10 percent oral assessment, while the 2024-25 sheet records 25 percent short writing, 10 percent slides, a zero-weight oral presentation, and a 65 percent essay; the change is not explained publicly.
+  - No authentic UCL prompts, marking criteria, grade descriptors, annotated exemplars, presentation criteria, moderation record, or reassessment tasks are public.
+  - Historical workload categories total 161 hours for a 15-credit module, 11 hours above the nominal 150; the current catalogue does not resolve the allocation.
+  - Source delivery included lectures, tutorials, Moodle discussion, 48-hour responses, class and individual feedback, peer feedback, and seminar tutors; no accountable local equivalent exists.
+  - Five hours of experimental participation and the Academic Integrity Course were historical pass requirements, but no lawful, ethical, accessible, or educationally equivalent local route exists.
+  - No accessibility audit covers lectures, recordings, readings, written work, slides, oral presentation, experiments, or equivalent assessment modes.
+  - Reproducibility, data management, qualitative and quantitative analysis, statistics, and formal ethics applications belong primarily to LING-208; a source course now exists, but its tasks are restricted and quantitative depth and governance still fail.
+  - Potential overlap with LING-101 conceptual foundations and the progression boundary into LING-208 require academic approval.
+  - No named linguist or academic-literacies specialist has approved the source combination or title change.

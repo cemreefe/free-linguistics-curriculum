@@ -1,0 +1,146 @@
+schema_version: 1
+course_id: LING-399
+course_title: Honours Research Project
+status: source-compared-governance-scaffold
+
+framework:
+  fheq_level: 6
+  planning_credits_uk: 30
+  ects_equivalent: 15.0
+  target_notional_hours: 300
+  primary_source_credits_uk: 30
+  workload_status: volume-supported-task-allocation-incomplete
+  workload_record: workload.md
+  rights_record: rights.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: partial
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_completed_credits: 240
+  required:
+    - LING-208
+  completed_or_concurrent:
+    - LING-301
+    - LING-302
+  entry_approval_required: true
+
+primary_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0025
+  course_title: Long Essay/Project
+  instructor_names:
+    - Nathan Klinedinst
+  term: 2022-23
+  source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0025_module_information_sheet_2022-23.pdf
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: not identified
+
+comparison_sources:
+  - institution: Yale University
+    department: Linguistics
+    course_code: LING 4900 and LING 4910
+    course_title: Research Methods in Linguistics and The Senior Essay
+    instructor_names:
+      - Robert Frank
+      - Jason Shaw
+    term: 2026-27
+    source_url: https://catalog.yale.edu/ycps/courses/ling/
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+  - institution: Massachusetts Institute of Technology
+    department: Linguistics and Philosophy
+    course_code: "24.918"
+    course_title: Workshop in Linguistic Research
+    instructor_names:
+      - Suzanne Flynn
+    term: current catalogue
+    source_url: https://catalog.mit.edu/subjects/24/
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified for catalogue text
+  - institution: University of Edinburgh
+    department: School of Philosophy Psychology and Language Sciences
+    course_code: LASC10024
+    course_title: Dissertation in Language Sciences
+    instructor_names: []
+    term: 2026-27 programme structure
+    source_url: https://www.drps.ed.ac.uk/26-27/dpt/utlings.htm
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+
+local_use:
+  status: governance-comparison
+  changes:
+    - Adopted UCL's matching Level 6 and 30-credit volume as the primary model.
+    - Recorded Yale's methods prerequisite, adviser, and weekly colloquium model.
+    - Recorded MIT's adviser, weekly workshop, 20-page paper, and presentation model.
+    - Recorded Edinburgh's larger final-year dissertation comparison.
+    - Added programme ethics, accessibility, moderation, and independent-examination gates.
+    - Audited every cited university record as link-and-fact reference only; no source PDF, catalogue text, task, form, rubric, or student work is copied into the course package.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: UCL Long Essay/Project module information sheet
+    kind: module-specification
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0025_module_information_sheet_2022-23.pdf
+    creator: University College London
+    licence_name: not identified
+    local_status: reference-only
+    local_path: null
+  - title: Yale LING 4900 and LING 4910 catalogue records
+    kind: catalogue-specification
+    source_url: https://catalog.yale.edu/ycps/courses/ling/
+    creator: Yale University
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: MIT 24.918 catalogue record
+    kind: catalogue-specification
+    source_url: https://catalog.mit.edu/subjects/24/
+    creator: Massachusetts Institute of Technology
+    licence_name: no open reuse licence identified for the catalogue record
+    local_status: reference-only-not-ocw
+    local_path: null
+  - title: Edinburgh Linguistics MA programme table
+    kind: programme-specification
+    source_url: https://www.drps.ed.ac.uk/26-27/dpt/utlings.htm
+    creator: University of Edinburgh
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+
+third_party_exclusions:
+  - title: University specification and catalogue prose
+    reason: UCL, Yale, MIT, and Edinburgh pages are used only to verify facts and provide links; their prose and files are not imported or relicensed.
+  - title: Project briefs, progress-report forms, rubrics, feedback forms, exemplars, and student work
+    reason: The public records establish that these objects or processes exist but do not provide an open licence or reusable copies.
+  - title: Future readings, datasets, software, recordings, and project outputs
+    reason: These depend on the approved project and require item-level copyright, privacy, consent, terms, provenance, retention, and accessibility decisions before use.
+
+known_gaps:
+  - No named supervisor, ethics reviewer, second marker/examiner, or programme owner.
+  - No approved task-level 300-hour allocation.
+  - No project-type-specific criteria, standard-setting, moderation, or reassessment rules.
+  - No operational ethics, data-management, privacy, accessibility, or archiving process.
+  - The current package contains only locally authored audit prose and reference links; every future operational teaching, assessment, data, and project asset still requires an item-level rights decision.
+  - No academic or external reviewer has approved the model.

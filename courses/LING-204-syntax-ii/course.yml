@@ -1,0 +1,185 @@
+schema_version: 1
+course_id: LING-204
+course_title: "Syntax II: Locality and Scope"
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 5
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_credit_value: 15
+  source_level: FHEQ Level 5
+  source_delivery: weekly lectures and backup sessions
+  workload_status: credit-volume-supported-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: pass
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: not-applicable
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-105
+  progression_status: source-verified-level-5-step-after-introductory-syntax
+  boundary:
+    included: movement dependencies, islands, locality constraints, question formation, quantifier scope, and critical reading of syntax research
+    excluded: introductory tree construction, a second general survey of syntax, a full word-order module, and Level 6 research specialism
+
+primary_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0024
+  course_title: "Intermediate Generative Grammar: Locality"
+  instructor_names:
+    - Klaus Abels
+  term: 2026-27
+  source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-generative-grammar-locality/PLIN0024
+  retrieved_on: 2026-08-22
+  source_status: current catalogue record last updated 10 March 2026
+  reuse_status: reference-only
+  licence_name: not identified
+
+comparison_sources:
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0067
+    course_title: "Intermediate Generative Grammar: Word Order"
+    instructor_names: []
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-generative-grammar-word-order/PLIN0067
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: same-level scope control establishing that locality and word order are independent 15-credit modules
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LINGUIS 120
+    course_title: Syntax
+    instructor_names: []
+    term: current catalogue
+    source_url: https://undergraduate.catalog.berkeley.edu/courses/1139591/overview-aoYks
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: undergraduate contact-and-independent-work comparison
+  - institution: Stanford University
+    department: Linguistics
+    course_code: LINGUIST 121A
+    course_title: The Syntax of English
+    instructor_names: []
+    term: current catalogue
+    source_url: https://bulletin.stanford.edu/courses/2169601
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: data-driven syntactic-argumentation and writing comparison
+
+supplementary_source_courses:
+  - institution: University College London
+    course_code: PLIN0024
+    course_title: "Intermediate Generative Grammar: Locality"
+    instructor_names:
+      - Gregor Williamson
+      - Jana Willer-Gold
+    term: 2021-22
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0024_2021-22.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    use: Historical continuity source for the complete ten-week sequence, assessment forms, core texts, and feedback modes.
+  - institution: Massachusetts Institute of Technology
+    course_code: "24.902"
+    course_title: "Language and its Structure II: Syntax"
+    instructor_names:
+      - Sabine Iatridou
+    term: Fall 2015
+    source_url: https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2015/
+    retrieved_on: 2026-08-22
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    use: Open supplementary explanations and authentic analytical problem sets; not the local topic boundary.
+  - institution: Massachusetts Institute of Technology
+    course_code: "24.902"
+    course_title: "Language and its Structure II: Syntax"
+    instructor_names:
+      - David Pesetsky
+    term: Fall 2003
+    source_url: https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2003/
+    retrieved_on: 2026-08-22
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    use: Open assessment, solution, study-guide, and revision comparison only.
+
+supplementary_archive:
+  source_course: MIT 24.902 Fall 2015
+  url: https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2015/24.902-fall-2015.zip
+  sha256: 0efe060173a29b930f4ac8e344c817b7e33f54c399a7fa39ab71450c0f819448
+  verified_on: 2026-08-22
+  size_bytes_observed: 17325699
+  fetch_script: ../../scripts/fetch-mit-24-902.sh
+
+local_use:
+  status: adapted-reference-scaffold
+  changes:
+    - Replaced a broad historical MIT primary with the current exact-credit UCL Level 5 locality module.
+    - Used the detailed 2021-22 UCL sheet only where it supplies historical sequence, assessment, reading, and feedback evidence consistent with the current module identity.
+    - Excluded UCL's independent Word Order module instead of compressing two real modules into one local slot.
+    - Retained MIT materials as openly licensed supplements without attributing UCL content to MIT or vice versa.
+    - Declared the LING-105 and advanced-syntax boundaries explicitly.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Current module catalogue record
+    kind: specification
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-generative-grammar-locality/PLIN0024
+    creator: University College London
+    licence_name: not identified
+    local_status: summarized-reference
+    local_path: null
+  - title: 2021-22 module information sheet
+    kind: historical-specification
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0024_2021-22.pdf
+    creator: University College London
+    licence_name: not identified
+    local_status: summarized-reference
+    local_path: null
+  - title: MIT 24.902 Fall 2015 lecture notes and problem sets
+    kind: open-supplement
+    source_url: https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2015/
+    creator: Sabine Iatridou, credited contributors, and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+
+third_party_exclusions:
+  - title: UCL teaching files, Moodle materials, model answers, student work, and primary readings
+    reason: Public descriptions confirm their educational role but do not provide a reuse licence or public access to the files.
+  - title: Language data, excerpts, and cited research inside MIT materials
+    reason: Item-level credits and third-party rights still apply despite the course-page licence.
+
+known_gaps:
+  - The current UCL record publishes objectives but not a complete measurable learning-outcome set.
+  - The current record confirms three coursework assessments but not their prompts, weights, criteria, exemplars, moderation, or reassessment; detailed forms are historical evidence only.
+  - The complete ten-week order is public only in the 2021-22 continuity sheet, not the current catalogue.
+  - The source provides a 15-credit volume but no completed task-level workload allocation; the historical workload fields are placeholders.
+  - Core readings and model answers are described but are not openly available or licensed for local redistribution.
+  - No local weekly lecture, backup session, discussion forum, peer group, or qualified feedback provider exists.
+  - No accessibility audit covers tree diagrams, dense notation, presentation work, PDFs, or alternatives to oral group assessment.
+  - The LING-105 boundary is source-supported but still requires assessment-level approval; progression into DEPTH-1 also needs current syntactician review.
+  - No named syntactician or external reviewer has approved the theory, evidence, level, assessment standard, or completion threshold.

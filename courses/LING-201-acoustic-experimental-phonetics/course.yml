@@ -1,0 +1,189 @@
+schema_version: 1
+course_id: LING-201
+course_title: Acoustic and Experimental Phonetics
+status: source-faithful-scaffold
+
+framework:
+  fheq_level: 5
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  catalogue_units_reference: 3-0-9
+  catalogue_units_url: https://catalog.mit.edu/subjects/24/
+  source_weekly_contact_hours: 3
+  catalogue_model_hours: 156
+  workload_status: volume-supported-task-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  required:
+    - LING-101
+    - LING-102
+  provisional_corequisite_or_prerequisite:
+    - LING-103
+  decision_status: awaiting-academic-review
+
+primary_source:
+  institution: Massachusetts Institute of Technology
+  department: Linguistics and Philosophy
+  course_code: "24.915"
+  course_title: Linguistic Phonetics
+  instructor_names:
+    - Edward Flemming
+  term: Fall 2015
+  source_url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/
+  retrieved_on: 2026-08-22
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  source_terms_url: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+
+comparison_sources:
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PALS0009
+    course_title: Principles of Phonetic Science
+    instructor_names:
+      - Chris Carignan
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-phonetics/PALS0009
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: current exact 15-credit Level 5 skills and assessment calibration; also offered at Level 4, so not independent progression proof
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0065
+    course_title: Intermediate Phonetics and Phonology A
+    instructor_names:
+      - Mark Huckvale
+    term: 2018-19
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0065_2018-19.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LING 110
+    course_title: Introduction to Phonetics and Phonology
+    instructor_names:
+      - Keith Johnson
+    term: Autumn 2016
+    source_url: https://linguistics.berkeley.edu/~kjohnson/ling110/syllabus18.html
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+  - institution: Stanford University
+    department: Linguistics
+    course_code: LINGUIST 105
+    course_title: Phonetics
+    instructor_names: []
+    term: current catalogue
+    source_url: https://bulletin.stanford.edu/courses/1208071
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0021
+    course_title: Phonetic Theory
+    instructor_names:
+      - Yi Xu
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/phonetic-theory/PLIN0021
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+    role: current exact 15-credit FHEQ Level 6 ceiling for theory, modelling, and research currency
+
+archive:
+  url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/24.915-fall-2015.zip
+  sha256: 71bab069c6ed636afa6dabfa5a8efa8b46046baa0ebfd110dd0680915b435674
+  verified_on: 2026-08-22
+  size_bytes_observed: 36673849
+  fetch_script: ../../scripts/fetch-mit-24-915.sh
+
+local_use:
+  status: adapted
+  changes:
+    - Indexed the complete source teaching sequence without reordering it.
+    - Reconciled the public assignment list against the syllabus total while flagging inconsistent source numbering.
+    - Added current UCL exact-credit Level 5 skills/assessment evidence and a current Level 6 theory ceiling alongside the historical UCL, Berkeley, and Stanford controls.
+    - Defined a Level 4-to-5 boundary around quantitative acoustic analysis, perception, experimental inference, statistics, and research reporting while recording that source assessment demand still needs review.
+    - Restricted participant-based projects until supervision and ethics gates pass.
+    - Recorded missing feedback, criteria, solutions, accessibility, and review as gaps.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Syllabus
+    kind: syllabus
+    source_url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/syllabus/
+    creator: Edward Flemming and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+  - title: Calendar
+    kind: schedule
+    source_url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/calendar/
+    creator: Edward Flemming and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: adapted
+    local_path: schedule.md
+  - title: Lecture notes
+    kind: lecture-notes
+    source_url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/lecture-notes/
+    creator: Edward Flemming and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+  - title: Assignments and supplied data
+    kind: assignments-and-data
+    source_url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/assignments/
+    creator: Edward Flemming and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: reference-only
+    local_path: null
+  - title: Readings
+    kind: reading-list
+    source_url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/readings/
+    creator: Edward Flemming and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0 for page; item-specific rights for readings
+    local_status: reference-only
+    local_path: null
+
+third_party_exclusions:
+  - title: Acoustic and Auditory Phonetics
+    authors: Keith Johnson
+    edition: 3
+    publication_year: 2011
+    isbn: "9781405194662"
+    reason: Commercial source textbook; bibliographic reference only.
+  - title: Externally published articles and book chapters on the MIT readings page
+    reason: MIT's page licence does not transfer rights in third-party publications.
+
+known_gaps:
+  - The MIT primary poses broad questions but does not publish measurable learning outcomes; current UCL publishes relevant skills and aims, but the same module is offered at Levels 4 and 5 and does not publish level-specific outcome standards.
+  - Public assignment numbering is inconsistent and needs expert confirmation.
+  - No published solutions, marking criteria, or final-project rubric.
+  - No accountable feedback or moderation route.
+  - No current software, audio, file-format, or accessibility audit.
+  - Experimental or participant-based projects require supervision and ethics review.
+  - The architecture boundary from LING-102 and ceiling below UCL's Level 6 Phonetic Theory are explicit, but actual assessment-level progression is not approved.
+  - No named academic reviewer has approved the adaptation or currency of the source.

@@ -1,5 +1,12 @@
 # 24.900 | Introduction to Linguistics (CI-H)
 
+> **Archived draft:** despite this file's path and heading, most of the material
+> below is an outline of MIT 24.903/24.933 Semantics and Pragmatics, not MIT
+> 24.900 Introduction to Linguistics. It is preserved for provenance and should
+> not be extended as the introductory course. Use
+> [`courses/LING-101-foundations`](../courses/LING-101-foundations/README.md)
+> instead.
+
 ## 1
 
 **Main reading**

@@ -1,0 +1,189 @@
+schema_version: 1
+course_id: BREADTH-2
+course_title: Language Documentation and Field Methods
+status: source-locked-scaffold-consultant-ethics-governance-and-delivery-fail
+
+framework:
+  fheq_level: 6
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_credit_system: Bennington College four-credit full-term course
+  source_weekly_contact_minutes: 220
+  workload_status: current-contact-pattern-known-but-no-authoritative-task-level-150-hour-map
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: partial
+  progression: pass
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-102
+    - LING-103
+    - LING-104
+    - LING-105
+    - LING-107
+    - LING-203
+    - LING-208
+  provisional_recommended:
+    - LING-202
+    - LING-204
+    - LING-301
+  decision_status: upper-level-field-methods-placement-and-phonology-syntax-background-are-independently-confirmed-but-local-readiness-needs-human-review
+
+primary_source:
+  institution: Bennington College
+  department: Linguistics
+  course_code: LIN4116.01
+  course_title: Linguistic Field Methods
+  instructor_names:
+    - Alexia Fawcett
+  term: Spring 2026
+  level: 4000
+  credits: 4
+  source_url: https://www.bennington.edu/curriculum/course/spring-2026/linguistic-field-methods
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  delivery: fully in-person full-term Monday and Thursday 15:40-17:30 maximum enrolment 16
+
+comparison_sources:
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0088
+    course_title: Field Methods in Linguistics
+    instructor_names:
+      - Ksenia Ershova
+    term: 2026-27 planned offering
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/field-methods-in-linguistics-PLIN0088
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: exact FHEQ Level 6 and 15-credit control with weekly elicitation and data reports, two coursework assessments, and a viva or oral presentation
+  - institution: University of Georgia
+    department: Department of Linguistics
+    course_code: LING 4880/6880
+    course_title: Introduction to Language Documentation and Field Methods
+    instructor_names:
+      - Pilar Chamorro Fernandez
+    term: Spring 2026 course record
+    source_url: https://ling.franklin.uga.edu/courses/content/ling-48806880
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current undergraduate-and-graduate control for elicitation, transcription, organisation, storage, analysis, hypothesis testing, ethics, and prerequisite depth
+  - institution: University of Missouri
+    department: English and Linguistics
+    course_code: ENGLISH 4670W/7670 and LINGST 4870W/7870
+    course_title: Field Methods in Linguistics - Documenting Language, Discovering Structure
+    instructor_names:
+      - Michael Marlo
+    term: Spring 2026
+    source_url: https://english.missouri.edu/courses/english-4670w7670
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current undergraduate capstone and writing-and-research-intensive control using a speaker, ELAN, FLEx, questionnaires, team annotation, oral narratives, and a mini-conference
+  - institution: Stanford University
+    department: Department of Linguistics
+    course_code: LINGUIST 274A/274B/274L
+    course_title: Linguistic Field Methods I and II with Field Methods Lab
+    instructor_names: []
+    term: 2026-27
+    source_url: https://linguistics.stanford.edu/courses
+    supporting_url: https://linguistics.stanford.edu/courses/linguistic-field-methods-i/1
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: live two-course-plus-lab control showing that ethics, community work, equipment, analysis, documentation, and supervised practice commonly exceed one local 15-credit slot
+
+open_supplement:
+  institution: Massachusetts Institute of Technology
+  department: Linguistics and Philosophy
+  course_code: "24.942"
+  course_title: Grammar of a Less Familiar Language
+  instructor_names:
+    - Michael Kenstowicz
+    - Norvin W. Richards
+  term: Spring 2003
+  level: graduate
+  source_url: https://ocw.mit.edu/courses/24-942-grammar-of-a-less-familiar-language-spring-2003/
+  retrieved_on: 2026-08-22
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  role: open consultant-based elicitation model with fourteen-week research arc, ten class-generated note sets, methodology guidance, and published grammatical-sketch papers; not an adequate current ethics or governance model
+
+archive:
+  url: https://ocw.mit.edu/courses/24-942-grammar-of-a-less-familiar-language-spring-2003/24.942-spring-2003.zip
+  sha256: 63fa7dfa9732d425dd56f135274ca05c1e4ac6f4c4c0c01906716cfa8a728ad7
+  verified_on: 2026-08-22
+  size_bytes_observed: 9983416
+  source_pdf_count_observed: 13
+  fetch_script: ../../scripts/fetch-mit-24-942.sh
+
+link_audit:
+  checked_on: 2026-08-22
+  checked_links: 7
+  successful_links: 7
+  checker: ../../scripts/check-field-methods-links.sh
+
+tools_named_by_sources:
+  - ELAN
+  - FLEx
+  - audio and video recording equipment
+  - corpus annotation and lexical-database software
+
+local_use:
+  status: reference-spine-requiring-live-supervised-delivery
+  changes:
+    - Preserved Bennington's real consultant, recording, corpus, lexical-database, grammatical-sketch, independent-research, and benefit-to-language-users requirements.
+    - Used UCL, Georgia, Missouri, and Stanford to test Level 6 placement, prerequisite depth, authentic assessment forms, technical practice, ethics, and the scale of supervised field methods.
+    - Retained MIT's openly licensed historical materials only as a supplemental example of consultant-led elicitation and a research arc, not as a current ethical template.
+    - Did not invent a language community, consultant, compensation agreement, consent process, data licence, ethics approval, schedule, assessment prompts, criteria, feedback, or reassessment.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: MIT 24.942 Spring 2003 offline course archive
+    kind: openly-licensed-historical-course-package
+    source_url: https://ocw.mit.edu/courses/24-942-grammar-of-a-less-familiar-language-spring-2003/24.942-spring-2003.zip
+    creator: Michael Kenstowicz, Norvin Richards, class members, consultant, credited contributors, and MIT OpenCourseWare as applicable
+    licence_name: CC BY-NC-SA 4.0 subject to third-party and personal-data exclusions
+    local_status: checksum-recorded-fetch-on-demand
+    local_path: null
+
+third_party_exclusions:
+  - title: Bennington, UCL, Georgia, Missouri, and Stanford teaching and assessment files
+    reason: Public course descriptions do not grant permission to copy restricted syllabi, prompts, recordings, feedback, or learner work.
+  - title: MIT class-generated language notes and examples involving the consultant
+    reason: OCW publication and course-level licensing do not settle renewed informed consent, community authority, privacy, cultural restrictions, or reuse of every utterance and annotation in this project.
+  - title: Any future consultant recordings, corpus, lexicon, annotations, translations, metadata, and grammatical sketch
+    reason: These cannot exist or be shared until a data controller, participant and community agreements, access tiers, retention, withdrawal, attribution, benefit, and archival destination are approved.
+
+known_gaps:
+  - Bennington publishes the course's concrete outcomes and products but not a week-by-week teaching sequence, assessment weights, prompts, criteria, readings, feedback process, reassessment, or task-level workload.
+  - UCL's exact 15-credit comparator is planned for 2026-27 and had no previous cohort; it confirms design and level, not successful delivery.
+  - A single 15-credit slot is materially smaller than Stanford's current two-course-plus-lab sequence, so the achievable local scope must be bounded and externally reviewed.
+  - No real language consultant or community partner has agreed to participate, and no compensation, workload, interpreter, travel, safeguarding, conflict, withdrawal, or benefit-sharing terms exist.
+  - No accountable research-ethics body, data controller, risk assessment, consent materials, community protocol, or adverse-event route exists.
+  - No permissions define recording, transcription, annotation, translation, analysis, teaching reuse, publication, archiving, access tiers, deletion, or return of data.
+  - No authentic weekly reports, elicitation performance task, corpus/lexicon specification, grammatical-sketch brief, individual research paper, presentation or viva brief, marking criteria, exemplar, moderation, or reassessment is locally deliverable.
+  - ELAN and FLEx are named in current comparison courses but no supported versions, setup instructions, sample files, accessible alternatives, security model, or technical assistance have been tested.
+  - The MIT materials are from 2003 and contain historical framings, elicitation practices, class-generated notes, and consultant data that cannot substitute for current community-based documentation ethics.
+  - No access audit covers recording environments, hearing or vision access, fatigue, language and literacy differences, remote participation, sensitive content, transcription formats, equipment, field safety, or alternative assessment.
+  - No qualified documentary linguist, community representative, ethics reviewer, data steward, accessibility specialist, or external examiner has approved the local module.

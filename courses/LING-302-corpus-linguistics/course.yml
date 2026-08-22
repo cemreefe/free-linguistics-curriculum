@@ -1,0 +1,176 @@
+schema_version: 1
+course_id: LING-302
+course_title: Corpus Linguistics
+status: source-locked-scaffold-assessment-workload-data-access-and-review-fail
+
+framework:
+  fheq_level: 6
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  primary_source_credits_uk: 20
+  primary_source_total_hours: 200
+  exact_volume_control_credits_uk: 15
+  exact_volume_control_hours: 150
+  workload_status: primary-source-is-200-hours-exact-150-hour-controls-exist-but-local-subset-unapproved
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: pass
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-107
+    - LING-208
+  recommended:
+    - LING-104
+    - LING-105
+  source_requirement: No prerequisite; the current Reading module explicitly requires no programming
+  progression_status: source-level-and-entry-match-programme-sequence-supported
+
+primary_source:
+  institution: University of Reading
+  department: English Language and Applied Linguistics
+  course_code: LS3ICL
+  course_title: Introduction to Corpus Linguistics
+  instructor_names:
+    - Sylvia Jaworska
+  term: 2026-27
+  source_url: https://www.reading.ac.uk/modules/documents?acyear=2026%2f7&modcode=LS3ICL
+  retrieved_on: 2026-08-22
+  reuse_status: reference-and-link-only
+  licence_name: no open reuse licence identified
+
+comparison_sources:
+  - institution: University of Southampton
+    department: Languages and Linguistics
+    course_code: LING2013
+    course_title: "Corpus Linguistics: Working with large-scale text data"
+    instructor_names:
+      - Lexi Webster
+    term: 2026-27
+    source_url: https://www.southampton.ac.uk/courses/2026-27/modules/ling2013
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: exact 15-credit and 150-hour control with project-plan and final-project assessment
+  - institution: University College London
+    department: Survey of English Usage
+    course_code: ENGL0081
+    course_title: English Corpus Linguistics
+    instructor_names:
+      - Sean Wallis
+      - Bas Aarts
+    term: 2019-20
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/engl0081_module_information_sheet_-_ecl_8july20.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: exact Level 6 and 15-credit control with 150-hour allocation, project/essay, and detailed feedback model
+  - institution: University of Malta
+    department: Institute of Linguistics and Language Technology
+    course_code: LIN3098
+    course_title: Corpus Linguistics
+    instructor_names:
+      - Jessica Nieder
+    term: 2025-26
+    source_url: https://www.um.edu.mt/courses/studyunit/LIN3098
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current MQF Level 6 multilingual corpus-methods and descriptive-statistics control
+  - institution: Georgetown University
+    department: Computer Science and Linguistics
+    course_code: COSC-5402/LING-5402
+    course_title: Empirical Methods in Natural Language Processing
+    instructor_names:
+      - Nathan Schneider
+    term: Spring 2026
+    source_url: https://people.cs.georgetown.edu/nschneid/cosc5402/s26/
+    retrieved_on: 2026-08-22
+    reuse_status: rejected-primary-retained-as-computational-depth-comparison
+    licence_name: no open reuse licence identified
+    role: demonstrates the programming, probability, volume, and governance consequences of a genuine empirical-NLP course
+
+source_readings:
+  open_core:
+    title: "Corpus Linguistics: A Guide to the Methodology"
+    author: Anatol Stefanowitsch
+    publication_year: 2020
+    source_url: https://langsci-press.org/catalog/book/148
+    doi: 10.5281/zenodo.3735822
+    licence_name: CC BY 4.0
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+  commercial_and_library:
+    - Tony McEnery and Andrew Hardie, Corpus Linguistics: Method, Theory and Practice
+    - Douglas Biber, Susan Conrad and Randi Reppen, Corpus Linguistics: Investigating Language Structure and Use
+    - Gerald Nelson, Sean Wallis and Bas Aarts, Exploring Natural Language
+
+local_use:
+  status: audit-scaffold
+  changes:
+    - Narrowed the module from corpus and computational methods to corpus linguistics after the former NLP spine exposed an unprovided Python/probability prerequisite and unsupported combined scope.
+    - Selected a current Level 6 Reading course with explicit outcomes, ten core topics, software-based corpus creation and analysis, a 3000-word individual project, reassessment, and no programming prerequisite.
+    - Used current Southampton for exact 150-hour scope, UCL for exact Level 6/15-credit workload and feedback, and current Malta for multilingual and statistics breadth.
+    - Retained Georgetown's 50-link inventory as evidence for rejected computational scope, not as the local teaching spine.
+    - Added the CC BY 4.0 Stefanowitsch textbook as the lawful open content core without inventing a local weekly curriculum.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Reading LS3ICL module record
+    kind: current-level-6-course-specification
+    source_url: https://www.reading.ac.uk/modules/documents?acyear=2026%2f7&modcode=LS3ICL
+    creator: University of Reading and Sylvia Jaworska
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: "Corpus Linguistics: A Guide to the Methodology"
+    kind: open-textbook
+    source_url: https://langsci-press.org/catalog/book/148
+    creator: Anatol Stefanowitsch and Language Science Press
+    licence_name: CC BY 4.0
+    local_status: linked-not-copied
+    local_path: null
+  - title: Georgetown ENLP Spring 2026 link audit
+    kind: rejected-candidate-evidence
+    source_url: https://people.cs.georgetown.edu/nschneid/cosc5402/s26/
+    creator: Nathan Schneider, course staff, and Georgetown University as applicable
+    licence_name: no open reuse licence identified
+    local_status: fifty-links-inventoried-not-copied
+    local_path: georgetown-source-links.txt
+
+third_party_exclusions:
+  - title: Reading, Southampton, UCL, and Malta teaching and assessment files
+    reason: Public course descriptions do not convey reuse rights; restricted tasks, slides, marking criteria, and student work are not imported.
+  - title: Commercial source texts
+    reason: Bibliographic references only; lawful library or personal access is required.
+  - title: Corpora, corpus platforms, and collected texts
+    reason: Every dataset and source text needs a separate copyright, privacy, terms, provenance, representativeness, and retention decision.
+  - title: Georgetown ENLP files and datasets
+    reason: Retained only as a rejected-candidate availability audit; no open reuse licence was identified and high-risk identity-inference tasks are outside the narrowed module.
+
+known_gaps:
+  - Reading is a 20-credit, 200-hour module; an academic must approve which content and independent work form a coherent 15-credit subset.
+  - The ten-topic sequence is published, but the weekly order, lecture files, lab tasks, screencasts, discussions, and readings are restricted.
+  - Reading's authentic 3000-word project is described but the full brief, criteria, samples, moderation, feedback record, and marking guidance are unavailable.
+  - The source platform/software versions, licence terms, dataset access, and reproducible workflow have not been selected or tested locally.
+  - Corpus collection requires operational decisions on copyright, personal data, consent where applicable, documentation, representativeness, bias, security, retention, sharing, and deletion.
+  - The CC BY textbook supplies lawful exposition but not the source course's activities, assessment, or feedback.
+  - No accessibility audit covers corpora, concordance displays, statistics, lab software, collected media, or equivalent task routes.
+  - No named corpus linguist, quantitative-methods reviewer, data-governance reviewer, accessibility reviewer, or external academic has approved the module.

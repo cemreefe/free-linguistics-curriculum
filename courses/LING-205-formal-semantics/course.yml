@@ -1,0 +1,170 @@
+schema_version: 1
+course_id: LING-205
+course_title: Formal Semantics
+status: source-locked-scaffold-assessment-progression-access-and-review-fail
+
+framework:
+  fheq_level: 5
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_ects: 6
+  source_contact_hours: 42
+  source_total_hours: 150
+  workload_status: source-volume-verified-local-task-allocation-pending
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: pass
+  feedback: fail
+  accessibility: fail
+  ethics: not-applicable
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-106
+  source_requirement: Basic propositional and predicate logic
+  progression_status: source-prerequisite-clear-local-competency-map-unreviewed
+
+primary_source:
+  institution: University of Padua
+  department: Department of Linguistic and Literary Studies
+  course_code: SUP9085903
+  course_title: Semantics
+  instructor_names:
+    - Ivano Alessandro Ciardelli
+    - Janek Guerrini
+  term: 2025-26
+  source_url: https://www.ivanociardelli.altervista.org/semantics-2026
+  official_course_url: https://ssu.elearning.unipd.it/blocks/course_managers/manager.php?b=408169&id=93309&lang=en
+  official_programme_url: https://ssu.elearning.unipd.it/pluginfile.php/1438956/block_html/content/All2-LE0610-LMLIN-Coorte2025.pdf
+  retrieved_on: 2026-08-22
+  licence_name: not identified
+  reuse_status: reference-and-link-only
+
+comparison_sources:
+  - institution: University of York
+    department: Language and Linguistic Science
+    course_code: LAN00087H
+    course_title: Formal Approaches to Semantics
+    instructor_names: []
+    term: 2025-26
+    source_url: https://www.york.ac.uk/students/studying/manage/programmes/module-catalogue/module/LAN00087H/2025-26
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+  - institution: Saarland University
+    department: Language Science and Technology
+    course_code: null
+    course_title: Introduction to Formal Semantics
+    instructor_names: []
+    term: Summer 2022
+    source_url: https://www.lsv.uni-saarland.de/upcoming-courses/einfuhrung-in-die-formale-semantik-introduction-into-formal-semantics-summer-2022/
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: not identified
+  - institution: Massachusetts Institute of Technology
+    department: Linguistics and Philosophy
+    course_code: "24.903"
+    course_title: "Language and its Structure III: Semantics and Pragmatics"
+    instructor_names:
+      - Kai von Fintel
+    term: Spring 2005
+    source_url: https://ocw.mit.edu/courses/24-903-language-and-its-structure-iii-semantics-and-pragmatics-spring-2005/
+    retrieved_on: 2026-08-22
+    reuse_status: supplementary-assessment-reference
+    licence_name: CC BY-NC-SA 4.0
+  - institution: New York University and University of Connecticut
+    department: Linguistics
+    course_code: LING-UA 4 / LING 3410Q
+    course_title: Introduction to Semantics
+    instructor_names:
+      - Maria Esipova
+      - Nadine Theiler
+      - Lucas Champollion
+    term: 2017-19 materials package
+    source_url: https://wp.nyu.edu/introsem/
+    retrieved_on: 2026-08-22
+    reuse_status: supplementary-open-lecture-handouts
+    licence_name: CC BY 4.0
+
+local_use:
+  status: audit-scaffold
+  changes:
+    - Indexed the completed 2025-26 Padua sequence, public handouts, exercises, readings, and mock examination.
+    - Narrowed the local module from combined advanced semantics and pragmatics to formal semantics so that 150 hours carry a defensible scope.
+    - Used current York outcomes and assessment, Saarland sequencing, MIT assessment breadth, and the NYU/UConn open package as controls.
+    - Did not reproduce Padua materials because no reuse licence was identified.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Semantics 2025-26 course page
+    kind: syllabus-and-schedule
+    source_url: https://www.ivanociardelli.altervista.org/semantics-2026
+    creator: Ivano Alessandro Ciardelli and Janek Guerrini
+    licence_name: not identified
+    local_status: reference-only
+    local_path: null
+  - title: Invitation to Formal Semantics
+    kind: textbook
+    source_url: https://eecoppock.info/bootcamp/semantics-boot-camp.pdf
+    creator: Elizabeth Coppock and Lucas Champollion
+    licence_name: not identified
+    local_status: reference-only
+    local_path: null
+    retrieved_on: 2026-08-22
+    size_bytes_observed: 2288523
+    sha256_observed: b56ef5083af4e27127a372eefb44f93279b6588c462eb1f9789dbe99afce5b14
+  - title: Public course handouts
+    kind: lecture-handouts
+    source_url: https://www.ivanociardelli.altervista.org/semantics-2026
+    creator: Ivano Alessandro Ciardelli and Janek Guerrini
+    licence_name: not identified
+    local_status: reference-only
+    local_path: null
+  - title: Public exercise sheets and mock examination
+    kind: assignments
+    source_url: https://www.ivanociardelli.altervista.org/semantics-2026
+    creator: Ivano Alessandro Ciardelli and Janek Guerrini
+    licence_name: not identified
+    local_status: reference-only
+    local_path: null
+  - title: Introduction to Semantics lecture package
+    kind: supplementary-lecture-handouts
+    source_url: https://wp.nyu.edu/introsem/lectures/
+    creator: Maria Esipova, Nadine Theiler, and Lucas Champollion
+    licence_name: CC BY 4.0
+    local_status: reference-only
+    local_path: null
+
+third_party_exclusions:
+  - title: Invitation to Formal Semantics
+    authors: Elizabeth Coppock and Lucas Champollion
+    publication_year: 2025 draft consulted
+    reason: Publicly readable draft, but no reuse licence was identified; link and bibliographic reference only.
+  - title: Padua handouts, exercises, model solutions, and examination materials
+    reason: Public items are linked, not copied; model solutions and the full Moodle course layer require institutional access.
+  - title: Third-party readings
+    reason: Availability on a course page does not transfer reproduction rights in the cited works.
+
+known_gaps:
+  - Padua's detailed learning outcomes and marking criteria are not public; York outcomes are a comparison, not a substitute.
+  - Padua's authentic summative examination, model solutions, grade descriptors, and moderation record are unavailable.
+  - The 108 independent-study hours have official volume support but still need a source-faithful task allocation.
+  - The local transition from LING-106 logic and introductory semantics has not been reviewed by a semantics specialist.
+  - Advanced pragmatics beyond LING-106 and LING-107 remains a programme-level coverage question after narrowing this module.
+  - Accessibility and alternative-format checks are incomplete.
+  - No named academic reviewer has approved scope, currency, progression, assessment, or marking standards.

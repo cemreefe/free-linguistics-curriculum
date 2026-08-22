@@ -1,0 +1,167 @@
+schema_version: 1
+course_id: LING-206
+course_title: Historical Linguistics and Language Change
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 5
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_credit_value: 3 McGill credits
+  source_scheduled_meetings: 26
+  source_scheduled_contact_hours_observed: 34.67
+  workload_status: contact-pattern-known-total-source-hours-not-published
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: partial
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-102
+    - LING-103
+    - LING-107
+  provisional_recommended:
+    - LING-104
+    - LING-105
+  decision_status: mirrors-McGill-phonetics-phonology-and-sociolinguistics-background-but-local-demand-and-sequencing-unapproved
+
+primary_source:
+  institution: McGill University
+  department: Linguistics
+  course_code: LING 425
+  course_title: Historical Linguistics
+  instructor_names:
+    - Charles Boberg
+  term: Fall 2025
+  source_url: https://www.mcgill.ca/linguistics/files/linguistics/ling_425_4.pdf
+  retrieved_on: 2026-08-22
+  sha256_observed: 2a4b29bf2149c11a9777f8fbb36b327147cd51fe598c60f85aadaf8e9f67d281
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+
+comparison_sources:
+  - institution: University of Edinburgh
+    department: Language Sciences
+    course_code: LASC10021
+    course_title: Historical Linguistics
+    instructor_names: []
+    term: 2026-27
+    source_url: https://www.drps.ed.ac.uk/26-27/dpt/cxlasc10021.htm
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current UK Year 3 level, outcomes, 200-hour volume, assessment, and feedback comparison
+  - institution: Massachusetts Institute of Technology
+    department: Linguistics and Philosophy
+    course_code: "24.914"
+    course_title: Language Variation and Change
+    instructor_names:
+      - Edward Flemming
+    term: Spring 2019
+    source_url: https://ocw.mit.edu/courses/24-914-language-variation-and-change-spring-2019/
+    retrieved_on: 2026-08-22
+    reuse_status: openly-licensed-course-comparison
+    licence_name: CC BY-NC-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    role: open project-based comparison focused on phonetic and phonological variation and change
+  - institution: Bangor University
+    department: School of Arts, Culture and Language
+    course_code: QXL-4475
+    course_title: Historical Linguistics
+    instructor_names:
+      - Peredur Webb-Davies
+    term: 2025-26
+    source_url: https://www.bangor.ac.uk/courses/postgraduate-modules/QXL-4475/202526
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: postgraduate comparison for an authentic comparative-reconstruction report and literature synthesis
+
+required_text:
+  citation: Lyle Campbell (2020), Historical Linguistics - An Introduction, fourth edition
+  publisher: MIT Press
+  source_role: McGill required textbook; the source notes that lectures follow the 2013 third-edition organisation
+  access_status: commercial-reference-only
+
+required_articles:
+  - William Labov (1981), Resolving the Neogrammarian controversy
+  - Philip E. Ross (1991), Hard words
+  - Robert Wright (1991), Quest for the mother tongue
+  - William Labov (2007), Transmission and diffusion
+
+local_use:
+  status: reference-spine
+  changes:
+    - Renamed Language Variation and Change to Historical Linguistics and Language Change to remove duplication with LING-107.
+    - Preserved McGill's Fall 2025 order, prerequisites, textbook and article references, assessment weights, and exercise collaboration rule.
+    - Used Edinburgh to test current UK level, explicit outcomes, 200-hour volume, assessment, and feedback expectations.
+    - Retained MIT 24.914 as an open narrow comparison rather than misrepresenting its English phonetic and phonological focus as a complete historical-linguistics course.
+    - Used Bangor only as a postgraduate assessment ceiling for reconstruction and literature synthesis.
+    - Did not invent exercise prompts, examination questions, criteria, solutions, outcomes, or task hours.
+    - Recorded rights, feedback, access, progression, provenance, community-responsibility, and review gaps.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: McGill LING 425 Fall 2025 course outline
+    kind: current-detailed-syllabus
+    source_url: https://www.mcgill.ca/linguistics/files/linguistics/ling_425_4.pdf
+    creator: Charles Boberg and McGill University as applicable
+    licence_name: no open reuse licence identified
+    local_status: checksum-recorded-not-copied
+    local_path: null
+  - title: Historical Linguistics - An Introduction, fourth edition
+    kind: required-commercial-textbook
+    source_url: https://mitpress.mit.edu/9780262048122/historical-linguistics/
+    creator: Lyle Campbell
+    licence_name: all rights reserved
+    local_status: citation-only
+    local_path: null
+  - title: MIT 24.914 course materials
+    kind: open-comparison-course
+    source_url: https://ocw.mit.edu/courses/24-914-language-variation-and-change-spring-2019/
+    creator: Edward Flemming and MIT OpenCourseWare
+    licence_name: CC BY-NC-SA 4.0
+    local_status: linked-not-yet-item-audited
+    local_path: null
+
+third_party_exclusions:
+  - title: Campbell textbook contents
+    reason: Required commercial book; the citation and chapter sequence may be recorded but the contents may not be copied.
+  - title: McGill exercises, midterm, and final
+    reason: The forms and weights are public but the assessable tasks, criteria, and solutions are not in the course outline and no permission was identified.
+  - title: McGill required articles
+    reason: Bibliographic references do not convey reuse rights in the articles.
+  - title: McGill lectures, notes, discussions, and examination reviews
+    reason: These are central to the taught course but are not public assets.
+  - title: Edinburgh and Bangor teaching and assessment files
+    reason: Public catalogue descriptions do not convey permission to copy restricted tasks or scholarship.
+
+known_gaps:
+  - McGill publishes no explicit learning outcomes or outcome-to-assessment map; Edinburgh outcomes are comparison evidence and cannot be silently assigned to the local module.
+  - No open licence was identified for the McGill outline, exercises, examinations, textbook, articles, or classroom materials.
+  - Exercise prompts, the midterm, the final, criteria, solutions, exemplars, moderation, and reassessment are unavailable.
+  - The source meeting pattern provides approximately 34.67 scheduled contact hours, but McGill does not publish total task hours in the outline; the local 150-hour workload is unvalidated.
+  - McGill assumes phonetics, basic phonology, and introductory variation/change; the four local required prerequisites and Level 5 demand have not been approved.
+  - The source relies on lectures, discussion, assignment and exam review, email access, and instructor meetings; no accountable local equivalent exists.
+  - No accessibility audit covers the PDF, commercial textbook, course-pack articles, handwritten or digital reconstruction work, group submission, in-class midterm, or cumulative final.
+  - Remote relationship, linguistic prehistory, Indo-European culture, homeland, population, and classification claims require evidence, provenance, terminology, and community-responsibility review.
+  - The McGill course explicitly builds on sociolinguistic variation and change, but the boundary with local LING-107 is not yet approved.
+  - No named historical linguist or sociolinguist has approved the source combination or local placement.

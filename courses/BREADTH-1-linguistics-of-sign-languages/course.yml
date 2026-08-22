@@ -1,0 +1,173 @@
+schema_version: 1
+course_id: BREADTH-1
+course_title: Linguistics of Sign Languages
+status: source-locked-scaffold-level-assessment-data-and-community-governance-fail
+
+framework:
+  fheq_level: 6
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_credits_uk: 15
+  source_documented_hours: 150
+  source_teaching_and_activity_hours: 70
+  source_private_reading_hours: 30
+  source_written_work_hours: 50
+  workload_status: exact-source-volume-but-the-seventy-hour-teaching-activity-category-needs-task-level-resolution
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: partial
+  licence_audit: partial
+  teaching_sequence: pass
+  progression: partial
+  assessments: partial
+  workload: pass
+  feedback: fail
+  accessibility: fail
+  ethics: fail
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+    - LING-102
+    - LING-103
+    - LING-104
+    - LING-105
+    - LING-106
+    - LING-107
+  provisional_recommended:
+    - LING-203
+    - LING-301
+  decision_status: source-lists-no-prerequisite-and-serves-levels-5-to-7-but-local-level-6-entry-and-non-duplication-require-review
+
+primary_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0036
+  course_title: Linguistics of Sign Languages
+  instructor_names:
+    - Kearsy Cormier
+    - Kate Rowley
+    - Veronica Escobar
+  term: 2024-25
+  source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0036_module_information_sheet_2024-25.pdf
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+
+current_continuity_source:
+  institution: University College London
+  course_code: PLIN0036
+  course_title: Linguistics of Sign Languages
+  term: 2026-27 planned offering
+  source_url: https://www.ucl.ac.uk/brain-sciences/pals/research/linguistics/study-linguistics/linguistics-plin-modules
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: confirms continuing 15-credit Level 6 placement while warning that offerings and assessment methods may change annually
+
+comparison_sources:
+  - institution: University of Malta
+    department: Institute of Linguistics and Language Technology
+    course_code: LLT3370
+    course_title: Foundations in Sign Linguistics
+    instructor_names: []
+    term: 2026-27
+    source_url: https://www.um.edu.mt/courses/studyunit/LLT3370
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: current EQF/MQF Level 6 control with explicit structural, modality, Deaf identity/culture, acquisition, literacy, education, and critical-model outcomes
+  - institution: The Chinese University of Hong Kong
+    department: Department of Linguistics and Modern Languages
+    course_code: BMBL2002
+    course_title: "Sign Linguistics II: Morphology and Morpho-syntax"
+    instructor_names: []
+    term: 2024-25
+    source_url: https://ling.cuhk.edu.hk/files/lin_course_outlines/2425_1/BMBL2002.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+    role: detailed sign-specific structural control with explicit outcomes, readings, participation, group presentation, written assignment, exam, and 129-hour allocation
+
+source_readings:
+  textbook:
+    - Trevor Johnston and Adam Schembri (2007), Australian Sign Language (Auslan): An Introduction to Sign Language Linguistics
+  supplementary:
+    - Diane Brentari, Sign Languages, selected work as assigned in the restricted weekly list
+    - Ceil Lucas, Robert Bayley and Clayton Valli, sign-language variation work as assigned
+    - Josep Quer and colleagues, sign-language grammar resources as assigned
+    - Jordan Fenlon, Kearsy Cormier and Adam Schembri, BSL Corpus work as assigned
+    - Rachel Sutton-Spence and Bencie Woll (1999), The Linguistics of British Sign Language
+    - Wendy Sandler and Diane Lillo-Martin (2006), Sign Language and Linguistic Universals
+  access_status: commercial-and-restricted-weekly-map
+
+data_and_tools:
+  - title: British Sign Language Corpus
+    source_url: https://bslcorpusproject.org/data/
+    source_description: personal-narrative and lexical-elicitation video from 249 Deaf signers around the United Kingdom
+    local_status: linked-not-imported-rights-community-and-task-audit-required
+  - title: BSL SignBank
+    source_url: https://bslsignbank.ucl.ac.uk/
+    local_status: linked-not-imported-terms-and-task-audit-required
+  - title: ELAN
+    source_url: https://archive.mpi.nl/tla/elan
+    local_status: candidate-tool-not-yet-tested-or-task-mapped
+
+local_use:
+  status: reference-spine
+  changes:
+    - Preserved UCL's ten-topic sequence across linguistic structure, discourse, contact, sociolinguistics, change, Deaf experience, diversity, and universals.
+    - Preserved the exact 150-hour source allocation, 3,000-word essay form, reading list, BSL Corpus, SignBank and ELAN references, communication expectations, and published feedback modes.
+    - Used current UCL continuity, current Malta Level 6 outcomes, and detailed CUHK structural assessment to test level, modality-specific analysis, community context, and assessment breadth.
+    - Reserved a full breadth slot because the LING-301 audit showed that spoken-language typology cannot satisfy cross-modal competence through token examples.
+    - Did not invent essay questions, tutorial activities, video-analysis tasks, annotations, outcomes, criteria, model work, feedback, translations, captions, ethics decisions, or data permissions.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: UCL PLIN0036 2024-25 module information sheet
+    kind: detailed-taught-module-specification
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0036_module_information_sheet_2024-25.pdf
+    creator: Kearsy Cormier, Kate Rowley, Veronica Escobar, and UCL as applicable
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: UCL Moodle course layer and Lecturecast recordings
+    kind: readings-lectures-tutorials-exercises-assessment-and-recordings
+    source_url: https://moodle.ucl.ac.uk/
+    creator: UCL staff, students, signers, and contributors as applicable
+    licence_name: no open reuse licence identified
+    local_status: restricted-not-imported
+    local_path: null
+
+third_party_exclusions:
+  - title: UCL lecture recordings, slides, tutorials, exercises, weekly readings, and essay materials
+    reason: These are restricted to Moodle/Lecturecast and no open reuse permission was identified.
+  - title: BSL Corpus video and annotations
+    reason: Link availability does not settle signer consent, permitted purpose, attribution, download, derivative annotation, redistribution, or community-governance conditions for this project.
+  - title: BSL SignBank entries and media
+    reason: Dictionary access does not automatically permit copying or republishing signs, definitions, stills, video, metadata, or annotations.
+  - title: Commercial books and chapters
+    reason: Course adoption and bibliographic citation do not convey reproduction rights.
+  - title: Learner essays and feedback
+    reason: These are not public teaching assets and may contain sensitive personal or community-related material.
+
+known_gaps:
+  - UCL publishes a broad description and transferable skills but no explicit subject-specific measurable learning outcomes or outcome-to-assessment map.
+  - The same module is available at Levels 5, 6, 7 undergraduate, and 7 postgraduate with a common public sequence; differentiated demand and standards are not documented.
+  - The only published summative component is a 3,000-word essay; its question, data requirement, linguistic-analysis construct, criteria, exemplar, moderation, and reassessment task are restricted.
+  - UCL documents feedback modes, but no accountable local tutor can provide them and the source says achievement against set criteria is not indicated.
+  - The 150-hour total is exact, but 70 hours are grouped as weekly lectures and tutorials/activities even though the visible ten-week pattern accounts for 30 synchronous hours; the remaining 40 activity hours need delivery detail.
+  - The public reading list is mostly commercial and the week-to-reading map is restricted.
+  - No local task demonstrates analysis of signed-language video, annotation, non-manual features, discourse, variation, contact, or modality comparison; an essay title alone does not prove PO3.
+  - Deaf people and signed-language data are not merely examples; governance needs Deaf-led academic review, respect for signer consent and community norms, protection against decontextualisation, and decisions about deficit versus cultural-linguistic framings.
+  - No accessibility audit covers BSL/other sign-language proficiency assumptions, captions, transcripts, translations, video controls, visual attention, interpreters, blind or low-vision access, deafblind access, dense academic English, or essay alternatives.
+  - No named Deaf sign-language linguist, community/data-governance reviewer, accessibility specialist, or external examiner has approved the local module.

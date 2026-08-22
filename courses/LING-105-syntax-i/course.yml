@@ -1,0 +1,190 @@
+schema_version: 1
+course_id: LING-105
+course_title: Syntax I
+status: source-locked-scaffold
+
+framework:
+  fheq_level: 4
+  planning_credits_uk: 15
+  ects_equivalent: 7.5
+  target_notional_hours: 150
+  source_credit_value: 15
+  current_source_contact_hours: 45
+  historical_source_enumerated_hours: 122.5
+  unallocated_target_hours: 27.5
+  workload_status: source-allocation-incomplete
+  workload_record: workload.md
+
+parity_gate:
+  source_courses: pass
+  learning_outcomes: pass
+  licence_audit: partial
+  teaching_sequence: partial
+  progression: partial
+  assessments: partial
+  workload: partial
+  feedback: fail
+  accessibility: fail
+  ethics: not-applicable
+  academic_review: fail
+  overall: fail
+
+prerequisites:
+  provisional_required:
+    - LING-101
+  decision_status: supported-by-ucla-comparison-but-stricter-than-ucl-primary-awaiting-academic-review
+
+primary_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0003
+  course_title: Introduction to Generative Grammar A
+  instructor_names:
+    - Klaus Abels
+  term: 2026-27
+  source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-generative-grammar-a/PLIN0003
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+
+supporting_source:
+  institution: University College London
+  department: Division of Psychology and Language Sciences
+  course_code: PLIN0003
+  course_title: Introduction to Generative Grammar A
+  instructor_names:
+    - Klaus Abels
+    - Abdullah Almuhaysh
+    - Youngjin Kim
+  term: 2024-25
+  source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0003_module_information_sheet_2024-25.pdf
+  retrieved_on: 2026-08-22
+  reuse_status: reference-only
+  licence_name: no open reuse licence identified
+  role: public historical specification for pedagogy, assessment structure, feedback forms, and itemised workload
+
+comparison_sources:
+  - institution: University of California, Berkeley
+    department: Linguistics
+    course_code: LING 120
+    course_title: Syntax
+    instructor_names:
+      - Peter Jenks
+    term: Spring 2024
+    source_url: https://psejenks.github.io/images/120-syll-spring24.pdf
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: University of California, Los Angeles
+    department: Linguistics
+    course_code: LING 120B
+    course_title: Syntax I
+    instructor_names:
+      - Timothy Hunter
+      - Thomas Motter
+    term: Fall 2026
+    source_url: https://linguistics.ucla.edu/undergraduate-courses/
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+  - institution: Massachusetts Institute of Technology
+    department: Linguistics and Philosophy
+    course_code: "24.902"
+    course_title: "Language and its Structure II: Syntax"
+    instructor_names:
+      - Sabine Iatridou
+    term: Fall 2015
+    source_url: https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2015/
+    retrieved_on: 2026-08-22
+    reuse_status: open-reference-and-practice-comparison
+    licence_name: CC BY-NC-SA 4.0 subject to asset notices
+  - institution: University College London
+    department: Division of Psychology and Language Sciences
+    course_code: PLIN0024
+    course_title: "Intermediate Generative Grammar: Locality"
+    instructor_names:
+      - Klaus Abels
+    term: 2026-27
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/intermediate-generative-grammar-locality/PLIN0024
+    retrieved_on: 2026-08-22
+    reuse_status: reference-only
+    licence_name: no open reuse licence identified
+
+supplemental_open_source:
+  title: Essentials of Linguistics, second edition - Chapter 6, Syntax
+  authors:
+    - Catherine Anderson
+    - Bronwyn Bjorkman
+    - Derek Denis
+    - Julianne Doner
+    - Margaret Grant
+    - Nathan Sanders
+    - Ai Taniguchi
+  source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/chapter-6-syntax/
+  licence_name: CC BY-NC-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  role: open introductory exposition, exercises, and answer-supported checks; not a taught-course substitute
+
+local_use:
+  status: reference-spine-with-open-supplement
+  changes:
+    - Used the current UCL catalogue for current level, credit, scope, outcomes, teaching volume, and assessment count.
+    - Used the 2024-25 UCL sheet only for its fuller dated pedagogy, assessment, feedback, and workload evidence.
+    - Added Berkeley and UCLA comparisons, current UCL PLIN0024 as the exact Level 5 progression boundary, and MIT 24.902 as open practice evidence.
+    - Identified the exact open chapter supporting introductory analysis and tree practice.
+    - Recorded restricted teaching files, absent prompts and criteria, workload mismatch, feedback, accessibility, progression, and review as gaps.
+  academic_content_added: false
+  human_review:
+    reviewer: null
+    expertise: null
+    reviewed_on: null
+
+assets:
+  - title: Current UCL PLIN0003 module catalogue record
+    kind: official-module-specification
+    source_url: https://www.ucl.ac.uk/module-catalogue/modules/introduction-to-generative-grammar-a/PLIN0003
+    creator: University College London
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: UCL PLIN0003 module information sheet
+    kind: historical-module-specification
+    source_url: https://www.ucl.ac.uk/brain-sciences/sites/brain_sciences/files/plin0003_module_information_sheet_2024-25.pdf
+    creator: Klaus Abels and University College London
+    licence_name: no open reuse licence identified
+    local_status: reference-only
+    local_path: null
+  - title: Essentials of Linguistics 2e, Chapter 6
+    kind: open-textbook-chapter
+    source_url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/part/chapter-6-syntax/
+    creator: Catherine Anderson and co-authors
+    licence_name: CC BY-NC-SA 4.0 except where otherwise noted
+    local_status: linked
+    local_path: null
+
+third_party_exclusions:
+  - title: Grammar as Science
+    authors: Richard K. Larson
+    publication_year: 2010
+    reason: Commercial optional source reading; bibliographic reference only.
+  - title: A Student's Introduction to English Grammar
+    authors: Rodney Huddleston and Geoffrey K. Pullum
+    publication_year: 2005
+    reason: Commercial optional source reading; bibliographic reference only.
+  - title: Generative Syntax - A cross-linguistic approach
+    authors: Michael Barrie
+    reason: The UCL sheet links a free draft, but no authoritative reuse licence was verified; bibliographic reference only.
+  - title: UCL Moodle tasks, recordings, problem sets, examinations, criteria, and feedback
+    reason: Restricted to enrolled users or absent from the public package.
+  - title: Berkeley textbook and restricted bCourses assessments
+    reason: The commercial textbook and course-platform tasks are comparison evidence only and are not imported.
+
+known_gaps:
+  - The current UCL catalogue does not publish a week-by-week topic order or teaching files.
+  - The authentic homework, formative assessment, final coursework, criteria, model reasoning, and feedback are restricted or absent.
+  - The detailed historical workload totals 122.5 hours, leaving 27.5 hours unallocated against the local 150-hour target.
+  - The current catalogue and historical sheet differ in contact-hour description and assessment presentation and require currency reconciliation.
+  - No accountable local feedback route reproduces source Q&A, tutorial, Moodle, peer, and tutor responses.
+  - Tree drawing, recordings, group work, and digital submission have not received a local accessibility audit.
+  - The architectural boundary with LING-204 is source-supported, but its actual assessment demand is not approved by a syntactician.
+  - No named academic reviewer has approved the source combination.
