@@ -1,0 +1,27 @@
+id: langsci-stefanowitsch-corpus-linguistics
+title: 'Corpus Linguistics: A Guide to the Methodology'
+kind: textbook
+authors:
+- Anatol Stefanowitsch
+publisher: Language Science Press
+year: 2020
+language: en
+url: https://langsci-press.org/catalog/book/148
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-302
+- LING-208
+note: 'Method rather than tooling: how to turn a linguistic question into a countable one,
+  and what the counts can and cannot show.'
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/record/3735822/files/final.pdf?download=1
+    as: corpus-linguistics.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

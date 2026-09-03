@@ -1,0 +1,27 @@
+id: langsci-schaefer-deutsch-grammatik
+title: Einführung in die grammatische Beschreibung des Deutschen (3. Auflage)
+kind: textbook
+authors:
+- Roland Schäfer
+publisher: Language Science Press
+year: 2018
+language: de
+url: https://langsci-press.org/catalog/book/224
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-203
+- LING-105
+note: Descriptive grammar of German done rigorously. Useful as a second language of analysis
+  if your only worked examples are English.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/api/records/1421660/files/third_edition.pdf/content
+    as: einfuehrung-deutsch.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

@@ -1,0 +1,23 @@
+id: data-grambank
+title: Grambank
+kind: dataset
+language: mul
+url: https://grambank.clld.org/
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-301
+note: 195 morphosyntactic features for 2,400+ languages, designed to be statistically usable
+  in a way WALS is not. Use it for the sampling-and-independence problems in the typology
+  module.
+acquisition:
+  method: archive
+  url: https://github.com/grambank/grambank/archive/refs/heads/master.zip
+extract:
+  include:
+  - '**/*.csv'
+  - '**/*.md'
+  into: ''
+  flatten: false

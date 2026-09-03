@@ -1,0 +1,27 @@
+id: langsci-hejna-walkden-history-of-english
+title: A History of English
+kind: textbook
+authors:
+- Míša Hejná
+- George Walkden
+publisher: Language Science Press
+year: 2022
+language: en
+url: https://langsci-press.org/catalog/book/346
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-206
+note: A modern openly licensed history of English, strong on the phonological changes the
+  sound-change checker can verify.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/record/6560337/files/346-hejnawalkden-2022.pdf?download=1
+    as: history-of-english.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

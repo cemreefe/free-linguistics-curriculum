@@ -1,0 +1,26 @@
+id: mit-24-904-spring-2022
+title: 24.904 Language Acquisition
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.904'
+term: Spring 2022
+language: en
+url: https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-207
+note: Current undergraduate acquisition course, with data and experimental design.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/24.904-spring-2022.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

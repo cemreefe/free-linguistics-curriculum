@@ -1,0 +1,25 @@
+id: data-wals
+title: World Atlas of Language Structures (WALS Online)
+kind: dataset
+language: mul
+url: https://wals.info/
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-301
+- LING-203
+note: 192 structural features across 2,600+ languages. The reference dataset for any typological
+  claim, and the thing to check before believing a universal.
+acquisition:
+  method: files
+  files:
+  - url: https://cdstar.eva.mpg.de/bitstreams/EAEA0-7269-77E5-3E10-0/wals_dataset.cldf.zip
+    as: wals-cldf.zip
+extract:
+  include:
+  - '**/*.csv'
+  - '**/*.md'
+  into: ''
+  flatten: false

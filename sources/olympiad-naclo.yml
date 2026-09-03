@@ -1,0 +1,21 @@
+id: olympiad-naclo
+title: North American Computational Linguistics Open competition
+kind: problems
+language: mul
+url: https://naclo.org/practice.php
+licence:
+  name: © the competition and problem authors; free to use for study, not to republish
+  redistributable: false
+modules:
+- LING-101
+- LING-104
+- LING-302
+note: Twenty years of problems with full worked solutions, graded by difficulty. The best
+  on-ramp before IOL.
+acquisition:
+  method: manual
+  instructions: 'Open https://naclo.org/practice.php and download the years you want into
+
+    .sources/olympiad-naclo/ . Problems come with official solutions; work the
+
+    problem fully before opening one.'

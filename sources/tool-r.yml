@@ -1,0 +1,17 @@
+id: tool-r
+title: R and the tidyverse
+kind: tool
+language: en
+url: https://www.r-project.org/
+licence:
+  name: see the project's own licence
+  redistributable: false
+modules:
+- LING-208
+- LING-302
+- LING-201
+note: The statistical environment the field publishes in. Needed to reproduce results, not
+  only to produce them.
+acquisition:
+  method: manual
+  instructions: Install from https://www.r-project.org/.

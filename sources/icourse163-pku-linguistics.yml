@@ -1,0 +1,23 @@
+id: icourse163-pku-linguistics
+title: 语言学概论 (Introduction to Linguistics)
+kind: course
+institution: 北京大学 / Peking University
+language: zh
+url: https://www.icourse163.org/course/PKU-1205727813
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-101
+- LING-107
+note: Peking University's introductory linguistics course. The Chinese-language tradition
+  weights writing systems, the history of the script, and dialectology far more heavily than
+  Anglophone syllabi do — a genuine gap-filler rather than a translation of the same course.
+acquisition:
+  method: manual
+  instructions: 'Open https://www.icourse163.org/course/PKU-1205727813 and follow the platform''s
+    own enrolment or download route.
+
+    These platforms stream rather than publish archives; nothing here is
+
+    redistributed, and free registration may be required.'

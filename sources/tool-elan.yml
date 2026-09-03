@@ -1,0 +1,16 @@
+id: tool-elan
+title: ELAN
+kind: tool
+language: en
+url: https://archive.mpi.nl/tla/elan
+licence:
+  name: see the project's own licence
+  redistributable: false
+modules:
+- BREADTH-1
+- BREADTH-2
+note: Time-aligned annotation of audio and video. The working tool for signed-language and
+  documentation data.
+acquisition:
+  method: manual
+  instructions: Install from https://archive.mpi.nl/tla/elan.

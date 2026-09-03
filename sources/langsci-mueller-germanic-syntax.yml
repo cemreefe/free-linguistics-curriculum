@@ -1,0 +1,27 @@
+id: langsci-mueller-germanic-syntax
+title: 'Germanic Syntax: A Constraint-Based View'
+kind: textbook
+authors:
+- Stefan Müller
+publisher: Language Science Press
+year: 2023
+language: en
+url: https://langsci-press.org/catalog/book/353
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- DEPTH-1
+- LING-301
+note: A worked large-scale analysis of one family — the closest free thing to seeing a theory
+  carried all the way through.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/record/7733033/files/353.pdf?download=1
+    as: germanic-syntax.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

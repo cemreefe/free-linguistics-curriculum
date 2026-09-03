@@ -1,0 +1,21 @@
+id: sign-global-signbank
+title: Global Signbank
+kind: dataset
+language: sgn
+url: https://signbank.cls.ru.nl/
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- BREADTH-1
+note: Multi-language signbank hosting datasets for many sign languages, with consistent phonological
+  feature coding across them — the closest thing to a typological database for the visual-gestural
+  modality.
+acquisition:
+  method: manual
+  instructions: 'Open https://signbank.cls.ru.nl/ , accept the terms, and download into .sources/sign-global-signbank/
+    .
+
+    Signed-language video carries identifiable images of real people:
+
+    treat consent and re-use terms as binding, not as boilerplate.'

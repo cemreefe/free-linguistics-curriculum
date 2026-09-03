@@ -1,0 +1,27 @@
+id: stanford-ling130a-winter-2025
+title: LING 130A Introduction to Semantics and Pragmatics
+kind: course
+institution: Stanford University
+course_code: LING 130A
+term: Winter 2025
+language: en
+url: https://web.stanford.edu/class/linguist130a/
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-106
+- LING-205
+note: 'A current, complete semantics course: fifteen handouts, seven assignments, two exams,
+  and a Python grammar fragment students extend. Recent enough to reflect how the subject
+  is taught now.'
+acquisition:
+  method: manual
+  instructions: 'scripts/fetch-stanford-ling130a.sh mirrors the public course page. Course
+
+    sites are taken down between offerings; if it 404s, try the Wayback Machine.'
+extract:
+  include:
+  - '**/*.pdf'
+  - '**/*.html'
+  into: ''

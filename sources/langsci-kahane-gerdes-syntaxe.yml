@@ -1,0 +1,28 @@
+id: langsci-kahane-gerdes-syntaxe
+title: 'Syntaxe théorique et formelle, Volume 1: Modélisation, unités, structures'
+kind: textbook
+authors:
+- Sylvain Kahane
+- Kim Gerdes
+publisher: Language Science Press
+year: 2022
+language: fr
+url: https://langsci-press.org/catalog/book/241
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-105
+- LING-203
+note: A dependency-grammar-first introduction to syntax. A real corrective to a curriculum
+  that would otherwise be constituency-only.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/record/7112924/files/241-GerdesKahane-2022.pdf?download=1
+    as: syntaxe-theorique.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

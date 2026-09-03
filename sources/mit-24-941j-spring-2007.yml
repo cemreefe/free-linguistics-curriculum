@@ -1,0 +1,26 @@
+id: mit-24-941j-spring-2007
+title: 24.941J The Lexicon and its Features
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: 24.941J
+term: Spring 2007
+language: en
+url: https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-203
+note: Features, case, agreement — the morphology-syntax interface.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/24.941j-spring-2007.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

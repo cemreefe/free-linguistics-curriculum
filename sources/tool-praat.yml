@@ -1,0 +1,16 @@
+id: tool-praat
+title: Praat
+kind: tool
+language: en
+url: https://www.fon.hum.uva.nl/praat/
+licence:
+  name: see the project's own licence
+  redistributable: false
+modules:
+- LING-102
+- LING-201
+note: The standard acoustic analysis program. Every phonetics assignment in the curriculum
+  assumes it.
+acquisition:
+  method: manual
+  instructions: Install from https://www.fon.hum.uva.nl/praat/.

@@ -1,0 +1,29 @@
+id: ucla-sportiche-koopman-stabler-syntax
+title: An Introduction to Syntactic Analysis and Theory
+kind: textbook
+authors:
+- Dominique Sportiche
+- Hilda Koopman
+- Edward Stabler
+year: 2013
+language: en
+institution: University of California, Los Angeles
+url: https://linguistics.ucla.edu/people/stabler/
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-105
+- LING-204
+note: A full syntax textbook the authors have made available. Notably explicit about argumentation
+  — it shows the reasoning that gets you to a tree, which most textbooks present as a finished
+  object.
+acquisition:
+  method: manual
+  instructions: 'The authors host a PDF from Edward Stabler''s UCLA page; the exact filename
+
+    has changed over time. Open the URL above, find the current link for
+
+    ''An Introduction to Syntactic Analysis and Theory'', and save it under
+
+    .sources/ucla-sportiche-koopman-stabler-syntax/.'

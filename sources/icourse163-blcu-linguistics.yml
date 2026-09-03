@@ -1,0 +1,21 @@
+id: icourse163-blcu-linguistics
+title: 语言学导论 (Introduction to Linguistics)
+kind: course
+institution: 北京语言大学 / Beijing Language and Culture University
+language: zh
+url: https://www.icourse163.org/course/BLCU-1458420164
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-101
+note: From the university that specialises in language teaching and Chinese as a second language;
+  strong on applied and contrastive material.
+acquisition:
+  method: manual
+  instructions: 'Open https://www.icourse163.org/course/BLCU-1458420164 and follow the platform''s
+    own enrolment or download route.
+
+    These platforms stream rather than publish archives; nothing here is
+
+    redistributed, and free registration may be required.'

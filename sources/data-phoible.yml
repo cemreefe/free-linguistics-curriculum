@@ -1,0 +1,25 @@
+id: data-phoible
+title: PHOIBLE
+kind: dataset
+language: mul
+url: https://phoible.org/
+licence:
+  name: CC BY-SA 4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+  redistributable: true
+modules:
+- LING-102
+- LING-103
+- LING-301
+note: Phoneme inventories for 3,000+ languages with distinctive-feature vectors. The empirical
+  check on any claim about what sound systems are possible, and a ready-made inventory source
+  for phonology exercises.
+acquisition:
+  method: archive
+  url: https://github.com/phoible/dev/archive/refs/heads/master.zip
+extract:
+  include:
+  - '**/*.csv'
+  - '**/*.md'
+  into: ''
+  flatten: false

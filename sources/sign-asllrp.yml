@@ -1,0 +1,20 @@
+id: sign-asllrp
+title: ASLLRP Sign Bank and video corpora
+kind: dataset
+language: sgn
+url: https://dai.cs.rutgers.edu/dai/s/signbank
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- BREADTH-1
+note: Nearly 6,000 ASL sign entries and 41,000+ examples with linguistic annotation, from
+  Boston University's ASL Linguistic Research Project.
+acquisition:
+  method: manual
+  instructions: 'Open https://dai.cs.rutgers.edu/dai/s/signbank , accept the terms, and download
+    into .sources/sign-asllrp/ .
+
+    Signed-language video carries identifiable images of real people:
+
+    treat consent and re-use terms as binding, not as boilerplate.'

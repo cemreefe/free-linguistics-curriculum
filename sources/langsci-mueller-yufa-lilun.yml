@@ -1,0 +1,29 @@
+id: langsci-mueller-yufa-lilun
+title: 语法理论：从转换语法到基于约束的理论
+kind: textbook
+authors:
+- Stefan Müller
+- 王丽娟 (译)
+publisher: Language Science Press
+year: 2020
+language: zh
+url: https://langsci-press.org/catalog/book/177
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-105
+- LING-204
+note: The Chinese translation of Müller's Grammatical Theory. Included because reading syntax
+  terminology in a second language is one of the fastest ways to find out whether you understood
+  the concept or only the English word for it.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/record/3950146/files/177.pdf?download=1
+    as: yufa-lilun.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

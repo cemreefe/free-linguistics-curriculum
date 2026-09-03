@@ -1,0 +1,27 @@
+id: mit-24-964-fall-2006
+title: '24.964 Topics in Phonology: Phonetic Realization'
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.964'
+term: Fall 2006
+language: en
+url: https://ocw.mit.edu/courses/24-964-topics-in-phonology-phonetic-realization-fall-2006/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-201
+- LING-202
+note: Where phonology meets phonetics; the interface module.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-964-topics-in-phonology-phonetic-realization-fall-2006/24.964-fall-2006.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

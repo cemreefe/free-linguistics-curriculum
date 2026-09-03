@@ -1,0 +1,28 @@
+id: mit-24-915-fall-2015
+title: 24.915 Linguistic Phonetics
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.915'
+term: Fall 2015
+language: en
+url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-102
+- LING-201
+note: Edward Flemming. Source-filter theory, acoustics, eight assignments with Praat work.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/24.915-fall-2015.zip
+  sha256: 71bab069c6ed636afa6dabfa5a8efa8b46046baa0ebfd110dd0680915b435674
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

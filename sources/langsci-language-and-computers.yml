@@ -1,0 +1,28 @@
+id: langsci-language-and-computers
+title: Language and Computers
+kind: textbook
+authors:
+- Markus Dickinson
+- Chris Brew
+- Detmar Meurers
+- Michael Glass
+publisher: Language Science Press
+year: 2024
+language: en
+url: https://langsci-press.org/catalog/book/454
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-302
+note: Computational treatment of language for linguists rather than engineers.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/records/12730906/files/454-GlassEtAl-2024.pdf?download=1
+    as: language-and-computers.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

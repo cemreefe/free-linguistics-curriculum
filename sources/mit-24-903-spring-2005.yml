@@ -1,0 +1,28 @@
+id: mit-24-903-spring-2005
+title: '24.903 Language and its Structure III: Semantics and Pragmatics'
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.903'
+term: Spring 2005
+language: en
+url: https://ocw.mit.edu/courses/24-903-language-and-its-structure-iii-semantics-and-pragmatics-spring-2005/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-106
+- LING-205
+note: Eleven problem sets in compositional semantics.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-903-language-and-its-structure-iii-semantics-and-pragmatics-spring-2005/24.903-spring-2005.zip
+  sha256: 076276f942cdae49bb4c934b5bbe0ac84092bb98fdd1f36cfdd8586d3a103232
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

@@ -1,0 +1,27 @@
+id: mit-24-951-fall-2003
+title: 24.951 Introduction to Syntax (graduate)
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.951'
+term: Fall 2003
+language: en
+url: https://ocw.mit.edu/courses/24-951-introduction-to-syntax-fall-2003/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- DEPTH-1
+note: Twenty-eight graduate meetings, twenty-five handouts, seven problem sets.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-951-introduction-to-syntax-fall-2003/24.951-fall-2003.zip
+  sha256: 0d33b120cb9f7215769c876706dca0ccd998fb5627740d503561ee50bbcfa608
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

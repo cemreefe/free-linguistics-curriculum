@@ -1,0 +1,27 @@
+id: oer-coppock-champollion-formal-semantics
+title: Invitation to Formal Semantics
+kind: textbook
+authors:
+- Elizabeth Coppock
+- Lucas Champollion
+year: 2025
+language: en
+url: https://eecoppock.info/bootcamp/
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-205
+- LING-106
+note: The standard free route into formal semantics, and the book the Lambda Calculator's
+  exercise files are keyed to. Its exercises are the closest published analogue to what this
+  repository's semantics checker does.
+acquisition:
+  method: files
+  files:
+  - url: https://eecoppock.info/bootcamp/semantics-boot-camp.pdf
+    as: invitation-to-formal-semantics.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

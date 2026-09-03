@@ -1,0 +1,20 @@
+id: tokyotech-ocw-linguistics
+title: Linguistics (Science Tokyo OCW)
+kind: course
+institution: Institute of Science Tokyo
+language: ja
+url: https://www.ocw.titech.ac.jp/
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-105
+note: Word order and syntactic function, from generative and cognitive angles.
+acquisition:
+  method: manual
+  instructions: 'Open https://www.ocw.titech.ac.jp/ and follow the platform''s own enrolment
+    or download route.
+
+    These platforms stream rather than publish archives; nothing here is
+
+    redistributed, and free registration may be required.'

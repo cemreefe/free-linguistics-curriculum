@@ -1,0 +1,28 @@
+id: mit-24-902-fall-2015
+title: '24.902 Language and its Structure II: Syntax'
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.902'
+term: Fall 2015
+language: en
+url: https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2015/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-105
+- LING-204
+note: Eight problem sets with full class notes; the main undergraduate syntax sequence.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2015/24.902-fall-2015.zip
+  sha256: 0efe060173a29b930f4ac8e344c817b7e33f54c399a7fa39ab71450c0f819448
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

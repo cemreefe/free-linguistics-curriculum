@@ -1,0 +1,22 @@
+id: nptel-intro-modern-linguistics
+title: Introduction to Modern Linguistics
+kind: course
+institution: NPTEL / IIT Madras
+language: en
+url: https://nptel.ac.in/courses/109106080
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-101
+note: 'A full video course from a different teaching tradition to MIT''s: more typologically
+  oriented, with South Asian data throughout. Useful precisely because it does not assume
+  English is the default object of study.'
+acquisition:
+  method: manual
+  instructions: 'Open https://nptel.ac.in/courses/109106080 and follow the platform''s own
+    enrolment or download route.
+
+    These platforms stream rather than publish archives; nothing here is
+
+    redistributed, and free registration may be required.'

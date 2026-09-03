@@ -1,0 +1,21 @@
+id: olympiad-ozclo
+title: OzCLO — Australian Computational and Linguistics Olympiad
+kind: problems
+language: mul
+url: https://ozclo.org.au/past-competitions/
+licence:
+  name: © the competition and problem authors; free to use for study, not to republish
+  redistributable: false
+modules:
+- LING-101
+- LING-104
+- LING-301
+note: Australian and Pacific language data in particular, with solutions.
+acquisition:
+  method: manual
+  instructions: 'Open https://ozclo.org.au/past-competitions/ and download the years you want
+    into
+
+    .sources/olympiad-ozclo/ . Problems come with official solutions; work the
+
+    problem fully before opening one.'

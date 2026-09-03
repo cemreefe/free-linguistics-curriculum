@@ -1,0 +1,240 @@
+schema: 2
+id: FLC-LING
+title: Free Linguistics Curriculum
+claim: >
+  A self-study path to the working competence of a linguistics graduate: able to
+  read the literature, analyse data from a language you do not speak, and defend
+  the analysis. It is not a degree and awards no credit. What it does have that a
+  reading list does not is a checker for most of the analytic work.
+
+# The four strands a linguistics degree is actually made of. Every module belongs
+# to one; the three analytic strands are the ones the engine can mark.
+strands:
+  sound:   Phonetics and phonology — the physical and mental organisation of speech.
+  grammar: Morphology and syntax — how words and sentences are built.
+  meaning: Semantics and pragmatics — how form carries and conveys content.
+  context: Variation, change, cognition, typology, and method.
+
+# Competence a graduate is expected to have. Where a capability is marked
+# `checked`, the engine can decide whether you have it; where it is `judged`, it
+# needs a human reader, and `flc mark` builds the bundle to get one.
+outcomes:
+  - id: O1
+    text: Transcribe connected speech in IPA and read a transcription aloud.
+    evidence: checked
+  - id: O2
+    text: State a phonological generalisation as ordered rules or ranked
+          constraints, and defend the ordering.
+    evidence: checked
+  - id: O3
+    text: Segment and gloss data from an unfamiliar language, then generate
+          forms you were not given.
+    evidence: checked
+  - id: O4
+    text: Draw a syntactic structure for a sentence and support it with
+          constituency and binding evidence.
+    evidence: checked
+  - id: O5
+    text: Give a compositional semantics for a sentence and compute its truth
+          conditions.
+    evidence: checked
+  - id: O6
+    text: Apply the comparative method to cognate sets and defend a
+          reconstruction.
+    evidence: checked
+  - id: O7
+    text: Situate a language's structure typologically using primary databases.
+    evidence: checked
+  - id: O8
+    text: Design and analyse a quantitative study of language, reproducibly.
+    evidence: checked
+  - id: O9
+    text: Read a current journal article in at least three subfields and say
+          what it argues, what would falsify it, and what it leaves open.
+    evidence: judged
+  - id: O10
+    text: Write an argued linguistic analysis with data, glosses, and citation
+          to the standards of the field.
+    evidence: judged
+  - id: O11
+    text: Handle language data ethically, with attention to consent, community
+          rights, and endangered-language contexts.
+    evidence: judged
+
+stages:
+  - stage: foundation
+    level: 1
+    aim: the analytic toolkit, and the habit of arguing from data
+    modules:
+      - id: LING-101
+        dir: LING-101-foundations
+        title: Foundations of Linguistics
+        strand: context
+        aim: What the field asks, what counts as evidence, and a first pass
+             through every level of structure.
+        prerequisites: []
+        outcomes: [O9]
+      - id: LING-102
+        dir: LING-102-phonetics-transcription
+        title: Phonetics and Transcription
+        strand: sound
+        aim: Articulation, acoustics, and fluent IPA in both directions.
+        prerequisites: [LING-101]
+        outcomes: [O1]
+      - id: LING-103
+        dir: LING-103-phonology-i
+        title: Phonology I
+        strand: sound
+        aim: Phonemes, allophones, natural classes, and ordered rules.
+        prerequisites: [LING-102]
+        outcomes: [O2]
+      - id: LING-104
+        dir: LING-104-morphology-i
+        title: Morphology I
+        strand: grammar
+        aim: Morphemes, allomorphy, and analysis of unfamiliar data.
+        prerequisites: [LING-101]
+        outcomes: [O3]
+      - id: LING-105
+        dir: LING-105-syntax-i
+        title: Syntax I
+        strand: grammar
+        aim: Constituency, categories, X-bar structure, and argument structure.
+        prerequisites: [LING-101]
+        outcomes: [O4]
+      - id: LING-106
+        dir: LING-106-semantics-pragmatics-i
+        title: Semantics and Pragmatics I
+        strand: meaning
+        aim: Truth conditions, entailment, implicature, and speech acts.
+        prerequisites: [LING-101]
+        outcomes: [O5]
+      - id: LING-107
+        dir: LING-107-language-society-discourse-power
+        title: Language in Society
+        strand: context
+        aim: Variation, style, standardisation, and the politics of language.
+        prerequisites: [LING-101]
+        outcomes: [O9, O11]
+      - id: LING-108
+        dir: LING-108-core-issues-academic-practice
+        title: Core Issues and Academic Practice
+        strand: context
+        aim: Reading the literature, glossing conventions, argument, and ethics.
+        prerequisites: [LING-101]
+        outcomes: [O9, O10, O11]
+
+  - stage: development
+    level: 2
+    aim: real theory, real data, and the methods to handle both
+    modules:
+      - id: LING-201
+        dir: LING-201-acoustic-experimental-phonetics
+        title: Acoustic and Experimental Phonetics
+        strand: sound
+        aim: Source-filter theory, spectrographic analysis, and experiment design.
+        prerequisites: [LING-102]
+        outcomes: [O1, O8]
+      - id: LING-202
+        dir: LING-202-phonology-ii
+        title: Phonology II
+        strand: sound
+        aim: Prosodic structure, features, and constraint-based analysis.
+        prerequisites: [LING-103]
+        outcomes: [O2]
+      - id: LING-203
+        dir: LING-203-morphosyntactic-analysis
+        title: Morphosyntactic Analysis
+        strand: grammar
+        aim: Case, agreement, alignment, and the morphology-syntax interface.
+        prerequisites: [LING-104, LING-105]
+        outcomes: [O3, O4]
+      - id: LING-204
+        dir: LING-204-syntax-ii
+        title: Syntax II
+        strand: grammar
+        aim: Movement, locality, binding, and scope.
+        prerequisites: [LING-105]
+        outcomes: [O4]
+      - id: LING-205
+        dir: LING-205-formal-semantics
+        title: Formal Semantics
+        strand: meaning
+        aim: Typed lambda calculus, quantification, and compositional derivation.
+        prerequisites: [LING-106]
+        outcomes: [O5]
+      - id: LING-206
+        dir: LING-206-historical-linguistics-language-change
+        title: Historical Linguistics and Language Change
+        strand: context
+        aim: Sound change, the comparative method, and mechanisms of change.
+        prerequisites: [LING-103, LING-104]
+        outcomes: [O6]
+      - id: LING-207
+        dir: LING-207-psycholinguistics-acquisition-processing
+        title: Psycholinguistics
+        strand: context
+        aim: Acquisition, comprehension, production, and their experimental base.
+        prerequisites: [LING-101]
+        outcomes: [O8, O9]
+      - id: LING-208
+        dir: LING-208-research-methods-statistics
+        title: Research Methods and Statistics
+        strand: context
+        aim: Design, sampling, statistics, and reproducible analysis in R.
+        prerequisites: [LING-101]
+        outcomes: [O8, O10]
+
+  - stage: advanced
+    level: 3
+    aim: depth in one strand, breadth across the field, and independent work
+    modules:
+      - id: LING-301
+        dir: LING-301-linguistic-typology-diversity
+        title: Linguistic Typology and Diversity
+        strand: context
+        aim: Cross-linguistic variation, universals, sampling, and the databases.
+        prerequisites: [LING-203]
+        outcomes: [O7]
+      - id: LING-302
+        dir: LING-302-corpus-linguistics
+        title: Corpus Linguistics
+        strand: context
+        aim: Corpus design, annotation, querying, and quantitative argument.
+        prerequisites: [LING-208]
+        outcomes: [O8]
+      - id: DEPTH-1
+        dir: DEPTH-1-advanced-syntactic-theory-i
+        title: Advanced Syntactic Theory I
+        strand: grammar
+        aim: Argument structure, phrase structure, and the architecture of syntax.
+        prerequisites: [LING-204]
+        outcomes: [O4, O9]
+      - id: DEPTH-2
+        dir: DEPTH-2-advanced-syntactic-theory-ii
+        title: Advanced Syntactic Theory II
+        strand: grammar
+        aim: Locality, ellipsis, and current debates in movement theory.
+        prerequisites: [DEPTH-1]
+        outcomes: [O4, O9]
+      - id: BREADTH-1
+        dir: BREADTH-1-linguistics-of-sign-languages
+        title: Linguistics of Sign Languages
+        strand: context
+        aim: Phonology, morphology and syntax in the visual-gestural modality.
+        prerequisites: [LING-103, LING-105]
+        outcomes: [O9, O11]
+      - id: BREADTH-2
+        dir: BREADTH-2-language-documentation-field-methods
+        title: Language Documentation and Field Methods
+        strand: context
+        aim: Elicitation, recording, corpora, and the ethics of documentation.
+        prerequisites: [LING-203]
+        outcomes: [O3, O11]
+      - id: LING-399
+        dir: LING-399-honours-research-project
+        title: Independent Research Project
+        strand: context
+        aim: One question, pursued to a defensible written analysis.
+        prerequisites: [LING-301]
+        outcomes: [O9, O10, O11]

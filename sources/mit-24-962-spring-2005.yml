@@ -1,0 +1,26 @@
+id: mit-24-962-spring-2005
+title: 24.962 Advanced Phonology
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.962'
+term: Spring 2005
+language: en
+url: https://ocw.mit.edu/courses/24-962-advanced-phonology-spring-2005/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-202
+note: Optimality Theory, prosodic structure, and opacity.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-962-advanced-phonology-spring-2005/24.962-spring-2005.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

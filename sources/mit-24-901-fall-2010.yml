@@ -1,0 +1,28 @@
+id: mit-24-901-fall-2010
+title: '24.901 Language and its Structure I: Phonology'
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.901'
+term: Fall 2010
+language: en
+url: https://ocw.mit.edu/courses/24-901-language-and-its-structure-i-phonology-fall-2010/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-103
+- LING-202
+note: Full lecture-note set with worked derivations; deeper than the 2026 run in places.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-901-language-and-its-structure-i-phonology-fall-2010/24.901-fall-2010.zip
+  sha256: 7c8775999030e57291d43fa083ca9d6a38aa463ebf0f391f6358175cac44781b
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''
