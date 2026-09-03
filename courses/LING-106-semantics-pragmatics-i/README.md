@@ -48,6 +48,18 @@ The script fetches only relative `materials/`, `assignments/`, `exams/`, and
 and stores them in the ignored `.sources/` directory. It deliberately excludes
 third-party readings, Canvas, Ed, Overleaf, and YouTube.
 
+## Local study materials (extracted from archive)
+
+All core teaching materials are now available locally as markdown:
+
+- **Lecture notes & handouts** (15 files): [`lecture-notes/`](lecture-notes/)
+- **Assignments** (7 files): [`problem-sets/`](problem-sets/)
+- **Exams** (2 files): [`assessments/`](assessments/)
+- **Section materials & solutions** (27 files): [`materials/`](materials/)
+
+Start with the [schedule](schedule.md) to see the weekly plan, or browse the
+[lecture notes](lecture-notes/handout-01-07-overview.md) directly.
+
 ## Degree-parity gate
 
 This is the most complete Level 4 source package in the repository after

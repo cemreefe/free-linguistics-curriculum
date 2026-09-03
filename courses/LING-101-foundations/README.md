@@ -53,9 +53,21 @@ gate is therefore partial pending expert approval of the combined scope.
 
 2. Follow [the 13-week schedule](schedule.md), which groups the original 26
    sessions into two sessions per week without changing their order.
-3. Use MIT's [lecture notes](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-notes/)
-   and [lecture videos](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-videos/).
+3. Read the local [lecture notes](lecture-notes/) (all 26 sessions extracted to markdown).
 4. Complete the work listed in [the assessment guide](assessments.md).
+
+The MIT course originally included a weekly recitation. A genuinely equivalent
+self-study replacement has not yet been sourced and is recorded as a gap rather
+than fabricated here.
+
+## Local study materials (extracted from archive)
+
+All core lecture notes are now available locally as markdown:
+
+- **Lecture notes** (26 files): [`lecture-notes/`](lecture-notes/) — covers morphology, phonetics, phonology, syntax, semantics, dialects, historical linguistics, endangered languages, acquisition, and signed languages
+
+Start with the [schedule](schedule.md) to see the weekly plan, or browse the
+[first lecture](lecture-notes/lecture-01-introduction.md) directly.
 
 The MIT course originally included a weekly recitation. A genuinely equivalent
 self-study replacement has not yet been sourced and is recorded as a gap rather

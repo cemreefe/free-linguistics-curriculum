@@ -92,6 +92,31 @@ The [LING-399 Honours Research Project](courses/LING-399-honours-research-projec
 is a source-compared governance scaffold and remains unusable until qualified
 supervision, ethics review, and independent examination actually exist.
 
+## Self-study without an instructor
+
+The course scaffolds preserve real problem sets but most were graded by a human and
+ship no answer key. Two additive layers help you mark your own work:
+
+- **[`problem-bank/`](problem-bank/README.md)** — a curated, module-mapped index of
+  external practice you *can* check yourself: competition archives that publish full
+  worked solutions (NACLO, IOL, UKLO, OzCLO), automatic checkers (PhonologyPad for
+  ordered-rule phonology, the Lambda Calculator for semantic composition,
+  R/OpenIntro for statistics), and openly licensed OER answer keys. Nothing there is
+  redistributed — it is linked and described, `reference-only` unless a file says
+  otherwise.
+- **`courses/<module>/problem-sets/solutions/`** (or `materials/solutions/`) —
+  clearly labelled **AI-drafted, unreviewed** solution keys and analysis guides for
+  the local problem sets that have none. These are study aids, not course material:
+  they do not count toward any parity gate and each states its own confidence.
+
+Tools (see [the skill doc](.claude/skills/linguistics/SKILL.md)):
+
+```sh
+python3 scripts/progress.py check <module> <problem> [your-answer.md]   # grading bundle
+python3 scripts/progress.py keys  <module>                             # which sets have a key
+python3 scripts/build-reader-notes.py                                  # reader-friendly *.reader.md siblings
+```
+
 ## Validate the architecture
 
 Run all four structural checks after changing the programme or a course record:

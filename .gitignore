@@ -1,8 +1,17 @@
-# Downloaded upstream course packages. Fetch scripts verify these separately.
+# Upstream course packages, fetched by `flc fetch`. Never redistributed.
 .sources/
 
-# Local operating-system metadata.
-.DS_Store
+# Readable text derived from .sources/ by `flc extract`. Regenerable; never
+# committed, because most of it is other people's copyrighted teaching material.
+library/
 
-# Temporary research and validation artifacts.
+# Local progress and scratch state.
+.progress.yml
 tmp/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS metadata.
+.DS_Store
