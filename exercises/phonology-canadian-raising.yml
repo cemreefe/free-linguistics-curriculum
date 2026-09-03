@@ -1,0 +1,40 @@
+id: phonology-canadian-raising
+title: Canadian Raising and Flapping
+module: LING-202
+skill: phonology
+kind: phonology.rules
+level: intermediate
+brief: 'In many North American varieties the diphthong of *write* differs from
+
+  that of *ride*, and this difference survives in *writing* / *riding* even though
+
+  the /t/ and /d/ have both become a flap — so the surface conditioning
+
+  environment for the raising has been destroyed.
+
+
+  This is the classic case of **opacity**: a rule that applies in an environment
+
+  you cannot see on the surface. Write both rules and let the checker tell you
+
+  which must come first.'
+answer_template: "rules:\n  - \"Raising: ...\"\n  - \"Flapping: ...\"\n"
+data:
+- underlying: rajt
+  surface: rʌjt
+  gloss: write
+- underlying: rajd
+  surface: rajd
+  gloss: ride
+- underlying: rajtɪŋ
+  surface: rʌjɾɪŋ
+  gloss: writing
+- underlying: rajdɪŋ
+  surface: rajɾɪŋ
+  gloss: riding
+- underlying: lajf
+  surface: lʌjf
+  gloss: life
+- underlying: lajv
+  surface: lajv
+  gloss: live (adj)

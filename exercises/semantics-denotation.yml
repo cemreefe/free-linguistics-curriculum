@@ -1,0 +1,30 @@
+id: semantics-denotation
+title: Lambda calculus denotations
+module: LING-205
+skill: semantics
+kind: semantics.denotation
+level: intermediate
+brief: 'Give a typed lambda term for each meaning. The checker type-checks your
+term and beta-reduces it — so "λx_e. SMILE(x)" and "λy_e. SMILE(y)" are
+alpha-equivalent and both pass, but "λx_e. SMILE" will fail with a type error
+telling you exactly where the clash is.
+
+Types: e (entities), t (truth values). Constants take types from the signature.
+'
+signature:
+  john: e
+  mary: e
+  SMILE: "<e,t>"
+  LOVE: "<e,<e,t>>"
+  EVERY: "<<e,t>,<<e,t>,t>>"
+  SOME: "<<e,t>,<<e,t>,t>>"
+data:
+- item: "John smiles"
+  equivalent_to: "SMILE(john)"
+- item: "Mary loves John"
+  equivalent_to: "LOVE(john)(mary)"
+- item: "Everyone smiles"
+  equivalent_to: "EVERY(λx_e. SMILE(x))"
+- item: "Someone loves Mary"
+  equivalent_to: "SOME(λx_e. LOVE(mary)(x))"
+answer_template: "denotations:\n  \"John smiles\": \"...\"\n  \"Mary loves John\": \"...\"\n  \"Everyone smiles\": \"...\"\n  \"Someone loves Mary\": \"...\"\n"

@@ -56,7 +56,20 @@ SHORTHAND: dict[str, dict[str, int]] = {
     "G": {"consonantal": -1, "syllabic": -1},    # glide
 }
 
-NULL_TOKENS = {"0", "∅", "Ø", "e", "null"}   # 0, ∅, Ø
+NULL_TOKENS = {"0", "∅", "Ø", "null"}
+
+#: Named bundles of features that spread together. Writing `[alpha place]` in an
+#: environment binds every place feature of the trigger, and `[alpha place]` in
+#: the change copies them all — which is how place assimilation is one rule and
+#: not one rule per place of articulation.
+FEATURE_GROUPS: dict[str, list[str]] = {
+    "place": ["labial", "labiodental", "round", "coronal", "anterior",
+              "distributed", "dorsal", "high", "low", "front", "back",
+              "pharyngeal"],
+    "laryngeal": ["voice", "spread_gl", "constr_gl"],
+    "manner": ["continuant", "nasal", "lateral", "delayed_release", "strident",
+               "tap", "trill"],
+}
 _ALPHA_NAMES = ("alpha", "beta", "gamma", "α", "β", "γ")
 
 
@@ -91,6 +104,15 @@ class Matcher:
         if self.kind == "segment":
             return str(seg) == self.symbol
         for feat, (var, polarity) in self.alphas.items():
+            if feat in FEATURE_GROUPS:
+                observed = {f: seg.features.get(f, 0) for f in FEATURE_GROUPS[feat]}
+                slot = f"{var}:{feat}"
+                if slot in bindings:
+                    if bindings[slot] != observed:
+                        return False
+                else:
+                    bindings[slot] = observed
+                continue
             value = seg.features.get(feat, 0)
             if var in bindings:
                 if bindings[var] * polarity != value:
@@ -165,7 +187,9 @@ def _parse_alphas(inner: str) -> tuple[dict[str, int], dict[str, tuple[str, int]
         m = re.match(r"^([+\-\u2212]?)(alpha|beta|gamma|[\u03b1\u03b2\u03b3])\s*(.+)$", tok)
         if m:
             polarity = -1 if m.group(1) in ("-", "\u2212") else 1
-            alphas[canonical_feature(m.group(3))] = (m.group(2), polarity)
+            name = m.group(3).strip().lower()
+            key = name if name in FEATURE_GROUPS else canonical_feature(name)
+            alphas[key] = (m.group(2), polarity)
             continue
         m = re.match(r"^([+\-\u2212 0])\s*(.+)$", tok)
         if not m:
@@ -437,6 +461,14 @@ def _apply_change(seg: Segment, rule: Rule, bindings: dict[str, int],
         return list(parse_string(rule.change, convention))
     spec = dict(rule.change)
     for feat, (var, polarity) in rule.change_alphas.items():
+        if feat in FEATURE_GROUPS:
+            slot = f"{var}:{feat}"
+            if slot not in bindings:
+                raise RuleSyntaxError(
+                    f"{rule.name}: '{var} {feat}' is used in the change but the "
+                    f"environment never binds it")
+            spec.update(bindings[slot])
+            continue
         if var not in bindings:
             raise RuleSyntaxError(
                 f"{rule.name}: variable '{var}' is used in the change but never "
@@ -759,7 +791,10 @@ def parse_rules(text: str | list[str], shorthand=None,
     lines = text.splitlines() if isinstance(text, str) else list(text)
     rules: list[Rule] = []
     for raw in lines:
-        line = raw.split("#", 1)[0].strip() if not raw.strip().startswith("#") else ""
+        # '#' is the word-boundary symbol, so it is never a trailing comment.
+        # A whole-line comment starts with '#'; an inline comment uses '//'.
+        stripped = raw.strip()
+        line = "" if (not stripped or stripped.startswith("#")) else stripped
         if not line:
             continue
         name = ""

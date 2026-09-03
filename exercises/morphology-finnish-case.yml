@@ -1,0 +1,57 @@
+id: morphology-finnish-case
+title: Finnish case suffixes and harmony
+module: LING-203
+skill: morphology
+kind: morphology.analysis
+level: intermediate
+brief: 'This is the Finnish harmony data again, but now you must give the
+
+  morphology *and* the phonology together: one underlying suffix per case, plus
+
+  the rule that fixes its vowel.
+
+
+  Declare the archiphoneme /A/ yourself in a `symbols:` block — the point is that
+
+  positing an abstract underlying segment is a move you make, and must justify,
+
+  not something the exercise hands you.
+
+
+  An analysis with two suffixes per case and no rule will fail the consistency
+
+  check, which is the correct outcome: it has missed the generalisation.'
+answer_template: "symbols:\n  A: {base: \"ɑ\", features: {back: 0, front: 0}}\nmorphemes:\n\
+  \  - {gloss: house, form: \"tɑlo\", type: root}\n  - {gloss: PART, form: \"A\", type:\
+  \ suffix}\n  # ...\nrules:\n  - \"Harmony: ...\"\nanalysis:\n  - {surface: \"tɑloɑ\",\
+  \ morphs: \"tɑlo-A\", gloss: \"house-PART\"}\n  # ...\n"
+data:
+- form: tɑlo
+  gloss: house
+- form: tɑloɑ
+  gloss: house-PART
+- form: tɑlossɑ
+  gloss: house-INE
+- form: tɑlollɑ
+  gloss: house-ADE
+- form: kylæ
+  gloss: village
+- form: kylææ
+  gloss: village-PART
+- form: kylæssæ
+  gloss: village-INE
+- form: kylællæ
+  gloss: village-ADE
+- form: pøytæ
+  gloss: table
+- form: pøytææ
+  gloss: table-PART
+- form: kɑtu
+  gloss: street
+- form: kɑtuɑ
+  gloss: street-PART
+holdout:
+- form: pøytæssæ
+  gloss: table-INE
+- form: kɑtullɑ
+  gloss: street-ADE

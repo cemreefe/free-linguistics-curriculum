@@ -13,5 +13,10 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
+# Reference answer files for exercises. These are not part of the curriculum
+# itself — they exist to let `flc check` be tested by the maintainer. Each
+# exercise's brief and data is in `exercises/`, and that is what a learner sees.
+answer*.yml
+
 # OS metadata.
 .DS_Store

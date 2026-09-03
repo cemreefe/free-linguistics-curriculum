@@ -1,0 +1,37 @@
+id: historical-reconstruction
+title: Proto-Romance reconstruction
+module: LING-206
+skill: historical
+kind: historical.reconstruction
+level: advanced
+brief: 'These are Romance-language cognates from Latin. The letters across the
+columns form a sound correspondence; your job is to propose a proto-segment
+for each correspondence. A proposal that works for one correspondence but
+assigns the same proto-segment to two different correspondences will fail,
+because either they are conditioned variants (state the conditioning
+environment) or they reflect different proto-phonemes.
+
+The data is aligned — position 1 of every cognate lines up with position 1
+of every other.
+'
+languages: [Italian, Spanish, French, Portuguese]
+data:
+- gloss: "key (c-) initial"
+  aligned: [["k", "k", "k", "k"]]
+- gloss: "hundred (c-) initial"
+  aligned: [["k", "k", "k", "k"]]
+- gloss: "horse (c-) initial"
+  aligned: [["k", "k", "ʃ", "k"]]
+- gloss: "field (c-) initial"
+  aligned: [["k", "k", "ʃ", "k"]]
+- gloss: "octopus initial"
+  aligned: [["p", "p", "p", "p"]]
+- gloss: "father initial"
+  aligned: [["p", "p", "p", "p"]]
+- gloss: "milk initial"
+  aligned: [["l", "l", "l", "l"]]
+- gloss: "to leave initial"
+  aligned: [["l", "l", "l", "l"]]
+- gloss: "knee initial"
+  aligned: [["g", "x", "ʒ", "g"]]
+answer_template: "reconstruction:\n  \"k : k : k : k\": \"...\"\n"

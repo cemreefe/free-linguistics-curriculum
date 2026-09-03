@@ -1,0 +1,46 @@
+id: morphology-esperanto
+title: Esperanto word structure
+module: LING-104
+skill: morphology
+kind: morphology.analysis
+level: introductory
+brief: 'Esperanto was designed to be morphologically transparent, which makes
+
+  it a good place to practise the mechanics of segmentation before meeting data
+
+  that fights back.
+
+
+  Give the morphemes and their order. Then check that your analysis generates the
+
+  held-out forms — if the order you posit is wrong, generation is where it shows.'
+answer_template: "morphemes:\n  - {gloss: book, form: libr, type: root}\n  # ...\nanalysis:\n\
+  \  - {surface: libro, morphs: \"libr-o\", gloss: \"book-N\"}\n  # ...\n"
+data:
+- form: libro
+  gloss: book-N
+- form: libroj
+  gloss: book-N-PL
+- form: libron
+  gloss: book-N-ACC
+- form: librojn
+  gloss: book-N-PL-ACC
+- form: hundo
+  gloss: dog-N
+- form: hundoj
+  gloss: dog-N-PL
+- form: granda
+  gloss: big-ADJ
+- form: grandaj
+  gloss: big-ADJ-PL
+- form: grandan
+  gloss: big-ADJ-ACC
+- form: bela
+  gloss: beautiful-ADJ
+- form: belaj
+  gloss: beautiful-ADJ-PL
+holdout:
+- form: hundojn
+  gloss: dog-N-PL-ACC
+- form: belajn
+  gloss: beautiful-ADJ-PL-ACC

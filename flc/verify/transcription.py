@@ -100,11 +100,17 @@ class TranscriptionReport:
 
 def compare(attempt: str, reference: str, item: str = "",
             convention: str = "hayes",
-            ignore: set[str] | None = None) -> TranscriptionResult:
-    """Align one transcription against a reference and locate the errors."""
+            ignore: set[str] | None = None,
+            digraphs: bool = True) -> TranscriptionResult:
+    """Align one transcription against a reference and locate the errors.
+
+    ``digraphs`` defaults to True here, unlike elsewhere: people type "dʒ" for
+    an affricate far more often than they reach for a tie bar, and marking that
+    wrong would teach typing rather than phonetics.
+    """
     ignore = ignore or set()
-    a = parse_string(attempt, convention)
-    b = parse_string(reference, convention)
+    a = parse_string(attempt, convention, digraphs)
+    b = parse_string(reference, convention, digraphs)
     errors: list[SegmentError] = []
     for i, (x, y) in enumerate(align(a, b), start=1):
         if x is None or y is None:
@@ -122,12 +128,13 @@ def compare(attempt: str, reference: str, item: str = "",
 
 def check_transcriptions(attempts: dict[str, str], reference: dict[str, str],
                          convention: str = "hayes",
-                         ignore: set[str] | None = None) -> TranscriptionReport:
+                         ignore: set[str] | None = None,
+                         digraphs: bool = True) -> TranscriptionReport:
     """Check a set of transcriptions keyed by item (a word, or a file name)."""
     results = []
     for key, ref in reference.items():
         got = attempts.get(key)
         if got is None:
             continue
-        results.append(compare(got, ref, key, convention, ignore))
+        results.append(compare(got, ref, key, convention, ignore, digraphs))
     return TranscriptionReport(results)
