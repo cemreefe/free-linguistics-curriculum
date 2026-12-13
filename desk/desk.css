@@ -11,12 +11,9 @@ nav a:hover,.row:hover span{text-decoration:underline}
 .seal{display:inline-block;background:var(--ink);color:var(--paper);font:italic 29px/38px Georgia;text-align:center;width:38px;border-radius:50%;margin-right:6px}
 main:focus{outline:none}
 .hero{background:var(--ink);color:var(--paper);padding:clamp(24px,5vw,54px);position:relative;isolation:isolate;overflow:hidden;border-radius:5px}
-.hero p{max-width:51%;margin:12px 0 24px;font-size:17px}
-.art{position:absolute;right:4%;top:50%;transform:translateY(-50%) rotate(-10deg);font:clamp(32px,6vw,64px) var(--book);z-index:-1}
-.art:before{content:'';position:absolute;inset:-145% -5%;background:repeating-radial-gradient(circle,#a7c0a340 0 1px,transparent 2px 10px);border-radius:50%;z-index:-1}
-.art>*{display:inline-block;padding:.1em .16em .18em;background:var(--accent);color:var(--ink);box-shadow:3px 5px #092c24;margin:3px}
-.art strong{background:var(--paper);transform:translateY(-12%);font-weight:400}
-.art em:last-child{background:#ee9a78}
+.hero p{max-width:680px;margin:12px 0 24px;font-size:17px}
+textarea{width:100%;font:18px/1.55 var(--book);padding:12px;background:#fffef9;color:var(--ink);border:1px solid var(--muted)}
+article details{margin:24px 0}
 .stamp,th{font:600 12px/1.6 'SFMono-Regular',Consolas,monospace;text-transform:uppercase;letter-spacing:1.5px}
 h1,h2{font:normal clamp(37px,5.8vw,62px)/1.1 var(--book);letter-spacing:-.04em;margin:14px 0}
 h1 span,.hero .stamp{color:var(--accent)}
@@ -46,4 +43,4 @@ label,input{display:block;margin:14px 0}
 input{width:100%;padding:10px;border:1px solid var(--muted);background:var(--paper);color:var(--ink);font:inherit;border-radius:4px}
 [role=status]:not(:empty){margin-top:16px;font:16px/1.6 var(--text)}
 @media(prefers-reduced-motion:no-preference){.hero,article{animation:arrive .32s ease-out}@keyframes arrive{from{opacity:.3;transform:translateY(6px)}}}
-@media(max-width:740px){.art{display:none}.hero p{max-width:none}header{gap:12px;padding:14px 0;margin-bottom:18px}header>a{font-size:19px}nav{gap:24px}.row{gap:10px}.row span{font-size:19px}article{font-size:18px;margin-top:25px}td,th{padding:6px}th{letter-spacing:0}small{font-size:12px}}
+@media(max-width:740px){.hero p{max-width:none}header{gap:12px;padding:14px 0;margin-bottom:18px}header>a{font-size:19px}nav{gap:24px}.row{gap:10px}.row span{font-size:19px}article{font-size:18px;margin-top:25px}td,th{padding:6px}th{letter-spacing:0}small{font-size:12px}}

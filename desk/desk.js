@@ -20,18 +20,18 @@ function home() {
   const resume = next === state.last && state.started && !done(next);
   const pending = Object.values(state.due);
   const date = new Date(Math.min(...pending)).toLocaleString(undefined, {dateStyle:'medium', timeStyle:'short'});
-  const finish = pending.length ? 'You finished all five lessons. Come back for a new problem from each lesson.' : 'You finished all five lessons and their reviews. Revisit any lesson below.';
+
   main.innerHTML = `<div class="hero">
     <div class="stamp">LING 101 &nbsp; / &nbsp; Morphology</div>
-    <h1>Inside a word<span>.</span></h1>
-    <p>${lesson ? lesson.goal : finish}</p>
-    ${lesson ? link(next, `${resume ? 'Resume' : 'Start'} lesson ${number(next)}`) : link(4, 'Retry the final puzzle')}
-    <div class="art" aria-hidden="true"><em>re</em><strong>play</strong><em>s</em></div>
+    <h1>Introduction to Morphology</h1>
+    <p>Companion to lectures 2–4 of MIT 24.900. Identify morphemes, formulate rules for their distribution, and test competing analyses against new evidence.</p>
+    ${lesson ? link(next, `${resume ? 'Resume' : 'Read'} section ${number(next)}`) : link('assignment', 'Written assignment')}
   </div>
   ${review >= 0 ? `<a class="notice" href="#r${review}">Ready for review: ${lessons[review].title} →</a>` : ''}
-  <div class="line"><h2>Lessons</h2><small>${lessons.length - remaining} of ${lessons.length} complete</small></div>
+  <div class="line"><h2>Contents</h2><small>${lessons.length - remaining} of ${lessons.length} complete</small></div>
   ${lessons.map((l, i) => `<a class="row" href="#${i}"><small>${number(i)}</small><span>${l.title}</span><small>${done(i) ? '✓ Done' : state.solved[i] ? 'Resume' : l.minutes + ' min'}</small> ↗</a>`).join('')}
-  <p class="note">${pending.length && review < 0 ? `Next review: ${date}` : remaining ? 'Each lesson unlocks a new review problem the next day.' : ''}</p>`;
+  <a class="row" href="#assignment"><small>W1</small><span>Written analysis: Evidence for allomorphy</span><small>${state.draft ? "Draft" : "250–400 words"}</small> ↗</a>
+    <p class="note">${pending.length && review < 0 ? `Next review: ${date}` : remaining ? 'Review questions are available 24 hours after each section.' : ''}</p>`;
 }
 
 function glossary() {
@@ -96,6 +96,7 @@ function render() {
   const hash = location.hash.slice(1);
   const route = /^(r?)(\d+)$/.exec(hash);
   if (route && lessons[Number(route[2])]) study(Number(route[2]), Boolean(route[1]));
+  else if (hash === 'assignment') assignment();
   else if (hash === 'terms') glossary();
   else home();
   document.title = main.querySelector('h1').textContent + ' · Study desk';

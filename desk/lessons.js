@@ -2,7 +2,7 @@
 // Each question has one expected form, a clue, and an explanation.
 const lessons = [
   {
-    title: 'Finding the pieces',
+    title: 'Morphemes and segmentation',
     goal: 'Use pairs of words to find a small piece of meaning.',
     minutes: 5,
     lead: 'You hear a child say two wugs. You have never heard of a wug. How do you know what to call just one?',
@@ -36,7 +36,7 @@ const lessons = [
     review: ['In he refills the cup, mark every morpheme boundary in refills with a hyphen.', 're-fill-s', 'Which piece means again?', 'The prefix re- attaches to fill. The verb then takes -s.']
   },
   {
-    title: 'Building a new word',
+    title: 'Derivation and inflection',
     goal: 'Distinguish a new dictionary entry from a form of the same word.',
     minutes: 6,
     lead: 'A gardener gardens. Two gardeners garden. Why do the two endings in gardeners belong in that order?',
@@ -53,7 +53,7 @@ const lessons = [
     review: ['Kind becomes kindness. Is this derivation or inflection?', 'derivation', 'Try very kind and great kindness. What changed?', 'The suffix forms a noun from an adjective. It does not supply a grammatical form of the adjective.']
   },
   {
-    title: 'One job, two endings',
+    title: 'Allomorphy and vowel harmony',
     goal: 'Predict a Turkish plural from the last vowel in the root.',
     minutes: 7,
     lead: 'Suppose you learn that ev means house and evler means houses. You predict kitapler for books. A speaker tells you the form is kitaplar. What went wrong?',
@@ -70,10 +70,10 @@ const lessons = [
     review: ['Turkish has -lar and -ler. Write the plural of kalem (pencil).', 'kalemler', 'Check the last vowel rather than the first.', 'The last vowel e is front. The earlier a does not control the suffix.']
   },
   {
-    title: 'Crack a new pattern',
+    title: 'Morphological analysis',
     goal: 'Test your analysis on forms you have never seen.',
     minutes: 8,
-    lead: 'Here is a small invented language. Your job is to predict what a speaker would say. Assume that each piece keeps the same form throughout this puzzle.',
+    lead: 'Use the following constructed data to infer how number and possession are expressed. Assume that each morpheme has a single form in this dataset.',
     data: [['form', 'meaning'], ['pim', 'boat'], ['pimka', 'boats'], ['nupim', 'my boat'], ['sol', 'net'], ['nusolka', 'my nets'], ['vekka', 'ropes']],
     body: [
       'Start by finding two forms whose translations differ in just one respect. Write down a rule. Then try to rebuild every row, including the ones you did not use to discover it.',
@@ -85,6 +85,6 @@ const lessons = [
       ['Predict my ropes. Write one word without hyphens.', 'nuvekka', 'Put the root for rope in the frame for my nets. Keep both occurrences of k.', 'Nu- plus vek plus -ka gives nuvekka. The adjacent k letters belong to different pieces.'],
       ['A new form, tam, means cup. Predict my cups without hyphens.', 'nutamka', 'Only the root changes when you go from my nets to my cups.', 'Nu-tam-ka fits the same rule. This is a prediction, not proof that every noun in a real language behaves this way.']
     ],
-    review: ['New puzzle: li means seed, lipo means seeds, and mali means your seed. If su means leaf, predict your leaves as one word.', 'masupo', 'Find the owner in mali and the number in lipo.', 'Ma- marks your and -po marks plural. Put su between them.']
+    review: ['Constructed data: li means seed, lipo means seeds, and mali means your seed. If su means leaf, predict your leaves as one word.', 'masupo', 'Find the owner in mali and the number in lipo.', 'Ma- marks your and -po marks plural. Put su between them.']
   }
 ];

@@ -1,61 +1,36 @@
 # Free Linguistics Curriculum
 
-How much of a language can you work out from six words?
+A free curriculum for independent study in linguistics, organized around undergraduate courses and research methods. Its central aim is to teach students to analyze unfamiliar language data and defend their conclusions in writing.
 
-Start with *Inside a word*, a free, offline introduction to morphology: the study of how words fit together. In five short lessons, you go from spotting the plural in *bees* to predicting a word in a language you have never seen.
+[First course](courses/LING-101-foundations/README.md) · [Program of study](docs/CURRICULUM.md) · [Module availability](docs/COURSE_STATUS.md)
 
-[Download the ZIP](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/rebuild/verifiable-curriculum.zip) · [Try a puzzle here](#try-a-puzzle) · [Explore the curriculum](docs/CURRICULUM.md)
+## Program of study
 
-## Start in five minutes
+The [curriculum plan](programme.yml) covers 23 modules across three levels. The [learning outcomes](docs/PROGRAMME_OUTCOMES.md) describe what students should be able to demonstrate.
 
-1. Extract the ZIP. Keep the files in the `desk` folder together.
-2. Open `desk/index.html` in your browser.
-3. Choose **Start lesson 01**. Make a prediction before you open a hint.
+- Foundations: speech sounds, word and sentence structure, meaning, language in society, and academic writing.
+- Intermediate study: experimental phonetics, linguistic theory, language change, psycholinguistics, statistics, and research design.
+- Advanced study: typology, corpus analysis, syntax, signed languages, field methods, and a supervised research project.
 
-No account, installation, or AI service required. The first lesson takes about five minutes. Allow about half an hour for the full unit.
+The plan is more extensive than the material currently available for independent study. No module has completed academic review. The project awards no degree or credit. Fieldwork and independent research require supervision and ethics review that this repository cannot provide.
 
-![The Study Desk shows the next lesson, the five lessons in Inside a word, and your progress.](docs/study-desk.png)
+## Begin with LING-101
 
-The desk checks 12 answers and explains the reasoning. Each lesson unlocks a new review question 24 hours after you finish it. Reopen the same file in the same browser to resume. Progress stays in browser storage. Clearing that storage erases it.
+[Foundations of Linguistics](courses/LING-101-foundations/README.md) follows Norvin Richards’s [MIT Introduction to Linguistics, Spring 2022](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/). Start with the introductory lecture, then study the three lectures on morphology. No prior study of linguistics is necessary.
 
-## Try a puzzle
+For the first written analysis, use the supplied Iñupiaq data in Problem Set 1. Follow the [independent study guide](courses/LING-101-foundations/guides/self-check-guide.md) to identify the parts you can attempt without a language consultant. Set out your proposed morphemes, cite the forms that support each boundary, and test whether your rules reproduce the data. Record any exceptions.
 
-In this invented language, each word part keeps the same form and meaning.
+The [problem bank](problem-bank/README.md) lists further exercises with published solutions. Compare the evidence used in each solution with your own, even when the answers agree.
 
-| Word | Meaning |
-| --- | --- |
-| *lum* | star |
-| *lumti* | stars |
-| *palum* | my star |
-| *ner* | moon |
+## Offline supplement: Introduction to Morphology
 
-How would you say *my moons*? Which two comparisons support your answer?
+[Download the repository](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/rebuild/verifiable-curriculum.zip), extract it, and open `desk/index.html` in a browser. The workbook requires no account, server, or AI service.
 
-<details>
-<summary>Hint</summary>
+Five sections cover segmentation, word formation, and allomorphy. The written assignment asks you to distinguish two explanations that fit the same observations. Compare your argument with the model analysis and revise it. The software checks short answers only. It cannot evaluate the quality of an argument.
 
-Compare each of the first three words with <i>lum</i>. Which change tells you how many stars there are? Which tells you whose star it is?
+The workbook and some self-check guides are AI-written drafts awaiting expert review. They are separate from the university materials. Your browser stores drafts and exercise progress locally. Clearing site data removes them.
 
-</details>
-
-<details>
-<summary>Check your reasoning</summary>
-
-*Palum* adds *pa-* to mark “my.” *Lumti* adds *-ti* to mark the plural. Put *ner* between them and you get *pa-ner-ti*, written *panerti*.
-
-That is a prediction. None of the examples shows both pieces together. A speaker who supplied the form for “my stars” could help you test whether the two pieces combine as you expect.
-
-</details>
-
-## Where to go next
-
-- **For a first university course**, open [LING-101: Foundations of Linguistics](courses/LING-101-foundations/README.md). It follows Norvin Richards’s MIT course. The [self-check guide](courses/LING-101-foundations/guides/self-check-guide.md) identifies which parts of the assignments you can attempt alone.
-- **For more problems with answers**, browse the [problem bank](problem-bank/README.md). It points to competition archives, worked solutions, and tools that check your analysis.
-- **For a longer study plan**, use the [curriculum map](docs/CURRICULUM.md) alongside the [module status guide](docs/COURSE_STATUS.md). Check what each module still needs before you commit to it.
-
-The offline desk covers one unit. The wider curriculum maps 23 modules across three levels, from introductory phonetics to independent research. It draws on university courses and scholarly materials. Some resources require internet access, and some assignments require a qualified supervisor.
-
-> **Academic status:** The Study Desk lessons and some self-check guides are AI-written drafts awaiting expert review. No module has passed full academic review. The project awards no credit or degree.
+[Preview the workbook](docs/study-desk.png)
 
 ## Optional: practice in the terminal
 

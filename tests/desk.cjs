@@ -42,6 +42,14 @@ const { resolve } = require('node:path');
       }
       await page.waitForSelector('.hero');
       assert.equal(await page.locator('.notice').count(), 0);
+      await page.click('a.row[href="#assignment"]');
+      await page.fill('#draft', 'Two analyses');
+      await page.locator('article summary').first().click();
+      await page.fill('#revision', 'The vowel rule');
+      await fit();
+      await page.reload();
+      assert.equal(await page.inputValue('#draft'), 'Two analyses');
+      assert.equal(await page.inputValue('#revision'), 'The vowel rule');
       assert.deepEqual(errors, []);
       console.log('Offline study and reviews passed:', width);
     }
