@@ -123,7 +123,8 @@ const { resolve } = require('node:path');
         ['LING-106',['TF','2','A']],
         ['LING-107',['3','1','50']],
         ['LING-108',['65','3','45']],
-        ['LING-201',['400','425','-35']]
+        ['LING-201',['400','425','-35']],
+        ['LING-202',['2','2']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -142,6 +143,22 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-202/ranking') {
+            const result = () => page.innerText('#rankingLab p');
+            for (const [order,winner] of Object.entries({'012':'pa.ti','102':'pa.ti','021':'pa','201':'pa','120':'pat','210':'pat'})) {
+              await page.selectOption('#priority',order);
+              assert.equal(await result(),'Ranked: '+winner+'. Weighted: pa.ti.');
+            }
+            await page.selectOption('#priority','012');
+            await page.selectOption('#competition','Abstract');
+            assert.equal(await result(),'Ranked: B. Weighted: A.');
+            await page.getByLabel('NOCODA weight').selectOption('4');
+            assert.equal(await result(),'Ranked: B. Weighted: A, B.');
+            await page.selectOption('#competition','/pantak/');
+            await page.getByLabel('NOCODA weight').selectOption('5');
+            await page.getByLabel('DEP weight').selectOption('2');
+            assert.equal(await result(),'Ranked: pa.ni.ta.ki. Weighted: pa.ta, pa.ni.ta.ki, pa.ni.ta.');
           }
           if (route === '#LING-201/spectrum') {
             const peaks = () => page.innerText('#spectrum p');

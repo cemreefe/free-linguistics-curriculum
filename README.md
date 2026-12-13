@@ -52,6 +52,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Acoustic and Experimental Phonetics](courses/LING-201-acoustic-experimental-phonetics/README.md) begins the second year. Measure a spectrum in the browser, analyze how listeners use competing cues and test whether a claim about aspiration survives a change in measurement method.
 
+[Phonology II](courses/LING-202-phonology-ii/README.md) asks why languages repair syllables in different ways. Compare ranked and weighted constraints in a lab, then test competing explanations for stress on new words.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.
