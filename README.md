@@ -64,6 +64,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Psycholinguistics](courses/LING-207-psycholinguistics-acquisition-processing/README.md) uses a word recognition lab, speech errors and fictional learning records to test explanations of comprehension, production and acquisition.
 
+[Research Methods and Statistics](courses/LING-208-research-methods-statistics/README.md) closes the second year. Audit a dataset, run an exact randomization test, code interview extracts and defend a research proposal. The final section lets you export your saved writing from all eight second-year courses.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

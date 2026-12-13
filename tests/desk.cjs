@@ -129,7 +129,8 @@ const { resolve } = require('node:path');
         ['LING-204',['3','1','1','x']],
         ['LING-205',['2','y','6']],
         ['LING-206',['45','luta','40']],
-        ['LING-207',['210','60','30']]
+        ['LING-207',['210','60','30']],
+        ['LING-208',['64','6','4']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -148,6 +149,19 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-208/randomization') {
+            const lab = page.locator('#pairedLab');
+            const input = lab.locator('input');
+            assert.match(await lab.innerText(), /SD 18.71; SE 7.64.*2\/64/);
+            await input.fill('10,20,30,40,50,−60');
+            assert.match(await lab.innerText(), /28\/64/);
+            await input.fill('0,0');
+            assert.match(await lab.innerText(), /4\/4/);
+            await input.fill('1,,2');
+            assert.match(await lab.innerText(), /leave no blanks/);
+            await input.fill('8,12,6,-2,4,2,10,0');
+            assert.match(await lab.innerText(), /12\/256/);
           }
           if (route === '#LING-207/cohort') {
             const lab = page.locator('#cohortLab');
@@ -276,6 +290,15 @@ const { resolve } = require('node:path');
             await lab.getByLabel('A',{exact:true}).check();
           }
           await page.fill('#response',route);
+          if (route === '#LING-208/proposal') {
+            assert.equal(await page.locator('#yearDrafts details').count(),8);
+            const pending = page.waitForEvent('download');
+            await page.click('#yearExport');
+            const year = require('node:fs').readFileSync(await (await pending).path(),'utf8');
+            for (let n=1;n<=8;n++) assert(year.includes('#LING-20'+n+'/'));
+            assert(!year.includes('LING-10'));
+            assert(year.includes(route));
+          }
           if (route === '#LING-108/paper') {
             assert.equal(await page.locator('#yearDrafts details').count(),8);
             const pending = page.waitForEvent('download');

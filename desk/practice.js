@@ -175,12 +175,17 @@ Rate each dimension from zero to four: an explicit syntactic contrast, reproduci
   ]
 };
 
-function yearPortfolio() {
+function yearPortfolio(year = 1) {
+  const name = year === 1 ? 'First-year' : 'Second-year';
   return {
-    html:'<figure><figcaption>First-year writing portfolio</figcaption><div id="yearDrafts"></div><button class="secondary" id="yearExport">Export first-year writing</button></figure>',
+    html:`<figure><figcaption>${name} writing portfolio</figcaption><div id="yearDrafts"></div><button class="secondary" id="yearExport">Export ${name.toLowerCase()} writing</button></figure>`,
     start(root) {
-      const books = modules.filter(m=>/^LING-10[2-8]$/.test(m.id));
-      const entries = () => [ ['LING-101',foundationsText()], ...books.map(m=>[m.id,moduleText(m)]) ];
+      const books = modules.filter(m=>m.id.startsWith('LING-'+year+'0'));
+      const entries = () => {
+        const work = books.map(m=>[m.id,moduleText(m)]);
+        if (year === 1) work.unshift(['LING-101',foundationsText()]);
+        return work;
+      };
       const list = root.querySelector('#yearDrafts');
       function refresh() {
         list.replaceChildren();
@@ -197,7 +202,7 @@ function yearPortfolio() {
       }
       refresh();
       root.querySelector('#response').addEventListener('change',refresh);
-      root.querySelector('#yearExport').onclick = () => downloadText('First-year portfolio',entries().map(([id,body])=>id+'\n\n'+(body || 'No saved responses.')).join('\n\n'));
+      root.querySelector('#yearExport').onclick = () => downloadText(name+' portfolio',entries().map(([id,body])=>id+'\n\n'+(body || 'No saved responses.')).join('\n\n'));
     }
   };
 }
