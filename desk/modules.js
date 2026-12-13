@@ -1,5 +1,5 @@
 // Native courses share the reader and the learner's local writing portfolio.
-const modules = [phoneticsModule, phonologyModule, morphologyModule, syntaxModule, meaningModule, societyModule, academicModule, acousticsModule, prosodyModule, morphosyntaxModule, localityModule, formalModule, historicalModule, processingModule, methodsModule, typologyModule, corpusModule, signsModule, fieldModule];
+const modules = [phoneticsModule, phonologyModule, morphologyModule, syntaxModule, meaningModule, societyModule, academicModule, acousticsModule, prosodyModule, morphosyntaxModule, localityModule, formalModule, historicalModule, processingModule, methodsModule, typologyModule, corpusModule, signsModule, fieldModule, argumentModule];
 function moduleText(m) {
   const notes = state.modules?.[m.id]?.notes || {};
   return m.units.filter(u=>notes[u.id]?.trim()).map(u=>u.title+'\n\n'+notes[u.id]).join('\n\n');

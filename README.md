@@ -74,6 +74,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Language Documentation and Field Methods](courses/BREADTH-2-language-documentation-field-methods/README.md) uses a fictional archive. Repair a timed transcript, link dictionary entries to evidence and prepare a reading edition that respects changing permissions.
 
+[Advanced Syntactic Theory I](courses/DEPTH-1-advanced-syntactic-theory-i/README.md) compares accounts of binding, agreement and argument structure. Test how a subject receives Case and defend an analysis of raising and control in an unfamiliar language.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

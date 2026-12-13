@@ -134,7 +134,8 @@ const { resolve } = require('node:path');
         ['LING-301',['9','lina-n toma mir-ta','600']],
         ['LING-302',['3','2','34']],
         ['BREADTH-1',['4','450','2']],
-        ['BREADTH-2',['1','4200','sali baku miru']]
+        ['BREADTH-2',['1','4200','sali baku miru']],
+        ['DEPTH-1',['2','2']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -153,6 +154,22 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#DEPTH-1/licensing') {
+            const lab = page.locator('#caseChain');
+            const choices = lab.locator('select');
+            for (const frame of [0,1,2]) {
+              await choices.nth(0).selectOption({index:frame});
+              for (const finite of [0,1]) {
+                await choices.nth(1).selectOption({index:finite});
+                for (const raised of [0,1]) {
+                  await choices.nth(2).selectOption({index:raised});
+                  const verdict = raised ? finite ? 'finite boundary' : frame===1 ? 'intervenes' : 'Licensed above'
+                    : finite || frame===1 ? 'Licensed below' : 'unlicensed overt';
+                  assert((await lab.innerText()).includes(verdict));
+                }
+              }
+            }
           }
           if (route === '#BREADTH-2/alignment') {
             const lab = page.locator('#transcriptLab');
