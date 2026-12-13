@@ -130,7 +130,8 @@ const { resolve } = require('node:path');
         ['LING-205',['2','y','6']],
         ['LING-206',['45','luta','40']],
         ['LING-207',['210','60','30']],
-        ['LING-208',['64','6','4']]
+        ['LING-208',['64','6','4']],
+        ['LING-301',['9','lina-n toma mir-ta','600']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -149,6 +150,20 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-301/atlas') {
+            const lab = page.locator('#atlasLab');
+            assert.match(await lab.innerText(), /981 of 1582/);
+            assert.match(await lab.innerText(), /97.1%/);
+            await lab.getByLabel('Rate weighting').selectOption('Families');
+            assert.match(await lab.innerText(), /18.3%/);
+            await lab.getByLabel('Macroarea').selectOption('Africa');
+            assert.match(await lab.innerText(), /228 of 405/);
+            assert.match(await lab.innerText(), /96.7%/);
+            await lab.getByLabel('Find by name').fill('Iraqw');
+            assert.match(await lab.innerText(), /Iraqw .*OV, Prepositions/);
+            await lab.getByLabel('Inspect records').selectOption('Excluded records');
+            assert.match(await lab.innerText(), /0 matches/);
           }
           if (route === '#LING-208/randomization') {
             const lab = page.locator('#pairedLab');

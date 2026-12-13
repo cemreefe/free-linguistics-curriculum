@@ -66,6 +66,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Research Methods and Statistics](courses/LING-208-research-methods-statistics/README.md) closes the second year. Audit a dataset, run an exact randomization test, code interview extracts and defend a research proposal. The final section lets you export your saved writing from all eight second-year courses.
 
+[Linguistic Typology and Diversity](courses/LING-301-linguistic-typology-diversity/README.md) begins the third year. Test a word-order claim against 1,582 published language records from the World Atlas of Language Structures. Compare results by region and language family, then defend your own grammar profile.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

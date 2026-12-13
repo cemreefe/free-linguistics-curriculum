@@ -1,6 +1,13 @@
 # LING-301 Linguistic Typology and Diversity
 
-Status: **source-locked scaffold; workload allocation and cross-modal coverage fail**  
+Open `desk/index.html` and choose **Courses → Linguistic Typology and Diversity**. Build a grammar profile from 41 constructed records, test a word-order claim in section 6 and complete the independent examination.
+
+The offline lab uses Matthew S. Dryer’s WALS Online chapters 83A and 85A, in Dryer and Haspelmath (eds.), 2013. [CLDF data](https://github.com/cldf-datasets/wals/tree/81298aa26d01fdc11b769bcc7fa87ad9e43d7ccd) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The extract joins these features by language ID to names, families and macroareas. Zero marks missing entries.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 6**
 
