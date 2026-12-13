@@ -1,6 +1,11 @@
 # LING-204 Syntax II: Locality and Scope
 
-Status: **source-locked scaffold; overall fail**  
+Open `desk/index.html` and choose **Courses → Syntax II**. Use the boundary lab in section 2, write the methods critique in section 5 and compare two ways to derive scope in sections 9 and 10. Keep these drafts for the final paper.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 5**
 

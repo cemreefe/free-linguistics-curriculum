@@ -125,7 +125,8 @@ const { resolve } = require('node:path');
         ['LING-108',['65','3','45']],
         ['LING-201',['400','425','-35']],
         ['LING-202',['2','2']],
-        ['LING-203',['mira-n sol-tu','T']]
+        ['LING-203',['mira-n sol-tu','T']],
+        ['LING-204',['3','1','1','x']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -144,6 +145,18 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-204/cycle') {
+            const lab = page.locator('#boundaryLab');
+            const result = () => lab.locator('p').innerText();
+            assert.match(await result(), /Permitted/);
+            await lab.getByLabel('Path').selectOption('Three clauses');
+            await lab.getByLabel('Stop at outer').uncheck();
+            assert.match(await result(), /Step 2 exits 2/);
+            await lab.getByLabel('Stop at innermost').uncheck();
+            assert.match(await result(), /Step 1 exits 3/);
+            await lab.getByLabel('Path').selectOption('Nominal complement');
+            assert.match(await result(), /Step 2 exits 2/);
           }
           if (route === '#LING-203/alignment') {
             const lab = page.locator('#caseLab');
