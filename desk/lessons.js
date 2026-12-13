@@ -1,4 +1,4 @@
-// Original AI drafts for independent practice. No academic review or course credit.
+// Original AI material for independent practice. No academic review or course credit.
 // Each question has one expected form, a clue, and an explanation.
 const lessons = [
   {

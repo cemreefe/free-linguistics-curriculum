@@ -1,8 +1,6 @@
 # Contributing
 
-This is a source-led curriculum. A contribution should improve access to real,
-attributed academic work rather than replace it with plausible-looking generated
-material.
+Contribute original instruction or adapt published work. Make it clear which is which.
 
 ## Before proposing a course
 
@@ -18,20 +16,14 @@ course directory and complete it before adding course material.
 
 ## Academic-content policy
 
-Do not use AI-generated academic exposition, examples, problem sets, solutions,
-reading summaries, or learning outcomes as finished course content.
+Authors can publish original lessons, problems, solutions, and assessments for
+independent study, including AI-written work. External review is optional.
 
-Automation and AI may assist with:
-
-- source discovery and licence triage;
-- transcription, format conversion, link checking, and accessibility work;
-- comparison tables and coverage audits;
-- editorial suggestions that a qualified human reviews;
-- clearly labelled drafts that are not released as course material.
-
-New academic material is permitted only when a named reviewer with relevant
-subject expertise approves it. Record the reviewer and review date in the course's
-source record.
+- Identify the author or AI tool and cite scholarship for factual claims.
+- Label invented data. Check each solution against the full dataset.
+- Explain the reasoning and note any other analyses the evidence supports.
+- Record corrections and the checks you performed. Do not claim expert review
+  without a record of who reviewed what and when.
 
 ## Import labels
 
@@ -40,6 +32,7 @@ Every local item derived from elsewhere must use one of these statuses:
 - `adopted`: an unmodified local copy of licensed material;
 - `adapted`: licensed material changed by this project;
 - `reference-only`: a citation or link; content is not redistributed;
+- `original`: project-authored material without documented expert approval;
 - `original-reviewed`: new material approved by a named expert;
 - `editorial`: navigation, provenance, or non-academic supporting text.
 

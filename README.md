@@ -28,7 +28,7 @@ The [problem bank](problem-bank/README.md) lists further exercises with publishe
 
 Five sections cover segmentation, word formation, and allomorphy. The written assignment asks you to distinguish two explanations that fit the same observations. Compare your argument with the model analysis and revise it. The software checks short answers only. It cannot evaluate the quality of an argument.
 
-The workbook and some self-check guides are AI-written drafts awaiting expert review. They are separate from the university materials. Your browser stores drafts and exercise progress locally. Clearing site data removes them.
+The workbook and some self-check guides are AI-written materials without external academic review. They are separate from the university materials. Your browser stores drafts and exercise progress locally. Clearing site data removes them.
 
 [Preview the workbook](docs/study-desk.png)
 
@@ -63,7 +63,7 @@ Run `python flc.py path` to see the full program. Run `python flc.py --help` for
 
 A useful bug report includes the lesson, your answer, and the feedback you expected. If another analysis fits the data, show which examples support it. [Open an issue](https://github.com/cemreefe/free-linguistics-curriculum/issues/new) or read the [contribution guide](CONTRIBUTING.md).
 
-For new academic material, document the source, reuse rights, and named expert review. See the [reuse policy](docs/REUSE_POLICY.md) and [source record template](SOURCE_RECORD_TEMPLATE.yml).
+For new academic material, document authorship, sources, reuse rights, and verification. See the [reuse policy](docs/REUSE_POLICY.md) and [source record template](SOURCE_RECORD_TEMPLATE.yml).
 
 <details>
 <summary>Curriculum design and validation</summary>
