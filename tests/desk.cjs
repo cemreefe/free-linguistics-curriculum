@@ -132,7 +132,8 @@ const { resolve } = require('node:path');
         ['LING-207',['210','60','30']],
         ['LING-208',['64','6','4']],
         ['LING-301',['9','lina-n toma mir-ta','600']],
-        ['LING-302',['3','2','34']]
+        ['LING-302',['3','2','34']],
+        ['BREADTH-1',['4','450','2']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -151,6 +152,15 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#BREADTH-1/tiers') {
+            const lab = page.locator('#tierLab');
+            const active = lab.getByRole('status');
+            assert.equal(await active.innerText(),'700 ms: MOVE, Surface hold, Raised brows, Shake.');
+            await lab.getByLabel('Headshake onset').selectOption('800');
+            assert.equal(await active.innerText(),'700 ms: MOVE, Surface hold, Raised brows.');
+            await lab.getByRole('slider').evaluate(el=>{el.value=900;el.dispatchEvent(new Event('input'));});
+            assert.equal(await active.innerText(),'900 ms: STOP, Surface hold, Raised brows, Shake.');
           }
           if (route === '#LING-302/lines') {
             const lab = page.locator('#concordance');

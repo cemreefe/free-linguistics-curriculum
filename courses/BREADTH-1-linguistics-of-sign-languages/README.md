@@ -1,6 +1,11 @@
 # BREADTH-1 Linguistics of Sign Languages
 
-Status: **source-locked scaffold; level, assessment, data, and community-governance fail**  
+Open `desk/index.html` and choose **Courses → Linguistics of Sign Languages**. Compare timing conventions in section 3, analyze published WALS classifications in section 10 and test a claim about question marking in the final paper. This course teaches analysis of supplied annotations, not signing or transcription from video.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 6**
 

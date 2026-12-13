@@ -70,6 +70,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Corpus Linguistics](courses/LING-302-corpus-linguistics/README.md) includes a searchable collection of chapters from two Jane Austen novels. Compare word frequencies, inspect each occurrence in context and test whether a difference in wording supports a claim about meaning.
 
+[Linguistics of Sign Languages](courses/BREADTH-1-linguistics-of-sign-languages/README.md) examines signing space, depiction and interaction. Use a timing diagram to inspect simultaneous activity and compare published classifications of question particles and irregular negatives.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.
