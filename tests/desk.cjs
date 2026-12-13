@@ -135,7 +135,8 @@ const { resolve } = require('node:path');
         ['LING-302',['3','2','34']],
         ['BREADTH-1',['4','450','2']],
         ['BREADTH-2',['1','4200','sali baku miru']],
-        ['DEPTH-1',['2','2']]
+        ['DEPTH-1',['2','2']],
+        ['DEPTH-2',['0','2']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -154,6 +155,21 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#DEPTH-2/transfer') {
+            const lab = page.locator('#phaseSearch');
+            const choices = lab.locator('select');
+            for (const inner of [0,1]) for (const outer of [0,1]) {
+              await choices.nth(0).selectOption({index:inner});
+              await choices.nth(1).selectOption({index:outer});
+              for (const rival of [0,1,2]) for (const probe of [0,1]) {
+                await choices.nth(2).selectOption({index:rival});
+                await choices.nth(3).selectOption({index:probe});
+                const verdict = inner ? 'Inner Transfer' : outer ? 'Outer Transfer'
+                  : rival>probe ? 'Competitor wins' : 'Target reaches';
+                assert((await lab.getByRole('status').innerText()).startsWith(verdict));
+              }
+            }
           }
           if (route === '#DEPTH-1/licensing') {
             const lab = page.locator('#caseChain');
