@@ -124,7 +124,8 @@ const { resolve } = require('node:path');
         ['LING-107',['3','1','50']],
         ['LING-108',['65','3','45']],
         ['LING-201',['400','425','-35']],
-        ['LING-202',['2','2']]
+        ['LING-202',['2','2']],
+        ['LING-203',['mira-n sol-tu','T']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -143,6 +144,20 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-203/alignment') {
+            const lab = page.locator('#caseLab');
+            const result = () => lab.locator('p').innerText();
+            await lab.getByLabel('Tense').selectOption('Past');
+            assert.match(await result(), /mira luma=ku ven-tu/);
+            await lab.getByLabel('Grammar').selectOption('Split');
+            assert.match(await result(), /mira=ka luma ven-tu/);
+            await lab.getByLabel('Transitive order').selectOption('Patient first');
+            assert.match(await result(), /luma mira=ka ven-tu/);
+            await lab.getByLabel('Tense').selectOption('Nonpast');
+            assert.match(await result(), /luma=ku mira ven-a/);
+            await lab.getByLabel('Grammar').selectOption('Uniform ergative');
+            assert.match(await result(), /luma mira=ka ven-a/);
           }
           if (route === '#LING-202/ranking') {
             const result = () => page.innerText('#rankingLab p');

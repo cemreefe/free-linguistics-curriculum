@@ -1,6 +1,11 @@
 # LING-203 Morphosyntactic Analysis
 
-Status: **source-locked scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Morphosyntactic Analysis**. Build your language sketch in sections 3, 6 and 9. Revise it in section 10 before taking the independent examination on a second language. Both datasets are constructed.
+
+This AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 5**
 
