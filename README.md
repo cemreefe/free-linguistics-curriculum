@@ -2,11 +2,13 @@
 
 Study linguistics from your first analysis of a sentence to an independent research paper. All 23 courses run offline in a browser. No account, software installation, paid textbook or AI service is required.
 
-**[Download the curriculum](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/rebuild/verifiable-curriculum.zip)** · [First year](#first-year) · [Second year](#second-year) · [Third year](#third-year)
+**[Start studying](https://cemreefe.github.io/free-linguistics-curriculum/)** · [Download for offline study](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/main.zip) · [First year](#first-year) · [Second year](#second-year) · [Third year](#third-year)
 
 ## Start here
 
-Extract the ZIP and open `desk/index.html`. Start with **Evidence and explanation** in Foundations. No prior study of linguistics is necessary. Use **Courses** to move between workbooks.
+Open the site and choose **Read chapter 1**. You’ll start with **Evidence and explanation**. No prior study of linguistics is necessary. Use **Courses** to move between workbooks.
+
+To study offline, extract the ZIP and open `index.html`. The website and the offline copy save your writing separately.
 
 Consider *The key to the cabinets is missing*. Why does the verb agree with *key* rather than the closer noun *cabinets*? In the first chapter, you compare explanations and design a sentence that makes them predict different results. Later, you use the same method to test claims about unfamiliar languages.
 
