@@ -21,6 +21,17 @@ const { resolve } = require('node:path');
         await page.click('form .action');
       };
       await page.click('.hero .action');
+      const study = page.locator('.agreement-study');
+      for (const [toggle,expected] of [
+        [null,'The key to the cabinets is missing.'],
+        [0,'The keys to the cabinets are missing.'],
+        [1,'The keys to the cabinet are missing.'],
+        [0,'The key to the cabinet is missing.']
+      ]) {
+        if (toggle !== null) await study.locator('button').nth(toggle).click();
+        assert.equal(await study.locator('.example-line').innerText(),expected);
+        await fit();
+      }
       await page.click('[data-form="are"]');
       assert.match(await page.innerText('[role=status]'), /try again/);
       await page.click('[data-form="is"]');

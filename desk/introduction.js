@@ -2,27 +2,58 @@ function introduction() {
   main.innerHTML = `<article>
     <div class="stamp">LING 101 / Chapter 1</div>
     <h1>Evidence and explanation</h1>
-    <p class="lead">The key to the cabinets <i>is</i> missing. Why does the verb take the singular form when the word immediately before it is plural?</p>
-    <p>You probably chose <i>is</i> without having to reason about it. Now imagine writing instructions for someone who has never encountered this pattern. What information must they keep track of? Which words can they ignore? How could you tell if they had learned the wrong rule?</p>
-    <p>By the end of this chapter, you should be able to state two explanations for a pattern, design a comparison that separates them, and explain what your evidence leaves open.</p>
+    <figure class="agreement-study">
+      <svg viewBox="0 0 420 124" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+        <defs>
+          <g id="brass-key">
+            <path fill="#f5cb77" d="M48 25H128V46H117V37H109V46H99V35H48A24 24 0 1 1 48 25Z"/>
+            <circle cx="19" cy="30" r="7" fill="#e2eadc"/><path d="M54 30H123M31 12Q43 16 44 25"/>
+          </g>
+          <g id="cabinet" fill="#faf8ef">
+            <path d="M0 12L15 3H75V98L60 108H0Z"/><path fill="#b6cbb7" d="M60 12L75 3V98L60 108Z"/>
+            <path d="M0 12H60V108M6 19H54V100H6Z"/><path d="M30 19V100M24 53V66M36 53V66"/>
+          </g>
+        </defs>
+        <use href="#brass-key" x="45" y="32"/>
+        <use href="#brass-key" x="45" y="64" visibility="hidden"/>
+        <use href="#cabinet" x="249" y="6"/>
+        <use href="#cabinet" x="331" y="6"/>
+      </svg>
+      <div class="example-line" aria-live="polite" aria-atomic="true">The <strong>key</strong> to the cabinets <strong>is</strong> missing.</div>
+      <div class="count-switches">
+        <button type="button" aria-pressed="false">Two keys</button>
+        <button type="button" aria-pressed="true">Two cabinets</button>
+      </div>
+      <figcaption>Change one noun at a time. Which change turns <i>is</i> into <i>are</i>?</figcaption>
+    </figure>
+    <p>You can choose the right verb without knowing why. To explain your choice, you need a rule that works on new sentences too.</p>
 
     <h2>1.1 What a grammar describes</h2>
-    <p>In linguistics, a <b>grammar</b> is a system of patterns that relates linguistic forms to their interpretations. The term also refers to an account of that system. A speaker can use a pattern reliably without being able to state it. A linguist can state a rule precisely and still get it wrong.</p>
-    <p>Consider the advice to avoid ending an English sentence with a preposition. An editor who recommends <i>To whom did you speak?</i> over <i>Who did you speak to?</i> is making a <b>prescriptive</b> judgment about which form to use. The observation that many speakers use the second form in conversation is <b>descriptive</b>. We can investigate the circumstances in which each form occurs. The editor's preference cannot settle that question.</p>
-    <p>A grammar describes a particular language variety. A construction can be ordinary in one community and unfamiliar in another. Signed languages also have grammars. The examples here come from written English for convenience, but writing is only one way to represent language.</p>
+    <p>A <b>grammar</b> is the system of patterns that connects forms to meanings. We also use the word for a linguist’s account of that system.</p>
+    <div class="evidence-pair">
+      <div><b>Prescriptive</b><p>“Write <i>To whom did you speak?</i> in a formal letter.”</p>Advice about what to use.</div>
+      <div><b>Descriptive</b><p>“Many speakers say <i>Who did you speak to?</i> in conversation.”</p>A claim about what people use.</div>
+    </div>
+    <p>We can check the second claim against conversations. An editor’s preference cannot settle it. Usage varies across communities. Signed languages have grammars too.</p>
 
     <h2>1.2 What counts as evidence?</h2>
-    <p>A <b>corpus</b> is a collection of language samples. A corpus of conversations can tell us which forms occurred, how often and in what contexts. If a sentence never occurs in the sample, it might be impossible in that variety. It might also describe an event that nobody happened to discuss.</p>
-    <p>For example, you probably have not heard <i>The seventh violinist misplaced a jar of saffron</i> before. Yet you can interpret it. A judgment about how natural an example sounds is a different kind of evidence from a count of how often it occurs.</p>
-    <p>Linguists call this perceived naturalness <b>acceptability</b>. It can depend on context, memory, and familiarity as well as grammar. If a long sentence is hard to follow, shorten it before concluding that the construction is impossible. If the sentence describes something implausible, try a more ordinary situation.</p>
-    <p>The examples below are constructed comparisons, not measurements of how often people use either form. We will account for a common agreement pattern in standard written English.</p>
+    <blockquote class="example-line">The seventh violinist misplaced a jar of saffron.</blockquote>
+    <p>Have you heard that sentence before? Does it sound like English? Your answers can differ.</p>
+    <div class="evidence-pair">
+      <div><b>Frequency</b><p>How often does it occur?</p>Count examples in a <b>corpus</b>, a collection of language samples.</div>
+      <div><b>Acceptability</b><p>How natural does it sound?</p>Consider the context. An unlikely event can make a sentence sound odd.</div>
+    </div>
+    <p>A count of zero does not make a sentence impossible. Perhaps nobody in the sample had reason to mention saffron. And if a sentence is hard to follow, try shortening it before blaming the grammar.</p>
 
     <h2>1.3 Two rules that fit</h2>
-    <p>English distinguishes singular and plural in the present tense of <i>be</i>. With the third-person subjects here, the choice is between <i>is</i> and <i>are</i>. This dependence of the verb form on another expression is an example of <b>agreement</b>.</p>
-    <ol><li>The label on the bottle <i>is</i> faded.</li><li>The labels on the bottles <i>are</i> faded.</li></ol>
-    <p>Rule A: choose the verb form that matches the nearest preceding noun in number. In (1) that noun is <i>bottle</i>. In (2) it is <i>bottles</i>. This rule only needs to track the order of words.</p>
-    <p>Rule B: choose the form that matches the central noun, or <b>head</b>, of the subject. The subject of (1) is the whole phrase <i>the label on the bottle</i>. Its head is <i>label</i>. The words <i>on the bottle</i> help identify which label. In (2) the head is <i>labels</i>.</p>
-    <p>Both rules predict both observations. Adding a hundred more examples in which the two nouns match in number would still leave the choice open. We need a case where the rules disagree.</p>
+    <p>In these examples, the verb changes between <i>is</i> and <i>are</i> to match a noun in number. Linguists call this <b>agreement</b>. Which noun matters?</p>
+    <figure class="rule-paths">
+      <figcaption>The label on the bottle <i>is</i> faded.</figcaption>
+      <div><span>A · Nearest noun</span><b>bottle</b><span aria-hidden="true">→</span><i>is</i></div>
+      <div><span>B · Head of subject</span><b>label</b><span aria-hidden="true">→</span><i>is</i></div>
+    </figure>
+    <p>Rule A looks back from the verb to the first noun it finds. Rule B looks at the whole subject. Its central noun, the <b>head</b>, is <i>label</i>. The words <i>on the bottle</i> tell us which label.</p>
+    <p>Make both nouns plural: <i>The labels on the bottles are faded.</i> Both rules still work. To tell them apart, change just one noun.</p>
 
     <section>
       <div class="stamp">Prediction</div>
@@ -34,15 +65,21 @@ function introduction() {
     </section>
 
     <h2>1.4 A controlled comparison</h2>
-    <p>Keep the head plural. Change only the number of the noun after <i>on</i>. Then repeat the comparison with a singular head. Read each row as a prediction about the same missing verb.</p>
-    <table><thead><tr><th>Subject</th><th>A</th><th>B</th><th>Target</th></tr></thead><tbody>
+    <p>Compare the two rules with the usual form in standard written English. The shaded rows show where the predictions differ. These are constructed examples, not counts of real speech.</p>
+    <table class="agreement-table"><thead><tr><th>Subject</th><th>A</th><th>B</th><th>Usual</th></tr></thead><tbody>
       <tr><td>The label on the bottle</td><td>is</td><td>is</td><td>is</td></tr>
-      <tr><td>The label on the bottles</td><td>are</td><td>is</td><td>is</td></tr>
-      <tr><td>The labels on the bottle</td><td>is</td><td>are</td><td>are</td></tr>
+      <tr><td>The label on the <b>bottles</b></td><td>are</td><td>is</td><td>is</td></tr>
+      <tr><td>The <b>labels</b> on the bottle</td><td>is</td><td>are</td><td>are</td></tr>
       <tr><td>The labels on the bottles</td><td>are</td><td>are</td><td>are</td></tr>
     </tbody></table>
-    <p>Only the middle rows distinguish the rules. Compare the first two rows: changing <i>bottle</i> to <i>bottles</i> leaves the target verb unchanged. Compare the first and third: changing <i>label</i> to <i>labels</i> changes the verb. The evidence favors Rule B over Rule A.</p>
-    <p>There is a trap here. If we define the head as whatever agrees with the verb, Rule B cannot fail. We need independent evidence for the grouping. Try removing the phrase introduced by <i>on</i>. The shorter subject still identifies the same kind of thing: a label. Try removing <i>the label</i> instead. <i>On the bottle</i> cannot serve as the subject with the same interpretation. This asymmetry supports treating the two nouns differently.</p>
+    <p>Changing <i>bottle</i> to <i>bottles</i> leaves the verb alone. Changing <i>label</i> to <i>labels</i> changes the verb. That favors Rule B.</p>
+    <p>But if we call a noun the head just because it agrees, Rule B can never fail. Can we find the head without looking at the verb?</p>
+    <figure class="rule-paths">
+      <figcaption>Remove part of the subject</figcaption>
+      <p>The label <s>on the bottle</s> → still a label</p>
+      <p><s>The label</s> on the bottle → a location</p>
+    </figure>
+    <p>Only the first cut preserves what the subject names. That gives us an independent reason to treat <i>label</i> as the head.</p>
     <p>People sometimes produce sentences in which a nearby plural interferes with agreement. Researchers call this effect <i>agreement attraction</i>. A model of how people produce sentences must account for those errors too. The table describes a target pattern, not every utterance a speaker will produce.</p>
 
     <h2>1.5 Written analysis</h2>
@@ -71,6 +108,21 @@ function introduction() {
     </details>
     <p>${link(0, 'Continue to morphology')}</p>
   </article>`;
+  const study = main.querySelector('.agreement-study');
+  const switches = [...study.querySelectorAll('button')];
+  const objects = study.querySelectorAll('use');
+  switches.forEach(button => {
+    button.onclick = () => {
+      button.setAttribute('aria-pressed', button.getAttribute('aria-pressed') !== 'true');
+      const [keys, cabinets] = switches.map(b => b.getAttribute('aria-pressed') === 'true');
+      objects[0].setAttribute('y', keys ? 3 : 32);
+      objects[1].setAttribute('visibility', keys ? 'visible' : 'hidden');
+      objects[2].setAttribute('x', cabinets ? 249 : 290);
+      objects[3].setAttribute('visibility', cabinets ? 'visible' : 'hidden');
+      study.querySelector('.example-line').innerHTML =
+        `The <strong>${keys ? 'keys' : 'key'}</strong> to the ${cabinets ? 'cabinets' : 'cabinet'} <strong>${keys ? 'are' : 'is'}</strong> missing.`;
+    };
+  });
   const draft = main.querySelector('#analysis');
   draft.value = state.analysis || '';
   draft.oninput = () => { state.analysis = draft.value; save(); };
