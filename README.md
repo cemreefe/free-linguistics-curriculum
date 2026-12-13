@@ -34,9 +34,11 @@ The workbook and some self-check guides are AI-written materials without externa
 
 [Preview the workbook](docs/study-desk.png)
 
-## Continue to LING-102
+## Continue studying
 
 Select **Courses** in the same browser window. [Phonetics and Transcription](courses/LING-102-phonetics-transcription/README.md) includes ten independent readings, a waveform exercise and a final practical. The original university materials remain separate.
+
+[Phonology I](courses/LING-103-phonology-i/README.md) asks you to infer sound patterns and defend them against competing explanations. Check individual derivations in the browser, then write two problem sets and a take-home examination.
 
 ## Optional: practice in the terminal
 

@@ -116,6 +116,30 @@ const { resolve } = require('node:path');
       const notes = require('node:fs').readFileSync(await (await portfolio).path(),'utf8');
       assert.equal(notes.match(/Phonetics [0-9]/g).length,10);
       assert(!notes.includes('The head is route.'));
+      await page.click('nav a[href="#courses"]');
+      await page.click('a[href="#LING-103"]');
+      await page.click('a[href="#LING-103/contrast"]');
+      const forms = ['saʃi','ʃiʃi','ʃiʃ','sesi','a.kra','ap.ra'];
+      for (const id of ['contrast','distribution','phonemes','classes','alternation','order','productivity','syllables','weight','tone','exam']) {
+        await page.waitForSelector('article a[href="#LING-103"]');
+        await page.waitForURL('**/index.html#LING-103/'+id);
+        await page.waitForFunction(() => !document.querySelector('article details[open]'));
+        for (const form of await page.locator('.derivation').all()) {
+          await form.locator('input').fill('wrong');
+          await form.locator('button').click();
+          assert.doesNotMatch(await form.locator('[role=status]').innerText(),/Correct/);
+          await form.locator('input').fill(forms.shift());
+          await form.locator('button').click();
+          assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+        }
+        await page.fill('#response',id);
+        await page.click('article details summary');
+        await fit();
+        await page.click('article a.action');
+      }
+      assert.equal(forms.length,0);
+      await page.click('.hero a[href="#LING-103/exam"]');
+      assert.equal(await page.inputValue('#response'),'exam');
       assert.deepEqual(errors, []);
       console.log('Offline study and reviews passed:', width);
     }

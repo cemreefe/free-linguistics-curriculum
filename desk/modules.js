@@ -1,5 +1,5 @@
 // Native courses share the reader and the learner's local writing portfolio.
-const modules = [phoneticsModule];
+const modules = [phoneticsModule, phonologyModule];
 function courseList() {
   main.innerHTML = `<article><div class="stamp">Independent study</div><h1>Course directory</h1>
     <p>Start with Foundations. Each course includes a written assessment. Save your work before changing browsers.</p>
@@ -30,6 +30,9 @@ function moduleView(m, part) {
   main.innerHTML = `<article><a href="#${m.id}">${m.id} · ${m.title}</a>
     <h1>${unit.title}</h1><p class="lead">${unit.lead}</p>${reading(unit.text)}
     ${unit.lab ? unit.lab.html : ''}
+    ${unit.practice ? '<h2>Check your derivation</h2>' + unit.practice.map(([q])=>`<form class="derivation">
+      <label>${q}<input required autocomplete="off" spellcheck="false"></label>
+      <button class="secondary">Check form</button><p role="status"></p></form>`).join('') : ''}
     <h2>Independent work</h2>${reading(unit.task)}
     <label for="response">Your evidence and analysis</label><textarea rows="10" id="response"></textarea>
     <small>Saved in this browser. Export your work from the course contents.</small>
@@ -40,4 +43,14 @@ function moduleView(m, part) {
   area.value = book.notes[unit.id] || '';
   area.oninput = () => { book.notes[unit.id] = area.value; save(); };
   unit.lab?.start(main);
+  main.querySelectorAll('.derivation').forEach((form,n) => {
+    const [,answer,hint,why] = unit.practice[n];
+    let attempts = 0;
+    form.onsubmit = event => {
+      event.preventDefault();
+      const input = form.querySelector('input').value.trim().normalize();
+      form.querySelector('[role=status]').textContent = input === answer.normalize()
+        ? 'Correct. ' + why : ++attempts === 1 ? hint : 'Compare with ' + answer + '. ' + why;
+    };
+  });
 }
