@@ -22,11 +22,13 @@ For the first written analysis, use the supplied Iñupiaq data in Problem Set 1.
 
 The [problem bank](problem-bank/README.md) lists further exercises with published solutions. Compare the evidence used in each solution with your own, even when the answers agree.
 
-## Offline supplement: Introduction to Morphology
+## Offline study: Evidence and morphology
 
 [Download the repository](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/rebuild/verifiable-curriculum.zip), extract it, and open `desk/index.html` in a browser. The workbook requires no account, server, or AI service.
 
-Five sections cover segmentation, word formation, and allomorphy. The written assignment asks you to distinguish two explanations that fit the same observations. Compare your argument with the model analysis and revise it. The software checks short answers only. It cannot evaluate the quality of an argument.
+Chapter 1 compares competing explanations of English agreement. Write a short analysis and compare it with a model answer.
+
+In Chapter 2, five sections cover segmentation, word formation, and allomorphy. The written assignment asks you to distinguish two explanations that fit the same observations. Compare your argument with the model analysis and revise it. The software checks short answers only. It cannot evaluate the quality of an argument.
 
 The workbook and some self-check guides are AI-written materials without external academic review. They are separate from the university materials. Your browser stores drafts and exercise progress locally. Clearing site data removes them.
 

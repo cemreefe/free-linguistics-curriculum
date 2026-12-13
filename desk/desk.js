@@ -22,13 +22,15 @@ function home() {
   const date = new Date(Math.min(...pending)).toLocaleString(undefined, {dateStyle:'medium', timeStyle:'short'});
 
   main.innerHTML = `<div class="hero">
-    <div class="stamp">LING 101 &nbsp; / &nbsp; Morphology</div>
-    <h1>Introduction to Morphology</h1>
-    <p>Companion to lectures 2–4 of MIT 24.900. Identify morphemes, formulate rules for their distribution, and test competing analyses against new evidence.</p>
-    ${lesson ? link(next, `${resume ? 'Resume' : 'Read'} section ${number(next)}`) : link('assignment', 'Written assignment')}
+    <div class="stamp">LING 101 &nbsp; / &nbsp; Independent study</div>
+    <h1>Foundations of Linguistics</h1>
+    <p>How do linguists decide between two explanations of the same data? Study agreement in English, then apply the method to word structure.</p>
+    ${!state.started ? link('intro', state.analysis ? 'Resume chapter 1' : 'Read chapter 1') : lesson ? link(next, `${resume ? 'Resume' : 'Read'} section ${number(next)}`) : link('assignment', 'Written assignment')}
   </div>
   ${review >= 0 ? `<a class="notice" href="#r${review}">Ready for review: ${lessons[review].title} →</a>` : ''}
-  <div class="line"><h2>Contents</h2><small>${lessons.length - remaining} of ${lessons.length} complete</small></div>
+  <div class="line"><h2>1. Evidence and explanation</h2></div>
+  <a class="row" href="#intro"><span>Agreement and hypothesis testing</span><small>${state.analysis ? 'Draft saved' : 'Reading and analysis'}</small> ↗</a>
+  <div class="line"><h2>2. Morphology</h2><small>${lessons.length - remaining} of ${lessons.length} complete</small></div>
   ${lessons.map((l, i) => `<a class="row" href="#${i}"><small>${number(i)}</small><span>${l.title}</span><small>${done(i) ? '✓ Done' : state.solved[i] ? 'Resume' : l.minutes + ' min'}</small> ↗</a>`).join('')}
   <a class="row" href="#assignment"><small>W1</small><span>Written analysis: Evidence for allomorphy</span><small>${state.draft ? "Draft" : "250–400 words"}</small> ↗</a>
     <p class="note">${pending.length && review < 0 ? `Next review: ${date}` : remaining ? 'Review questions are available 24 hours after each section.' : ''}</p>`;
@@ -96,6 +98,7 @@ function render() {
   const hash = location.hash.slice(1);
   const route = /^(r?)(\d+)$/.exec(hash);
   if (route && lessons[Number(route[2])]) study(Number(route[2]), Boolean(route[1]));
+  else if (hash === 'intro') introduction();
   else if (hash === 'assignment') assignment();
   else if (hash === 'terms') glossary();
   else home();

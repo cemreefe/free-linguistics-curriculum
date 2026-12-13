@@ -5,13 +5,16 @@ sentence structure, and meaning. No previous study of linguistics is necessary.
 
 ## First week
 
-Start with the introduction in [MIT 24.900](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/).
+Open `desk/index.html` in a browser and read Chapter 1, *Evidence and explanation*.
+Write your analysis before reading the model answer.
+
+For the accompanying lectures, start with the introduction in [MIT 24.900](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/).
 Then watch Morphology I. Choose a pair of related words from the lecture.
 Write down what changes in form and what changes in meaning. Test your proposed
 boundary on a second pair.
 
-For additional practice, open `desk/index.html` from the extracted repository.
-The [morphology workbook](../../README.md#offline-supplement-introduction-to-morphology)
+For additional practice, continue to Chapter 2 in the same browser.
+The [morphology workbook](../../README.md#offline-study-evidence-and-morphology)
 includes a written assignment and a model analysis. Use the
 [self-check guide](guides/self-check-guide.md) for the supplied-data exercises.
 Skip assignments that require recruiting a speaker.
