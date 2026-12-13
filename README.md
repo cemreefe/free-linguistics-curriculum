@@ -68,6 +68,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Linguistic Typology and Diversity](courses/LING-301-linguistic-typology-diversity/README.md) begins the third year. Test a word-order claim against 1,582 published language records from the World Atlas of Language Structures. Compare results by region and language family, then defend your own grammar profile.
 
+[Corpus Linguistics](courses/LING-302-corpus-linguistics/README.md) includes a searchable collection of chapters from two Jane Austen novels. Compare word frequencies, inspect each occurrence in context and test whether a difference in wording supports a claim about meaning.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

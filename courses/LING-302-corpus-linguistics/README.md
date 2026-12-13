@@ -1,6 +1,13 @@
 # LING-302 Corpus Linguistics
 
-Status: **source-locked scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Corpus Linguistics**. The offline concordancer in section 3 searches twelve chapters, shows each match in context and exports the results. Use the final paper to test whether a difference in word frequency supports a claim about meaning.
+
+The primary texts are Jane Austen’s public-domain novels *Emma* and *Sense and Sensibility*. The extract in `desk/austen.js` uses the first six chapters of `austen-emma.txt` and `austen-sense.txt` from the [NLTK Gutenberg collection](https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/gutenberg.zip). Archive SHA-256: `2d3c3ab548c653944310f37f536443ec85d0a0ad855fcae217a0c9efdce2d611`. We removed headings, split paragraphs at blank lines and normalized whitespace within each paragraph.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 6**
 

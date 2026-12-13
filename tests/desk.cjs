@@ -131,7 +131,8 @@ const { resolve } = require('node:path');
         ['LING-206',['45','luta','40']],
         ['LING-207',['210','60','30']],
         ['LING-208',['64','6','4']],
-        ['LING-301',['9','lina-n toma mir-ta','600']]
+        ['LING-301',['9','lina-n toma mir-ta','600']],
+        ['LING-302',['3','2','34']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -150,6 +151,27 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-302/lines') {
+            const lab = page.locator('#concordance');
+            assert.match(await lab.innerText(), /16 hits in 3324/);
+            await lab.locator('summary').first().click();
+            assert.match(await lab.innerText(), /Emma was aware/);
+            await lab.getByText('Next lines').click();
+            assert.equal(await lab.locator('ol').getAttribute('start'),'7');
+            await lab.getByLabel('Chapter selection').selectOption('All six chapters');
+            const query = lab.getByLabel('Word or phrase');
+            await query.fill('Very much');
+            assert.match(await lab.innerText(), /6 hits in 15265.*PMI 3.69/);
+            await lab.getByLabel('Novel').selectOption('Sense and Sensibility');
+            assert.match(await lab.innerText(), /3 hits in 9402.*PMI 5.07/);
+            await query.fill('must');
+            const pending = page.waitForEvent('download');
+            await lab.getByText('Export all matches').click();
+            const exportText = require('node:fs').readFileSync(await (await pending).path(),'utf8');
+            assert.equal(exportText.split('\n').filter(line=>/^\d+\.\d+\.\d+\t/.test(line)).length,17);
+            await query.fill('!!!');
+            assert(await lab.getByText('Export all matches').isDisabled());
           }
           if (route === '#LING-301/atlas') {
             const lab = page.locator('#atlasLab');
