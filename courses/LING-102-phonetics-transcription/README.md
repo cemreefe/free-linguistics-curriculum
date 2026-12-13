@@ -1,6 +1,11 @@
 # LING-102 Phonetics and Transcription
 
-Status: **source-locked scaffold; not delivery-ready**  
+Open `desk/index.html`, choose Courses, then Phonetics and Transcription. Work through the ten sections in order. Keep your transcription and measurement notes in the response fields. Export them from the course contents.
+
+The independent workbook is original AI-written material without external review. It follows the topic order below. It does not reproduce UCL's restricted instruction, replace oral feedback or award credit.
+
+## University comparison
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 4**
 

@@ -34,6 +34,10 @@ The workbook and some self-check guides are AI-written materials without externa
 
 [Preview the workbook](docs/study-desk.png)
 
+## Continue to LING-102
+
+Select **Courses** in the same browser window. [Phonetics and Transcription](courses/LING-102-phonetics-transcription/README.md) includes ten independent readings, a waveform exercise and a final practical. The original university materials remain separate.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

@@ -18,7 +18,7 @@ function examination() {
     <h2>Revision</h2><p>For each answer, award one point for each criterion: accurate description, explicit analysis, a supporting comparison, and a justified limitation or alternative. Give credit for equivalent reasoning. A total out of 24 is a self-assessment, not an external grade.</p>
     <p>Choose your weakest answer. Write a 500-word revision that tests an alternative against at least one new example. Identify exactly which premise or prediction you changed.</p>
     <label for="essay">Revised argument</label><textarea id="essay" rows="12"></textarea>
-    <p><button class="action" id="export">Download written work</button></p><a href="#desk">Return to contents</a></article>`;
+    <p><button class="action" id="export">Download written work</button></p><a href="#desk">Return to contents</a><p>${link("LING-102","Next course: Phonetics")}</p></article>`;
   saveWriting();
   main.querySelector('#export').onclick = exportWork;
 }
@@ -27,9 +27,13 @@ function exportWork() {
   const entries = [['Evidence and explanation',state.analysis],['Morphology',state.draft],['Revision',state.revision],
     ...chapters.map(c => [c.title,state[c.id]]), ...exam.map(([title],i) => ['Exam: '+title,state['exam'+i]]), ['Final revision',state.essay]];
   const text = entries.filter(([,v])=>v).map(([t,v])=>`${t}\n\n${v}`).join('\n\n');
+  downloadText('LING-101',text);
+}
+
+function downloadText(id,text) {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob(['LING-101\n\n'+text], {type:'text/plain;charset=utf-8'}));
-  a.download = 'LING-101.txt';
+  a.href = URL.createObjectURL(new Blob([id+'\n\n'+text], {type:'text/plain;charset=utf-8'}));
+  a.download = id+'.txt';
   a.click();
   setTimeout(()=>URL.revokeObjectURL(a.href),10000);
 }

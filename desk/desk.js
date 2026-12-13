@@ -103,7 +103,11 @@ function render() {
     state.current = hash;
     save();
   }
-  if (current) chapter(current);
+  const [course, part] = hash.split('/');
+  const module = modules.find(m => m.id === course);
+  if (hash === 'courses') courseList();
+  else if (module) moduleView(module, part);
+  else if (current) chapter(current);
   else if (hash === 'final') examination();
   else if (route && lessons[Number(route[2])]) study(Number(route[2]), Boolean(route[1]));
   else if (hash === 'intro') introduction();

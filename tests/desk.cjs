@@ -93,6 +93,29 @@ const { resolve } = require('node:path');
       assert(work.includes('The head is route.') && work.includes('Revised response'));
       await page.click('nav a[href="#desk"]');
       await page.waitForSelector('.hero a[href="#final"]');
+      await page.click('nav a[href="#courses"]');
+      await page.click('a[href="#LING-102"]');
+      await page.click('.hero a');
+      for (let n=0; n<10; n++) {
+        await page.waitForURL('**/index.html#LING-102/'+['tract','english','detail','places','vowels','vot','spectrum','air','prosody','inventory'][n]);
+        await page.waitForFunction(() => !document.querySelector('article details[open]'));
+        await page.fill('#response','Phonetics '+n);
+        if (n===5) {
+          await page.locator('#burst').fill('32');
+          await page.locator('#onset').fill('92');
+          assert.match(await page.innerText('output'), /= 60 ms/);
+          await page.reload();
+          assert.equal(await page.inputValue('#response'),'Phonetics 5');
+        }
+        await page.click('article summary');
+        await fit();
+        await page.click('article a.action');
+      }
+      const portfolio = page.waitForEvent('download');
+      await page.click('#portfolio');
+      const notes = require('node:fs').readFileSync(await (await portfolio).path(),'utf8');
+      assert.equal(notes.match(/Phonetics [0-9]/g).length,10);
+      assert(!notes.includes('The head is route.'));
       assert.deepEqual(errors, []);
       console.log('Offline study and reviews passed:', width);
     }
