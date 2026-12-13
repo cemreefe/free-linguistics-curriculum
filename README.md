@@ -50,6 +50,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Core Issues and Academic Practice](courses/LING-108-core-issues-academic-practice/README.md) closes the first year with a critique, a defense and a paper on language learning. Use the final section to review your writing across all eight courses and export it as a text file. Only responses saved in this browser are available.
 
+[Acoustic and Experimental Phonetics](courses/LING-201-acoustic-experimental-phonetics/README.md) begins the second year. Measure a spectrum in the browser, analyze how listeners use competing cues and test whether a claim about aspiration survives a change in measurement method.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

@@ -1,6 +1,11 @@
 # LING-201 Acoustic and Experimental Phonetics
 
-Status: **source-faithful scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Acoustic and Experimental Phonetics**. Review LING-102 first. Complete the spectrum lab in section 3, the perception report in section 8 and the measurement project in section 11. All signals and records are supplied. You do not need to record anyone or install analysis software.
+
+This independent AI-written workbook has not received external academic review. Its exercises do not replace supervised work with natural recordings. The material below describes the source course.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 5**
 

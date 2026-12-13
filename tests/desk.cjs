@@ -122,7 +122,8 @@ const { resolve } = require('node:path');
         ['LING-105',['on a shelf','3','written','have']],
         ['LING-106',['TF','2','A']],
         ['LING-107',['3','1','50']],
-        ['LING-108',['65','3','45']]
+        ['LING-108',['65','3','45']],
+        ['LING-201',['400','425','-35']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -141,6 +142,20 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-201/spectrum') {
+            const peaks = () => page.innerText('#spectrum p');
+            assert.match(await peaks(), /10 Hz. Peaks: 500, 550 Hz/);
+            await page.selectOption('#durationMs','20');
+            assert.match(await peaks(), /50 Hz. Peaks: 500 Hz/);
+            await page.selectOption('#taper','Hann');
+            await page.selectOption('#durationMs','100');
+            assert.match(await peaks(), /500, 550 Hz/);
+            await page.selectOption('#components','complex');
+            assert.match(await peaks(), /400, 500, 600 Hz/);
+            assert.match(await page.innerText('#spectrum output'), /500 Hz: 0.0 dB/);
+            await page.locator('#spectrum input').press('Home');
+            assert.match(await page.innerText('#spectrum output'), /or lower/);
           }
           if (route === '#LING-105/trees') {
             assert.match(await page.innerText('#treeResult'), /Valid NP/);
