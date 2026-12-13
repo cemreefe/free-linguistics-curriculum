@@ -120,7 +120,8 @@ const { resolve } = require('node:path');
         ['LING-103',['saʃi','ʃiʃi','ʃiʃ','sesi','a.kra','ap.ra']],
         ['LING-104',['dom-et-o-j-n','gözü','gözleri','ilianguka','taomir','ra']],
         ['LING-105',['on a shelf','3','written','have']],
-        ['LING-106',['TF','2','A']]
+        ['LING-106',['TF','2','A']],
+        ['LING-107',['3','1','50']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -164,6 +165,16 @@ const { resolve } = require('node:path');
             assert.match(await result.innerText(),/first: true.*first: true/);
             await lab.locator('button').click();
             assert.match(await result.innerText(),/first: false.*first: false/);
+          }
+          if (route === '#LING-107/rates') {
+            const lab = page.locator('#variationLab');
+            assert.match(await lab.innerText(),/62\.9%.*53\.3%/s);
+            await lab.getByLabel('C',{exact:true}).uncheck();
+            assert.match(await lab.innerText(),/26\.7%.*42\.5%/s);
+            await lab.getByLabel('A',{exact:true}).uncheck();
+            await lab.getByLabel('B',{exact:true}).uncheck();
+            assert.match(await lab.innerText(),/No rate is defined/);
+            await lab.getByLabel('A',{exact:true}).check();
           }
           await page.fill('#response',route);
           await page.click('article details summary');

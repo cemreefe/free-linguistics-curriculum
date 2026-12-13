@@ -46,6 +46,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Semantics and Pragmatics I](courses/LING-106-semantics-pragmatics-i/README.md) includes an interactive model of quantifier scope. Use it to construct counterexamples before analyzing a conversation in the final examination.
 
+[Language in Society](courses/LING-107-language-society-discourse-power/README.md) uses fictional service records to examine how language affects institutional decisions. Compare speaker rates, analyze a conversation and write a research paper without collecting personal data.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

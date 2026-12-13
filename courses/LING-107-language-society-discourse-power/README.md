@@ -1,6 +1,11 @@
 # LING-107 Language in Society: Discourse and Power
 
-Status: **source-faithful scaffold; not delivery-ready**  
+Open `desk/index.html` and select **Courses → Language in Society: Discourse and Power**. Keep the quantitative analysis from section 3 and the interaction analysis from section 8 for the final paper. Use only the supplied fictional records. Do not collect participant data.
+
+This AI-written workbook has not received external review. It uses an independent teaching sequence. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 4**
 

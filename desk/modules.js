@@ -1,5 +1,5 @@
 // Native courses share the reader and the learner's local writing portfolio.
-const modules = [phoneticsModule, phonologyModule, morphologyModule, syntaxModule, meaningModule];
+const modules = [phoneticsModule, phonologyModule, morphologyModule, syntaxModule, meaningModule, societyModule];
 function courseList() {
   main.innerHTML = `<article><div class="stamp">Independent study</div><h1>Course directory</h1>
     <p>Start with Foundations. Each course includes a written assessment. Save your work before changing browsers.</p>
