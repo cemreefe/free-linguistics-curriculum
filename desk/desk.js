@@ -17,6 +17,7 @@ function home() {
   const next = done(state.last) ? lessons.findIndex((_, i) => !done(i)) : state.last;
   const review = due();
   const lesson = lessons[next];
+  const active = chapters.find(c => c.id === state.current);
   const resume = next === state.last && state.started && !done(next);
   const pending = Object.values(state.due);
   const date = new Date(Math.min(...pending)).toLocaleString(undefined, {dateStyle:'medium', timeStyle:'short'});
@@ -25,7 +26,7 @@ function home() {
     <div class="stamp">LING 101 &nbsp; / &nbsp; Independent study</div>
     <h1>Foundations of Linguistics</h1>
     <p>How do linguists decide between two explanations of the same data? Study agreement in English, then apply the method to word structure.</p>
-    ${!state.started ? link('intro', state.analysis ? 'Resume chapter 1' : 'Read chapter 1') : lesson ? link(next, `${resume ? 'Resume' : 'Read'} section ${number(next)}`) : link('assignment', 'Written assignment')}
+    ${active ? link(active.id, 'Resume: '+active.title) : state.current === 'final' ? link('final','Resume examination') : state.current === 'assignment' ? link('assignment','Resume written assignment') : !state.started ? link('intro', state.analysis ? 'Resume chapter 1' : 'Read chapter 1') : lesson ? link(next, `${resume ? 'Resume' : 'Read'} section ${number(next)}`) : link('assignment', 'Written assignment')}
   </div>
   ${review >= 0 ? `<a class="notice" href="#r${review}">Ready for review: ${lessons[review].title} →</a>` : ''}
   <div class="line"><h2>1. Evidence and explanation</h2></div>
@@ -33,11 +34,11 @@ function home() {
   <div class="line"><h2>2. Morphology</h2><small>${lessons.length - remaining} of ${lessons.length} complete</small></div>
   ${lessons.map((l, i) => `<a class="row" href="#${i}"><small>${number(i)}</small><span>${l.title}</span><small>${done(i) ? '✓ Done' : state.solved[i] ? 'Resume' : l.minutes + ' min'}</small> ↗</a>`).join('')}
   <a class="row" href="#assignment"><small>W1</small><span>Written analysis: Evidence for allomorphy</span><small>${state.draft ? "Draft" : "250–400 words"}</small> ↗</a>
-    <p class="note">${pending.length && review < 0 ? `Next review: ${date}` : remaining ? 'Review questions are available 24 hours after each section.' : ''}</p>`;
+    <p class="note">${pending.length && review < 0 ? `Next review: ${date}` : remaining ? 'Review questions are available 24 hours after each section.' : ''}</p>${contents()}`;
 }
 
 function glossary() {
-  main.innerHTML = `<article><h1>Glossary</h1>${lessons.flatMap((lesson,i) => lesson.body
+  main.innerHTML = `<article><h1>Glossary</h1>${reference.map(([id,name,definition])=>`<p><a href="#${id}">${name}</a> · ${definition}</p>`).join('')}<h2>Morphology</h2>${lessons.flatMap((lesson,i) => lesson.body
     .filter(p => p.includes('<b>')).map(p => `<section><a href="#${i}">Lesson ${number(i)} · ${lesson.title} ↗</a><p>${p}</p></section>`)).join('')}</article>`;
 }
 
@@ -83,7 +84,7 @@ function study(i, reviewing) {
       }
       save();
       const next = reviewing ? due() : lessons.findIndex((_, j) => !done(j));
-      const destination = next < 0 ? link('desk', 'Back to study desk') : reviewing ? link('r'+next, 'Next review') : link(next, `Lesson ${number(next)}`);
+      const destination = next < 0 ? (reviewing ? link('desk', 'Back to study desk') : link('assignment','Written analysis')) : reviewing ? link('r'+next, 'Next review') : link(next, `Lesson ${number(next)}`);
       box.innerHTML = `<div class="stamp">Correct${index === tasks.length && !reviewing ? ' · Lesson complete' : ''}</div><p><b>${answer}</b>. ${reason}</p>
         ${index < tasks.length ? '<button class="action">Next question →</button>' : destination}`;
       const button = box.querySelector('button');
@@ -97,7 +98,14 @@ function study(i, reviewing) {
 function render() {
   const hash = location.hash.slice(1);
   const route = /^(r?)(\d+)$/.exec(hash);
-  if (route && lessons[Number(route[2])]) study(Number(route[2]), Boolean(route[1]));
+  const current = chapters.find(c => c.id === hash);
+  if (current || ['final','assignment','intro'].includes(hash) || (route && !route[1])) {
+    state.current = hash;
+    save();
+  }
+  if (current) chapter(current);
+  else if (hash === 'final') examination();
+  else if (route && lessons[Number(route[2])]) study(Number(route[2]), Boolean(route[1]));
   else if (hash === 'intro') introduction();
   else if (hash === 'assignment') assignment();
   else if (hash === 'terms') glossary();

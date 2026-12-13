@@ -14,7 +14,7 @@ Write down what changes in form and what changes in meaning. Test your proposed
 boundary on a second pair.
 
 For additional practice, continue to Chapter 2 in the same browser.
-The [morphology workbook](../../README.md#offline-study-evidence-and-morphology)
+The [morphology workbook](../../README.md#offline-study-ling-101)
 includes a written assignment and a model analysis. Use the
 [self-check guide](guides/self-check-guide.md) for the supplied-data exercises.
 Skip assignments that require recruiting a speaker.
@@ -51,22 +51,11 @@ sequence and materials, use the [MIT course site](https://ocw.mit.edu/courses/24
 
 ## Independent study and feedback
 
-The MIT course originally included a weekly recitation. A genuinely equivalent
-self-study replacement has not yet been sourced and is recorded as a gap rather
-than fabricated here.
-
-## Local study materials (extracted from archive)
-
-All core lecture notes are now available locally as markdown:
-
-- **Lecture notes** (26 files): [`lecture-notes/`](lecture-notes/) — covers morphology, phonetics, phonology, syntax, semantics, dialects, historical linguistics, endangered languages, acquisition, and signed languages
-
-Start with the [schedule](schedule.md) to see the weekly plan, or browse the
-[first lecture](lecture-notes/lecture-01-introduction.md) directly.
-
-The MIT course originally included a weekly recitation. A genuinely equivalent
-self-study replacement has not yet been sourced and is recorded as a gap rather
-than fabricated here.
+The [schedule](schedule.md) pairs 13 workbook chapters with MIT lecture topics.
+Each chapter has a written analysis and a model response. The last chapter leads
+to a cumulative examination. Use its revision criteria to identify weaknesses,
+then export your work. The workbook cannot grade prose, assess speech production,
+or replace weekly discussion with an instructor.
 
 The source workload supports a 15-credit / 150-hour planning value, but its missing
 recitation and feedback cannot be counted as delivered. See the

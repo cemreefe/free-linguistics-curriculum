@@ -22,13 +22,13 @@ For the first written analysis, use the supplied Iñupiaq data in Problem Set 1.
 
 The [problem bank](problem-bank/README.md) lists further exercises with published solutions. Compare the evidence used in each solution with your own, even when the answers agree.
 
-## Offline study: Evidence and morphology
+## Offline study: LING-101
 
 [Download the repository](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/rebuild/verifiable-curriculum.zip), extract it, and open `desk/index.html` in a browser. The workbook requires no account, server, or AI service.
 
-Chapter 1 compares competing explanations of English agreement. Write a short analysis and compare it with a model answer.
+The workbook covers the topics of all 26 lectures in 13 chapters. It starts with agreement and word structure. Later chapters cover sound, syntax, meaning, variation, change, transmission, acquisition and signed languages. Use the [schedule](courses/LING-101-foundations/schedule.md) to pair readings with lectures.
 
-In Chapter 2, five sections cover segmentation, word formation, and allomorphy. The written assignment asks you to distinguish two explanations that fit the same observations. Compare your argument with the model analysis and revise it. The software checks short answers only. It cannot evaluate the quality of an argument.
+Write your analysis before opening each model answer. The final examination includes six problems, a scoring guide and a revision assignment. Choose **Download written work** on the examination page to keep a copy of your responses. This shorter independent route does not reproduce the full university workload or provide instructor feedback.
 
 The workbook and some self-check guides are AI-written materials without external academic review. They are separate from the university materials. Your browser stores drafts and exercise progress locally. Clearing site data removes them.
 

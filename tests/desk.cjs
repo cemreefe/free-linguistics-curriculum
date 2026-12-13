@@ -40,6 +40,8 @@ const { resolve } = require('node:path');
         if (answer === 'toe-s') await page.reload();
         else await page.click('#practice .action');
       }
+      await page.waitForSelector('#draft');
+      await page.click('nav a[href="#desk"]');
       await page.waitForSelector('.line');
       assert.match(await page.innerText('.line small'), /5 of 5/);
       await page.clock.setFixedTime(new Date(Date.now()+90000000));
@@ -59,6 +61,38 @@ const { resolve } = require('node:path');
       await page.reload();
       assert.equal(await page.inputValue('#draft'), 'Two analyses');
       assert.equal(await page.inputValue('#revision'), 'The vowel rule');
+      await page.click('a[href="#phonetics"]');
+      for (const id of ['phonetics','phonology','constituents','dependencies','semantics','pragmatics','variation','history','transmission','acquisition','sign']) {
+        await page.fill('textarea#'+id, 'Written response: '+id);
+        if (id === 'phonetics') {
+          for (const b of await page.locator('[data-tone]').all()) await b.click();
+          await page.waitForSelector('figure small:not(:empty)');
+          assert.match(await page.innerText('figure small'), /Selected/);
+        }
+        for (const s of await page.locator('article section').all()) {
+          const results = [];
+          for (const b of await s.locator('button').all()) {
+            await b.click();
+            results.push(await s.locator('[role=status]').innerText());
+          }
+          assert.equal(results.filter(t => t.startsWith('Correct.')).length, 1);
+          assert(!results.join('').includes('undefined'));
+        }
+        await fit();
+        await page.click('article a.action');
+      }
+      await page.fill('#exam0','Exam response');
+      await page.fill('#essay','Revised response');
+      await page.reload();
+      assert.equal(await page.inputValue('#essay'), 'Revised response');
+      await fit();
+      const download = page.waitForEvent('download');
+      await page.click('#export');
+      const work = require('node:fs').readFileSync(await (await download).path(),'utf8');
+      assert.equal(work.match(/Written response:/g).length,11);
+      assert(work.includes('The head is route.') && work.includes('Revised response'));
+      await page.click('nav a[href="#desk"]');
+      await page.waitForSelector('.hero a[href="#final"]');
       assert.deepEqual(errors, []);
       console.log('Offline study and reviews passed:', width);
     }

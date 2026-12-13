@@ -22,7 +22,7 @@ function assignment() {
     <p>The new nouns separate the properties. The vowel rule predicts <i>lin-et</i> and <i>tup-ot</i>. The consonant rule predicts <i>lin-ot</i> and <i>tup-et</i>. The observations contradict both predictions of the consonant rule. The vowel rule accounts for all six pairs.</p>
     <p>Every root contains just one vowel. We cannot tell whether the first or last vowel controls the suffix in a longer word. A root such as <i>milun</i> would distinguish those accounts: <i>milun-et</i> under first-vowel control, <i>milun-ot</i> under last-vowel control.</p>
     <p>Check your draft for explicit boundaries, two rules, four predictions and a limit on your conclusion. Revise any claim that goes beyond the evidence. This comparison is for self-assessment, not a grade.</p></details>
-    <p><a href="#desk">Return to contents</a></p></article>`;
+    <p>${link("phonetics", "Continue to phonetics")}</p><p><a href="#desk">Return to contents</a></p></article>`;
   for (const field of main.querySelectorAll('textarea')) {
     field.value = state[field.id] || '';
     field.oninput = () => { state[field.id] = field.value; save(); };
