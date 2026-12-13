@@ -1,0 +1,27 @@
+id: mit-24-952-spring-2007
+title: 24.952 Advanced Syntax
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.952'
+term: Spring 2007
+language: en
+url: https://ocw.mit.edu/courses/24-952-advanced-syntax-spring-2007/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- DEPTH-2
+note: Locality, movement, ellipsis. Explicitly follows 24.951.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-952-advanced-syntax-spring-2007/24.952-spring-2007.zip
+  sha256: beb7a37498fb71a20c7a85557d9c23317bf6b9650355c3d32fd6d5cf8b9d14a8
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

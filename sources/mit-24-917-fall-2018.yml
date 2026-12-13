@@ -1,0 +1,28 @@
+id: mit-24-917-fall-2018
+title: '24.917 Conlangs: How to Construct a Language'
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.917'
+term: Fall 2018
+language: en
+url: https://ocw.mit.edu/courses/24-917-conlangs-how-to-construct-a-language-fall-2018/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-101
+- LING-301
+note: Building a language forces every typological choice into the open. An unusually good
+  way to consolidate the foundation stage.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-917-conlangs-how-to-construct-a-language-fall-2018/24.917-fall-2018.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

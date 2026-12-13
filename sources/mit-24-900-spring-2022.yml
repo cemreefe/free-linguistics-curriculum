@@ -1,0 +1,28 @@
+id: mit-24-900-spring-2022
+title: 24.900 Introduction to Linguistics
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.900'
+term: Spring 2022
+language: en
+url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-101
+note: Norvin Richards. Video lectures, 26 slide decks, 5 problem sets, 4 papers. The spine
+  of the foundation stage.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/24.900-spring-2022.zip
+  sha256: a1d4e991899ca243d228bbebac71d682b013d5d52e33d352209c17d1720e4686
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

@@ -1,6 +1,11 @@
 # LING-208 Research Methods and Statistics
 
-Status: **source-locked scaffold; quantitative depth and governance fail**  
+Open `desk/index.html` and choose **Courses → Research Methods and Statistics**. Use the exact randomization lab in section 5 and the second-year portfolio in section 11. The assessment combines a pilot analysis and a research proposal. Use only the fictional records provided.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 5**
 

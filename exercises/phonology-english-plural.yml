@@ -1,0 +1,50 @@
+id: phonology-english-plural
+title: The English plural, and why order matters
+module: LING-103
+skill: phonology
+kind: phonology.rules
+level: introductory
+brief: 'The English plural suffix has three surface shapes: [s], [z] and [ɪz].
+
+  Posit a *single* underlying suffix and derive all three.
+
+
+  You will need two rules. When you have them, look at what the checker says about
+
+  ordering — this dataset is the standard demonstration that two rules can be
+
+  *crucially ordered*, meaning the analysis only works one way round. Try
+
+  reversing them and see which form breaks.
+
+
+  Transcriptions are General American.'
+answer_template: "rules:\n  - \"Epenthesis: ... \"\n  - \"Devoicing: ... \"\n"
+data:
+- underlying: kætz
+  surface: kæts
+  gloss: cats
+- underlying: dɔɡz
+  surface: dɔɡz
+  gloss: dogs
+- underlying: bʊkz
+  surface: bʊks
+  gloss: books
+- underlying: kɪdz
+  surface: kɪdz
+  gloss: kids
+- underlying: bʌsz
+  surface: bʌsɪz
+  gloss: buses
+- underlying: bʌzz
+  surface: bʌzɪz
+  gloss: buzzes
+- underlying: dɪʃz
+  surface: dɪʃɪz
+  gloss: dishes
+- underlying: mɪθz
+  surface: mɪθs
+  gloss: myths
+- underlying: bɔjz
+  surface: bɔjz
+  gloss: boys

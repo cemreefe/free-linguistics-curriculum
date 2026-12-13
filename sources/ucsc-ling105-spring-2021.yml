@@ -1,0 +1,24 @@
+id: ucsc-ling105-spring-2021
+title: LING 105 Morphology
+kind: course
+institution: University of California, Santa Cruz
+course_code: LING 105
+term: Spring 2021
+language: en
+url: https://babel.ucsc.edu/~hank/
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-104
+- LING-203
+note: Handouts and a large set of morphological analysis problems (Swahili, Turkish, Chamorro,
+  German, Esperanto). Several ship with answer keys, which is rare and makes them the best
+  starting data for the morphology checker.
+acquisition:
+  method: manual
+  instructions: scripts/fetch-ucsc-ling105.sh mirrors the public directory.
+extract:
+  include:
+  - '**/*.pdf'
+  into: ''

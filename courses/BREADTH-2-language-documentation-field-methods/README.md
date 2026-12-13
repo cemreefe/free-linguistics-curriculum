@@ -1,6 +1,11 @@
 # BREADTH-2 Language Documentation and Field Methods
 
-Status: **source-locked scaffold; consultant, ethics, governance, and delivery fail**  
+Open `desk/index.html` and choose **Courses → Language Documentation and Field Methods**. Repair a timed transcript in section 4 and use it to build a lexicon, a grammar sketch and a reading edition. Work only with the fictional records provided. The simulation does not replace supervised fieldwork or authorize data collection.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 6**
 

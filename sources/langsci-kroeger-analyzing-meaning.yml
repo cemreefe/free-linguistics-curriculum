@@ -1,0 +1,27 @@
+id: langsci-kroeger-analyzing-meaning
+title: 'Analyzing Meaning: An Introduction to Semantics and Pragmatics (3rd edition)'
+kind: textbook
+authors:
+- Paul R. Kroeger
+publisher: Language Science Press
+year: 2022
+language: en
+url: https://langsci-press.org/catalog/book/359
+licence:
+  name: CC BY-SA 4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+  redistributable: true
+modules:
+- LING-106
+- LING-205
+note: A complete, openly licensed semantics and pragmatics textbook with exercises. Carries
+  LING-106 on its own.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/record/6855854/files/359.pdf?download=1
+    as: analyzing-meaning.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

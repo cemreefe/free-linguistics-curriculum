@@ -1,0 +1,27 @@
+id: mit-24-946-fall-2004
+title: 24.946 Linguistic Theory and the Japanese Language
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.946'
+term: Fall 2004
+language: en
+url: https://ocw.mit.edu/courses/24-946-linguistic-theory-and-the-japanese-language-fall-2004/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-301
+- LING-204
+note: Theory tested against a non-European language in depth. Pairs with the typology module.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-946-linguistic-theory-and-the-japanese-language-fall-2004/24.946-fall-2004.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

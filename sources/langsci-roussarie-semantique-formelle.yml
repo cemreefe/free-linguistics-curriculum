@@ -1,0 +1,26 @@
+id: langsci-roussarie-semantique-formelle
+title: 'Sémantique formelle, Volume 1: Introduction à la grammaire de Montague'
+kind: textbook
+authors:
+- Laurent Roussarie
+publisher: Language Science Press
+year: 2017
+language: fr
+url: https://langsci-press.org/catalog/book/143
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-205
+note: Montague grammar in French — the classical route into compositional semantics, which
+  the Anglophone textbooks now mostly skip.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/api/records/1000504/files/main.pdf/content
+    as: semantique-formelle.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

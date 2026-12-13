@@ -1,49 +1,37 @@
-# Source assessment inventory
+# LING-106 assessments
 
-## Weighting and forms
+These are the actual assessments published for Stanford LINGUIST 130A Winter 2025.
+The project links to the authoritative copies instead of creating substitutes.
 
-The Stanford syllabus assigns:
+## Assignments — 60% in the source course
 
-- **15% participation** through in-class exercises;
-- **60% readings and associated assignments**; and
-- **25% midterm plus final examination or final project**.
+- Assignment 1 (due Jan 21): [assignment-01-01-07.md](problem-sets/assignment-01-01-07.md)
+  Entailment, semantics of proper names, compositionality.
+- Assignment 2 (due Jan 28): [assignment-02-01-21.md](problem-sets/assignment-02-01-21.md)
+  Adjectives, semantic composition, compounds.
+- Assignment 3 (due Feb 4): [assignment-03-01-28.md](problem-sets/assignment-03-01-28.md)
+  Semantic composition, semantic grammar in Python.
+- Assignment 4 (due Feb 11): [assignment-04-02-04.md](problem-sets/assignment-04-02-04.md)
+  Quantifier properties.
+- Assignment 5 (due Feb 25): [assignment-05-02-18.md](problem-sets/assignment-05-02-18.md)
+  Implicature, presupposition.
+- Assignment 6 (due Mar 4): [assignment-06-02-25.md](problem-sets/assignment-06-02-25.md)
+  Vagueness, speech acts.
+- Assignment 7 (due Mar 11): [assignment-07-03-04.md](problem-sets/assignment-07-03-04.md)
+  Swearing, final topics.
 
-The assignment category contains a two-point syllabus quiz and seven ten-point
-assignments. The syllabus does not publish separate weights for the midterm and
-final inside their 25% category.
+## Exams — 40% in the source course
 
-## Published authentic tasks
+- Midterm Exam (due Feb 18): [exam-01-02-11.md](assessments/exam-01-02-11.md)
+- Final Exam (due Mar 20): [exam-02-03-11.md](assessments/exam-02-03-11.md)
 
-All seven assignments, the midterm, the final examination, and four-page project
-guidance are public. They assess natural examples, entailment, adjective classes,
-formal composition, Python semantic grammar, compounds, quantifiers,
-monotonicity, implicature, presupposition, context dependence, speech acts, and
-evidence-based applications. Questions carry points and often state expected
-response length or reasoning.
+## Final Project
 
-The optional project offers a 5–7 page essay, pilot experimental design, original
-documented corpus, or computational implementation. It has three proposal stages
-embedded in assignments 5–7. Human experimentation is a design-only option in
-the brief; no participant study may be run locally without ethics approval.
+- Final Project (due Mar 11): [project--02-13.md](assessments/project--02-13.md)
+  Open-ended research project with guidance document.
 
-## Practice and feedback evidence
+## Self-study status
 
-The public section page includes exercises and solved versions for set theory,
-compounds, composition, implicature, presupposition, vagueness, and speech acts,
-plus a practice midterm with solutions and a practice final. In the source
-delivery, teaching staff, section, Ed discussion, office hours, and Canvas grades
-supported feedback.
-
-## Unresolved conditions
-
-- no analytic marking rubric is public;
-- summative answers and marked exemplars are not public;
-- the source wording around the optional project, assignments 5–7, and final
-  examination needs authoritative reconciliation;
-- participation depends on a live class;
-- no local marker, feedback route, moderation, or reassessment process exists;
-  and
-- tasks using private natural examples or human data need ethical/privacy review.
-
-The authentic assessment evidence is unusually strong, but the module gate
-remains **partial** until these conditions are resolved.
+All assignments, exams, and project materials are available locally.
+The project does not provide official solutions or grading.
+See [schedule.md](schedule.md) for the complete assessment timeline.

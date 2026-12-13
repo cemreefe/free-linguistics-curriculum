@@ -1,0 +1,25 @@
+id: olympiad-iol
+title: International Linguistics Olympiad — problems and solutions
+kind: problems
+language: mul
+url: https://www.ioling.org/problems/
+licence:
+  name: © the competition and problem authors; free to use for study, not to republish
+  redistributable: false
+modules:
+- LING-101
+- LING-103
+- LING-104
+- LING-105
+- LING-206
+- LING-301
+note: Every IOL problem since 2003 with official solutions, in many languages. These are self-contained
+  analysis problems on languages you have never seen, and — crucially — they are published
+  *with* the reasoning, which almost no university problem set is.
+acquisition:
+  method: manual
+  instructions: 'Open https://www.ioling.org/problems/ and download the years you want into
+
+    .sources/olympiad-iol/ . Problems come with official solutions; work the
+
+    problem fully before opening one.'

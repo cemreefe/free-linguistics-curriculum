@@ -1,0 +1,25 @@
+id: data-universal-dependencies
+title: Universal Dependencies treebanks
+kind: dataset
+language: mul
+url: https://universaldependencies.org/
+licence:
+  name: CC BY-SA 4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+  redistributable: true
+modules:
+- LING-302
+- LING-203
+note: Syntactically annotated corpora in 150+ languages under one annotation scheme. The practical
+  basis for corpus work that is not English-only.
+acquisition:
+  method: manual
+  instructions: "Pick the treebanks for the languages you want rather than cloning all of\
+    \ them.\nBrowse https://universaldependencies.org/ , then:\n  git clone --depth 1 https://github.com/UniversalDependencies/UD_Turkish-IMST\n\
+    into .sources/data-universal-dependencies/ . Licences differ per treebank."
+extract:
+  include:
+  - '**/*.csv'
+  - '**/*.md'
+  into: ''
+  flatten: false

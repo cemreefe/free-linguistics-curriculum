@@ -1,0 +1,26 @@
+id: mit-24-947-spring-2013
+title: 24.947 Language Disorders in Children
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.947'
+term: Spring 2013
+language: en
+url: https://ocw.mit.edu/courses/24-947-language-disorders-in-children-spring-2013/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-207
+note: Clinical and developmental evidence bearing on linguistic theory.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-947-language-disorders-in-children-spring-2013/24.947-spring-2013.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

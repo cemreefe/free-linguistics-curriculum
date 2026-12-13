@@ -1,6 +1,11 @@
 # LING-108 Core Issues and Academic Practice
 
-Status: **source-locked scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Core Issues and Academic Practice**. Complete the critique, the oral or written defense and the first-year synthesis. The last section lets you review and export saved writing from LING-101 through LING-108.
+
+The workbook uses an independent teaching order and fictional study reports. It is AI-written and has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 4**
 

@@ -1,0 +1,27 @@
+id: oer-openintro-statistics
+title: OpenIntro Statistics (4th edition)
+kind: textbook
+authors:
+- David Diez
+- Mine Çetinkaya-Rundel
+- Christopher Barr
+year: 2019
+language: en
+url: https://www.openintro.org/book/os/
+licence:
+  name: CC BY-SA 4.0
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+  redistributable: true
+modules:
+- LING-208
+note: Statistics with full solutions and openly licensed datasets — the answer-key property
+  is what makes it usable without a tutor. Do it before, not after, reading experimental papers.
+acquisition:
+  method: files
+  files:
+  - url: https://www.openintro.org/book/os/
+    as: openintro-landing.html
+extract:
+  include:
+  - '*.html'
+  into: ''

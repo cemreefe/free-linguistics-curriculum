@@ -1,0 +1,23 @@
+id: kyoto-ocw-japanese-linguistics
+title: Introduction to Japanese Linguistics
+kind: course
+institution: Kyoto University OpenCourseWare
+language: ja
+url: https://ocw.kyoto-u.ac.jp/en/course/
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-301
+- LING-203
+note: Japanese linguistics taught in Japan. Pairs with MIT 24.946 — reading the same language
+  described from inside and outside its own tradition is one of the more instructive things
+  available for free.
+acquisition:
+  method: manual
+  instructions: 'Open https://ocw.kyoto-u.ac.jp/en/course/ and follow the platform''s own
+    enrolment or download route.
+
+    These platforms stream rather than publish archives; nothing here is
+
+    redistributed, and free registration may be required.'

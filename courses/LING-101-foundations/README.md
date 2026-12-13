@@ -1,8 +1,23 @@
 # LING-101 Foundations of Linguistics
 
-Status: **source-faithful scaffold**
+Study how linguists use evidence to explain speech sounds, word structure,
+sentence structure, and meaning. No previous study of linguistics is necessary.
 
-Degree-parity gate: **fail — not yet delivery-ready**
+## First week
+
+Open `desk/index.html` in a browser and read Chapter 1, *Evidence and explanation*.
+Write your analysis before reading the model answer.
+
+For the accompanying lectures, start with the introduction in [MIT 24.900](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/).
+Then watch Morphology I. Choose a pair of related words from the lecture.
+Write down what changes in form and what changes in meaning. Test your proposed
+boundary on a second pair.
+
+For additional practice, continue to Chapter 2 in the same browser.
+The [morphology workbook](../../README.md#offline-study-ling-101)
+includes a written assignment and a model analysis. Use the
+[self-check guide](guides/self-check-guide.md) for the supplied-data exercises.
+Skip assignments that require recruiting a speaker.
 
 ## Primary course
 
@@ -20,7 +35,7 @@ MIT and Professor Richards do not sponsor, endorse, or maintain this project.
 
 ## What is preserved
 
-The scaffold preserves the source course's:
+The course plan follows the source course's:
 
 - 26-session sequence;
 - morphology, phonetics, phonology, syntax, and semantics core;
@@ -30,36 +45,17 @@ The scaffold preserves the source course's:
 - three substantial writing assignments and final revision; and
 - original 40% problem-set / 60% paper assessment balance.
 
-No replacement textbook, generated lecture, generated exercise, or generated
-solution has been introduced.
+The project developed the workbook separately from MIT. The workbook uses AI-written
+instruction and has not received external academic review. For the full source
+sequence and materials, use the [MIT course site](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/).
 
-MIT's source syllabus gives a course description but does not enumerate
-measurable learning outcomes. Current exact-credit
-[Southampton LING1001](https://www.southampton.ac.uk/courses/2026-27/modules/ling1001)
-now supplies a real Level 4 outcome control for structural analysis: learners
-identify and transcribe sounds, analyse words, phrases, sentences and meaning,
-use IPA and tree diagrams, apply theory to data, present and synthesise evidence,
-and write coherent referenced arguments. Those outcomes are not copied as if
-MIT had published them, and they do not cover every late MIT topic. The outcome
-gate is therefore partial pending expert approval of the combined scope.
+## Independent study and feedback
 
-## Use the course
-
-1. Download the exact offline package from MIT, or run:
-
-   ```sh
-   bash scripts/fetch-mit-24-900.sh
-   ```
-
-2. Follow [the 13-week schedule](schedule.md), which groups the original 26
-   sessions into two sessions per week without changing their order.
-3. Use MIT's [lecture notes](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-notes/)
-   and [lecture videos](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-videos/).
-4. Complete the work listed in [the assessment guide](assessments.md).
-
-The MIT course originally included a weekly recitation. A genuinely equivalent
-self-study replacement has not yet been sourced and is recorded as a gap rather
-than fabricated here.
+The [schedule](schedule.md) pairs 13 workbook chapters with MIT lecture topics.
+Each chapter has a written analysis and a model response. The last chapter leads
+to a cumulative examination. Use its revision criteria to identify weaknesses,
+then export your work. The workbook cannot grade prose, assess speech production,
+or replace weekly discussion with an instructor.
 
 The source workload supports a 15-credit / 150-hour planning value, but its missing
 recitation and feedback cannot be counted as delivered. See the
@@ -80,8 +76,7 @@ articles and external tools remain linked from MIT's
 An independently licensed supplement is also available: Catherine Anderson,
 Bronwyn Bjorkman, Derek Denis, Julianne Doner, Margaret Grant, Nathan Sanders, and
 Ai Taniguchi, [*Essentials of Linguistics*, second edition](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/)
-(eCampusOntario, CC BY-NC-SA 4.0). It is not yet assigned to particular weeks;
-doing so would be a curricular adaptation requiring academic review.
+(eCampusOntario, CC BY-NC-SA 4.0). Chapter 5 offers additional reading on morphology.
 
 ## Important fieldwork gate
 

@@ -1,0 +1,30 @@
+id: langsci-neacsu-olympiad-training
+title: 'Linguistics Olympiad: Training Guide'
+kind: textbook
+authors:
+- Vlad A. Neacșu
+publisher: Language Science Press
+year: 2024
+language: en
+url: https://langsci-press.org/catalog/book/420
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-101
+- LING-104
+- LING-103
+- LING-105
+note: 'Method for solving analytic linguistics problems from scratch. Pairs directly with
+  the olympiad archives: the guide teaches the technique, the archives supply problems with
+  published solutions.'
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/records/10947862/files/420-neacsu-2024.pdf?download=1
+    as: olympiad-training-guide.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

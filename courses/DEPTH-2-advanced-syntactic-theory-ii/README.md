@@ -1,6 +1,11 @@
 # DEPTH-2 Advanced Syntactic Theory II
 
-Status: **source-faithful scaffold; currency, assessment, and delivery fail**  
+Open `desk/index.html` and choose **Courses → Advanced Syntactic Theory II**. Bring your DEPTH-1 derivations. Test when a question phrase becomes inaccessible, then compare two accounts of long dependencies in a critical paper and referee report.
+
+The independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 6**
 

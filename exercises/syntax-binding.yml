@@ -1,0 +1,26 @@
+id: syntax-binding
+title: Binding theory and c-command
+module: LING-105
+skill: syntax
+kind: syntax.binding
+level: intermediate
+brief: 'Draw trees and assign indices for the anaphors and pronouns. The checker
+evaluates Principles A, B and C and compares with the attested grammaticality
+judgements — a wrong tree announces itself as a mismatch.
+
+Use underscore notation on terminals: John_i, himself_i.
+'
+data:
+- sentence: "John_i likes himself_i"
+  grammatical: true
+  tree: "[TP [DP John_i] [T' [T does] [VP [DP John_i] [V likes] [DP himself_i]]]]"
+- sentence: "He_i likes John_i"
+  grammatical: true
+  tree: "[TP [DP he_i] [T' [T does] [VP [DP he_i] [V likes] [DP John_i]]]]"
+- sentence: "*Himself_i likes John_i"
+  grammatical: false
+  tree: "[TP [DP himself_i] [T' [T does] [VP [DP himself_i] [V likes] [DP John_i]]]]"
+- sentence: "*John_i likes him_i"
+  grammatical: false
+  tree: "[TP [DP John_i] [T' [T does] [VP [DP John_i] [V likes] [DP him_i]]]]"
+answer_template: "trees:\n  \"John_i likes himself_i\": \"[TP ...]\"\n"

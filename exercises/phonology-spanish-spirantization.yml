@@ -1,0 +1,48 @@
+id: phonology-spanish-spirantization
+title: Spanish spirantisation
+module: LING-103
+skill: phonology
+kind: phonology.rules
+level: introductory
+brief: 'Spanish /b d ɡ/ have stop and fricative realisations. Work out the
+
+  conditioning environment and write one rule covering all three.
+
+
+  The data here is restricted to the clearest environment. Real Spanish
+
+  spirantisation also applies after several other continuants, and /d/ behaves
+
+  differently after /l/ — worth reading up once you have this much working.'
+answer_template: "rules:\n  - \"Spirantisation: ... -> ... / ... _ ...\"\n"
+data:
+- underlying: lobo
+  surface: loβo
+  gloss: wolf
+- underlying: dedo
+  surface: deðo
+  gloss: finger
+- underlying: laɡo
+  surface: laɣo
+  gloss: lake
+- underlying: bota
+  surface: bota
+  gloss: boot
+- underlying: donde
+  surface: donde
+  gloss: where
+- underlying: teŋɡo
+  surface: teŋɡo
+  gloss: I have
+- underlying: kabra
+  surface: kaβra
+  gloss: goat
+- underlying: nada
+  surface: naða
+  gloss: nothing
+- underlying: aɡwa
+  surface: aɣwa
+  gloss: water
+- underlying: bino
+  surface: bino
+  gloss: wine

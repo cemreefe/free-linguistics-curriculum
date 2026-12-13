@@ -1,0 +1,27 @@
+id: ref-leipzig-glossing-rules
+title: The Leipzig Glossing Rules
+kind: reference
+authors:
+- Max Planck Institute for Evolutionary Anthropology
+- Department of Linguistics
+language: en
+url: https://www.eva.mpg.de/lingua/resources/glossing-rules.php
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-108
+- LING-104
+- LING-203
+- BREADTH-2
+note: The conventions for interlinear glossed text. Ten pages, and the difference between
+  data a linguist can read and data they cannot.
+acquisition:
+  method: files
+  files:
+  - url: https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf
+    as: leipzig-glossing-rules.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

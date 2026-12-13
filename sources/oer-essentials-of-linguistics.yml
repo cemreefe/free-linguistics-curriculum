@@ -1,0 +1,38 @@
+id: oer-essentials-of-linguistics
+title: Essentials of Linguistics (2nd edition)
+kind: textbook
+authors:
+- Catherine Anderson
+- Bronwyn Bjorkman
+- Derek Denis
+- Julianne Doner
+- Margaret Grant
+- Nathan Sanders
+- Ai Taniguchi
+year: 2022
+language: en
+publisher: eCampusOntario
+url: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-101
+- LING-102
+- LING-103
+- LING-104
+- LING-105
+- LING-106
+- LING-107
+note: The best openly licensed general introduction, and unusually good on signed languages
+  and on the ethics of linguistic work. Read it alongside MIT 24.900 rather than after it.
+acquisition:
+  method: manual
+  instructions: 'Read online at the URL above. The Pressbooks toolbar offers PDF and EPUB
+
+    export; the site blocks scripted downloads, so take the export by hand.
+
+    Save it under .sources/oer-essentials-of-linguistics/ if you want `flc
+
+    extract` to pick it up.'

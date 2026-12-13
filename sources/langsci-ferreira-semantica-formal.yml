@@ -1,0 +1,26 @@
+id: langsci-ferreira-semantica-formal
+title: Curso de Semântica Formal
+kind: textbook
+authors:
+- Marcelo Ferreira
+publisher: Language Science Press
+year: 2019
+language: pt
+url: https://langsci-press.org/catalog/book/200
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-205
+note: Formal semantics in Portuguese. A genuinely different route into the same material,
+  and worth reading even in translation for its exercise sets.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/api/records/2600163/files/final.pdf/content
+    as: curso-de-semantica-formal.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

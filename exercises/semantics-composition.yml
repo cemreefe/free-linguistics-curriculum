@@ -1,0 +1,25 @@
+id: semantics-composition
+title: Compositional semantics over a tree
+module: LING-205
+skill: semantics
+kind: semantics.composition
+level: intermediate
+brief: 'Give a lexicon that composes correctly over the given trees. The checker
+runs Functional Application and Predicate Modification bottom-up and reports
+the rule used at each node — so you see exactly where a type mismatch happens.
+
+Types: e (entities), t (truth values).
+'
+signature:
+  JOHN: e
+  MARY: e
+  SMILE: "<e,t>"
+  LOVE: "<e,<e,t>>"
+data:
+- sentence: "John smiles"
+  tree: "[S [DP John_e] [VP smiles_<e,t>]]"
+  equivalent_to: "SMILE(JOHN)"
+- sentence: "Mary loves John"
+  tree: "[S [DP Mary_e] [VP [V loves_<e,<e,t>>] [DP John_e]]]"
+  equivalent_to: "LOVE(JOHN)(MARY)"
+answer_template: "lexicon:\n  John_e: \"...\"\n  Mary_e: \"...\"\n  smiles_<e,t>: \"...\"\n  loves_<e,<e,t>>: \"...\"\n"

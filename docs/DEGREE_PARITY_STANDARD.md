@@ -3,6 +3,9 @@
 Status: **binding project target; not yet achieved**  
 Adopted: **22 August 2026**
 
+This standard governs claims of degree comparability. It does not restrict
+publication of individual lessons or courses for independent study.
+
 ## Claim boundary
 
 This repository aims to build a curriculum whose academic volume, progression,

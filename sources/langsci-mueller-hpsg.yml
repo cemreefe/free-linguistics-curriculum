@@ -1,0 +1,26 @@
+id: langsci-mueller-hpsg
+title: 'Head-Driven Phrase Structure Grammar: Eine Einführung (4. Auflage)'
+kind: textbook
+authors:
+- Stefan Müller
+publisher: Language Science Press
+year: 2026
+language: de
+url: https://langsci-press.org/catalog/book/535
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- DEPTH-1
+note: HPSG from the inside, in German. The main non-transformational alternative to the MIT
+  depth sequence.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/records/20538149/files/535-M%C3%BCller-2026.pdf?download=1
+    as: hpsg-einfuehrung.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

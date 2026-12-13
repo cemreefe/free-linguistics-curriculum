@@ -1,0 +1,26 @@
+id: langsci-freitas-santos-aquisicao
+title: A aquisição de língua materna e não materna
+kind: textbook
+authors:
+- Maria João Freitas
+- Ana Lúcia Santos
+publisher: Language Science Press
+year: 2017
+language: pt
+url: https://langsci-press.org/catalog/book/160
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-207
+note: Language acquisition in Portuguese, with data from Portuguese rather than English.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/api/records/889261/files/final.pdf/content
+    as: aquisicao.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

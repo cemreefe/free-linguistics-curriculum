@@ -1,0 +1,29 @@
+id: langsci-mueller-grammatical-theory
+title: 'Grammatical Theory: From Transformational Grammar to Constraint-Based Approaches'
+kind: textbook
+authors:
+- Stefan Müller
+publisher: Language Science Press
+year: 2023
+language: en
+url: https://langsci-press.org/catalog/book/380
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-105
+- LING-204
+- DEPTH-1
+note: A 1000-page comparative survey of syntactic frameworks. The best free answer to 'why
+  this theory and not that one', and the reason to read it alongside MIT's minimalist courses
+  rather than instead of them.
+acquisition:
+  method: files
+  files:
+  - url: https://zenodo.org/record/7628029/files/380-M%C3%BCller-2023.pdf?download=1
+    as: grammatical-theory.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''

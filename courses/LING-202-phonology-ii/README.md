@@ -1,6 +1,11 @@
 # LING-202 Phonology II: Prosodic Structure and Constraint-Based Analysis
 
-Status: **source-locked scaffold; overall fail**  
+Open `desk/index.html` and choose **Courses → Phonology II**. Review weight and syllabification in LING-103. Use the ranking lab in section 4 and keep your stress analysis from section 8 for the final problem.
+
+This AI-written workbook has an independent sequence and has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 5**
 

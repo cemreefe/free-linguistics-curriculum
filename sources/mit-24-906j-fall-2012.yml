@@ -1,0 +1,27 @@
+id: mit-24-906j-fall-2012
+title: 24.906J Linguistic Studies of Bilingualism
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: 24.906J
+term: Fall 2012
+language: en
+url: https://ocw.mit.edu/courses/24-906j-linguistic-studies-of-bilingualism-fall-2012/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-107
+- LING-207
+note: Bilingualism, code-switching, and heritage-language grammar.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-906j-linguistic-studies-of-bilingualism-fall-2012/24.906j-fall-2012.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

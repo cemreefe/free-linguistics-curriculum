@@ -1,0 +1,23 @@
+id: data-glottolog
+title: Glottolog
+kind: dataset
+language: mul
+url: https://glottolog.org/
+licence:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistributable: true
+modules:
+- LING-301
+- LING-206
+note: Genealogical classification and bibliography for every known language. Needed to say
+  what a language family is before claiming anything about one.
+acquisition:
+  method: archive
+  url: https://github.com/glottolog/glottolog/archive/refs/heads/master.zip
+extract:
+  include:
+  - '**/*.csv'
+  - '**/*.md'
+  into: ''
+  flatten: false

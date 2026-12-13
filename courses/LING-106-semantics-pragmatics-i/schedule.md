@@ -1,27 +1,15 @@
-# Source teaching sequence
+# LING-106 independent study schedule
 
-Status: **complete source order; no local teaching claim**
+Open `desk/index.html` and choose **Courses → Semantics and Pragmatics I**.
+This sequence groups topics for independent work. It is not the original
+[Stanford calendar](https://web.stanford.edu/class/linguist130a/).
 
-Stanford's Winter 2025 page records two meetings per week across ten weeks:
+- **Sections 1–2:** Construct counterexamples and calculate extensions. Keep one counterexample to an inference involving an adjective.
+- **Sections 3–4:** Compare compound structures. Calculate the truth of a transitive sentence by applying the object before the subject.
+- **Section 5:** Use the scope laboratory. Record each matrix before clearing the display. Write the midterm analysis without consulting the solution.
+- **Sections 6–7:** Compare speaker knowledge with listener inference. Calculate how a change in prior probability affects reference.
+- **Sections 8–9:** Test an inference under negation and in a conditional. Compare fixed and variable thresholds.
+- **Section 10:** Separate the act a speaker performs from the effect on the listener.
+- **Section 11:** Allow two hours for the final examination. Mark your reasoning against the model and revise the least supported answer.
 
-| Week | Source meetings and materials | Source assessment issued/due |
-| ---: | --- | --- |
-| 1 | Course overview, entailment, proper names, perspectives on meaning | Assignment 1 and syllabus quiz issued |
-| 2 | Compositionality; adjectives and semantic composition | Assignment 1 due |
-| 3 | Compounds and limits of compositionality | Assignment 2 |
-| 4 | Semantic composition; semantic grammar in Python; four screencasts | Assignment 3 |
-| 5 | Quantifier properties; formal analysis of determiners | Assignment 4 |
-| 6 | Introduction to pragmatics | Midterm and project guidance |
-| 7 | Conversational implicature; reference-game results and analysis | Assignment 5 |
-| 8 | Presupposition; diagnosing kinds of meaning | Assignment 6 |
-| 9 | Vagueness and context dependence; speech acts | Assignment 7 |
-| 10 | Speech acts continued; swearing | Final exam distributed; optional final project due in exam period |
-
-The source links topic handouts for all listed areas, with a Python composition
-file and screencasts for selected formal material. The section page adds weekly
-set theory, composition, quantifier, implicature, presupposition, vagueness,
-speech-act, and examination practice; most have solved versions.
-
-Third-party readings are part of the source course's intellectual sequence but
-are not included in the verified archive. The open *Essentials* chapters are
-supplements, not silent substitutes for every excluded reading.
+Export the responses from the course contents. The export contains your writing, not the laboratory controls. See the [assessment inventory](assessments.md) for the separate source-course record.

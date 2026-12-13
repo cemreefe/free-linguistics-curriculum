@@ -1,8 +1,22 @@
-# Downloaded upstream course packages. Fetch scripts verify these separately.
+# Upstream course packages, fetched by `flc fetch`. Never redistributed.
 .sources/
 
-# Local operating-system metadata.
-.DS_Store
+# Readable text derived from .sources/ by `flc extract`. Regenerable; never
+# committed, because most of it is other people's copyrighted teaching material.
+library/
 
-# Temporary research and validation artifacts.
+# Local progress and scratch state.
+.progress.yml
 tmp/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Reference answer files for exercises. These are not part of the curriculum
+# itself — they exist to let `flc check` be tested by the maintainer. Each
+# exercise's brief and data is in `exercises/`, and that is what a learner sees.
+answer*.yml
+
+# OS metadata.
+.DS_Store

@@ -1,6 +1,11 @@
 # LING-106 Semantics and Pragmatics I
 
-Status: **source-faithful scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Semantics and Pragmatics I**. Section 5 includes an interactive model and the midterm problem. Section 11 contains the examination. Export both responses from the course contents.
+
+The independent workbook uses original AI-written examples without external review. It does not reproduce Stanford’s course materials.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 4**
 
@@ -47,6 +52,8 @@ The script fetches only relative `materials/`, `assignments/`, `exams/`, and
 `section/` paths, verifies 48 source-created files against a recorded manifest,
 and stores them in the ignored `.sources/` directory. It deliberately excludes
 third-party readings, Canvas, Ed, Overleaf, and YouTube.
+
+The [workbook schedule](schedule.md) needs no source downloads.
 
 ## Degree-parity gate
 

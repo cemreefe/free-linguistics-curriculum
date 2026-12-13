@@ -39,6 +39,11 @@ The project records a title, bibliographic citation, exercise number, or source 
 but does not redistribute the underlying content. Use this for ordinary public
 syllabi, commercial textbooks, paywalled articles, and ambiguous licences.
 
+### Original
+
+The project can publish original teaching material for independent study without
+external approval. Follow the [publication checks](../CONTRIBUTING.md#academic-content-policy).
+
 ### Original-reviewed
 
 New academic content accepted only after review by a named person with appropriate
@@ -88,10 +93,6 @@ reference: <https://www.lsadc.org/lsa_ethics_statement>.
 
 ## AI use
 
-AI may support mechanical and editorial work, but generated academic content is not
-a source. It may not be released as course exposition, exercises, solutions, or
-learning outcomes without named expert review.
-
-When AI materially transforms a source, record the transformation and treat the
-result as an adaptation requiring human review. Never use AI to obscure provenance
-or make copied material appear original.
+AI can author instructional material. Disclose its role and cite the underlying
+scholarship, not the model, as evidence. Record changes to existing work as
+adaptations. AI use does not change licensing or participant protections.

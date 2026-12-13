@@ -1,0 +1,51 @@
+id: syntax-constituency
+title: Constituency tests
+module: LING-105
+skill: syntax
+kind: syntax.constituency
+level: introductory
+brief: 'For each sentence, draw a tree and answer the constituency claims.
+A claim is a word string that should or should not be a constituent of your
+tree. The checker uses the standard tests: can the string be replaced by a
+pronoun? can it be conjoined? can it be moved? can it stand alone?
+
+A good way to fail this exercise is to make the claims about the *string* the
+tree gives you without checking whether your tree actually produces the
+right structure.
+'
+data:
+- sentence: "The dog barked"
+  claims:
+  - string: "the dog"
+    constituent: true
+    test: "pronoun replacement"
+  - string: "the dog barked"
+    constituent: true
+    test: "stands alone"
+  - string: "dog barked"
+    constituent: false
+    test: "replacement"
+  - string: "dog"
+    constituent: true
+    test: "N is a head"
+- sentence: "The student read the book"
+  claims:
+  - string: "the student"
+    constituent: true
+    test: "pronoun replacement"
+  - string: "the book"
+    constituent: true
+    test: "pronoun replacement"
+  - string: "student read"
+    constituent: false
+    test: "replacement"
+  - string: "read the book"
+    constituent: true
+    test: "stands alone as 'read it'"
+  - string: "student"
+    constituent: true
+    test: "N is a head"
+  - string: "read the student book"
+    constituent: false
+    test: "not contiguous"
+answer_template: "trees:\n  \"The dog barked\": \"[S ...]\"\n  \"The student read the book\": \"[S ...]\"\n"

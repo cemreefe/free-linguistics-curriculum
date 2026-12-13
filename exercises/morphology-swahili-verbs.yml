@@ -1,0 +1,55 @@
+id: morphology-swahili-verbs
+title: Swahili verb morphology
+module: LING-104
+skill: morphology
+kind: morphology.analysis
+level: introductory
+brief: 'Segment these Swahili verb forms, state the morphemes, and give the
+
+  order in which they occur.
+
+
+  The checker will not accept a list of forms: it rebuilds every word from the
+
+  morphemes you declare, and then asks you to **generate** a form that is not in
+
+  the data. An analysis that cannot generate is a description, not an analysis.'
+answer_template: "morphemes:\n  - {gloss: 1SG, form: ni, type: prefix}\n  # ...one entry\
+  \ per morpheme...\nanalysis:\n  - {surface: ninasoma, morphs: \"ni-na-soma\", gloss: \"\
+  1SG-PRES-read\"}\n  # ...one entry per form in the data...\n"
+data:
+- form: ninasoma
+  gloss: 1SG-PRES-read
+- form: unasoma
+  gloss: 2SG-PRES-read
+- form: anasoma
+  gloss: 3SG-PRES-read
+- form: tunasoma
+  gloss: 1PL-PRES-read
+- form: mnasoma
+  gloss: 2PL-PRES-read
+- form: wanasoma
+  gloss: 3PL-PRES-read
+- form: nilisoma
+  gloss: 1SG-PAST-read
+- form: nitasoma
+  gloss: 1SG-FUT-read
+- form: ninapenda
+  gloss: 1SG-PRES-like
+- form: anapenda
+  gloss: 3SG-PRES-like
+- form: tulipenda
+  gloss: 1PL-PAST-like
+- form: watasoma
+  gloss: 3PL-FUT-read
+- form: aliona
+  gloss: 3SG-PAST-see
+- form: tunaona
+  gloss: 1PL-PRES-see
+holdout:
+- form: nitapenda
+  gloss: 1SG-FUT-like
+- form: walisoma
+  gloss: 3PL-PAST-read
+- form: mtaona
+  gloss: 2PL-FUT-see

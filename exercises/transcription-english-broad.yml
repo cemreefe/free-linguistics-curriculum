@@ -1,0 +1,48 @@
+id: transcription-english-broad
+title: Broad transcription of English
+module: LING-102
+skill: transcription
+kind: transcription.ipa
+level: introductory
+brief: 'Transcribe each word in broad IPA, General American.
+
+
+  Aspiration and stress are ignored by the checker, so `kæt` and `kʰæt` both pass;
+
+  everything else is marked segment by segment. Where you get one wrong you will
+
+  be told which *feature* was wrong, not just that the symbol was — and at the end
+
+  you get a profile of the features you miss most often, which is the thing worth
+
+  drilling.
+
+
+  Affricates may be written `dʒ` or `d͡ʒ`.'
+answer_template: "transcriptions:\n  cat: \"\"\n  ship: \"\"\n  thing: \"\"\n  judge: \"\
+  \"\n  measure: \"\"\n  sing: \"\"\n  thought: \"\"\n  choose: \"\"\n  breathe: \"\"\n\
+  \  vision: \"\"\n"
+ignore_features:
+- spread_gl
+- stress
+data:
+- item: cat
+  ipa: kæt
+- item: ship
+  ipa: ʃɪp
+- item: thing
+  ipa: θɪŋ
+- item: judge
+  ipa: d͡ʒʌd͡ʒ
+- item: measure
+  ipa: mɛʒɚ
+- item: sing
+  ipa: sɪŋ
+- item: thought
+  ipa: θɔt
+- item: choose
+  ipa: t͡ʃuz
+- item: breathe
+  ipa: brið
+- item: vision
+  ipa: vɪʒən

@@ -1,0 +1,21 @@
+id: sign-bsl-signbank
+title: BSL SignBank
+kind: dataset
+language: sgn
+url: https://bslsignbank.ucl.ac.uk/
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- BREADTH-1
+note: A lexical database of British Sign Language built from the BSL Corpus, with ID glosses,
+  phonological coding, and video for each sign. The phonological coding is what makes it usable
+  for analysis rather than only for lookup.
+acquisition:
+  method: manual
+  instructions: 'Open https://bslsignbank.ucl.ac.uk/ , accept the terms, and download into
+    .sources/sign-bsl-signbank/ .
+
+    Signed-language video carries identifiable images of real people:
+
+    treat consent and re-use terms as binding, not as boilerplate.'

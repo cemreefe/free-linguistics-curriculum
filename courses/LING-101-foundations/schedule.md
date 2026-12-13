@@ -4,10 +4,15 @@ This is an editorial regrouping of MIT 24.900 Spring 2022's original
 [26-session calendar](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/calendar/).
 No session has been added, removed, or reordered.
 
-Use MIT's [lecture notes](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-notes/)
-and [lecture videos](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-videos/)
-for each numbered session. Videos are unavailable for Sessions 1 and 7; notes are
-available for all sessions.
+Open `desk/index.html` for the independent route. The optional [MIT lectures](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/) cover the same topics in more depth.
+
+- Sessions 1–4: chapters 1–2, evidence and morphology.
+- Sessions 5–10: chapters 3–4, phonetics and phonology.
+- Sessions 11–17: chapters 5–6, phrase structure and dependencies.
+- Sessions 17–21: chapters 7–8, meaning and context.
+- Sessions 22–26: chapters 9–13, one chapter per lecture topic.
+
+Complete the written analysis after each chapter. Use the workbook examination instead of the consultant assignments. The assessment column below describes the original MIT course only.
 
 | Week | Session A | Session B | Original assessment point |
 |---|---|---|---|

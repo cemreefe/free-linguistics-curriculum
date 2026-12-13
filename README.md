@@ -1,100 +1,116 @@
-# Free linguistics curriculum
+# Free Linguistics Curriculum
 
-An attributed, source-led linguistics curriculum assembled from real university
-courses and openly licensed scholarly material.
+Study linguistics from your first analysis of a sentence to an independent research paper. All 23 courses run offline in a browser. No account, software installation, paid textbook or AI service is required.
 
-This project does **not** use generated prose as a substitute for academic course
-design. Its default workflow is to adopt or minimally adapt materials that have
-actually been taught, preserve their reading and assessment structure, and record
-the provenance and licence of every item.
+**[Download the curriculum](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/rebuild/verifiable-curriculum.zip)** · [First year](#first-year) · [Second year](#second-year) · [Third year](#third-year)
 
-## Current status
+## Start here
 
-The repository is in its foundation stage:
+Extract the ZIP and open `desk/index.html`. Start with **Evidence and explanation** in Foundations. No prior study of linguistics is necessary. Use **Courses** to move between workbooks.
 
-- the programme architecture has been benchmarked against six university
-  linguistics curricula and the 2023 QAA Linguistics benchmark;
-- reuse and provenance rules are in place;
-- all 23 module packages have source-faithful, source-locked, or governance
-  scaffolds, including a linked advanced-syntax pathway, dedicated signed-language
-  breadth, field methods, and the honours-project record;
-- a three-level, 360-credit reference architecture is defined; and
-- no module has yet passed academic review or become delivery-ready.
+Consider *The key to the cabinets is missing*. Why does the verb agree with *key* rather than the closer noun *cabinets*? In the first chapter, you compare explanations and design a sentence that makes them predict different results. Later, you use the same method to test claims about unfamiliar languages.
 
-See [the curriculum architecture](docs/CURRICULUM.md),
-[architecture review](docs/ARCHITECTURE_REVIEW.md),
-[degree-parity standard](docs/DEGREE_PARITY_STANDARD.md), current
-[parity audit](docs/PARITY_AUDIT.md), and
-[source-course roadmap](docs/SOURCE_ROADMAP.md). The per-module result is the
-[course completion and gap ledger](docs/COURSE_STATUS.md); the dependency-ordered
-remediation sequence is the [delivery-readiness critical path](docs/DELIVERY_READINESS_PLAN.md).
+![The offline study desk for Foundations of Linguistics](docs/study-desk.png)
 
-The machine-readable structure is in [programme.yml](programme.yml), and the
-benchmark-derived graduate capabilities are in the
-[programme outcome map](docs/PROGRAMME_OUTCOMES.md). Programme assessment
-requirements are tracked in [the assessment map](docs/ASSESSMENT_MAP.md).
+## How to study
 
-## Curriculum shape
+Write your analysis before opening a model answer. Identify the evidence for each step, then find a case your explanation might get wrong. After comparing answers, revise the weakest step. A week later, try the problem again without your notes.
 
-The earlier twelve-course sketch was too small and insufficiently progressive for
-a full-degree comparison. The working target is now:
+Each course ends with a substantial assignment or examination. Keep your first and revised drafts. The final sections of LING-108, LING-208 and LING-399 export a year's writing at a time. **Export regularly.** Drafts stay in the current browser and may disappear if you clear storage, move the folder or switch browsers. Download lab tables separately.
 
-- 360 UK credits / 180 ECTS-equivalent credits;
-- 3,600 notional hours;
-- eight Level 4 foundation modules;
-- eight Level 5 development modules;
-- six Level 6 taught modules, including linked advanced depth; and
-- one 30-credit honours research project.
+The workbooks are original AI-written instruction without external academic review. They do not award credit, reproduce a verified university workload or provide independent grading. Field methods use fictional records. The research project uses published data. Neither route authorizes work with participants or replaces supervision.
 
-These are planning values, not awarded academic credit. A module counts only after
-its real-world source courses, materials, assessments, permissions, workload,
-support, and academic review have been documented.
+## First year
 
-## Start the first course
+[Foundations of Linguistics](courses/LING-101-foundations/README.md) introduces the field in 13 chapters and a six-problem examination. The [schedule](courses/LING-101-foundations/schedule.md) pairs each chapter with optional MIT lectures.
 
-Open [LING-101 Foundations of Linguistics](courses/LING-101-foundations/README.md).
-The guide points directly to MIT's lecture notes, videos, assignments, and readings.
+[Phonetics and Transcription](courses/LING-102-phonetics-transcription/README.md) includes ten independent readings, a waveform exercise and a final practical. The original university materials remain separate.
 
-To download MIT's official offline course package and verify it against the recorded
-SHA-256 digest:
+[Phonology I](courses/LING-103-phonology-i/README.md) asks you to infer sound patterns and defend them against competing explanations. Check individual derivations in the browser, then write two problem sets and a take-home examination.
+
+[Morphology I](courses/LING-104-morphology-i/README.md) examines how words express grammatical relationships. Analyze agreement, case and pronouns. For the final project, design a problem and write the instructor’s solution.
+
+[Syntax I](courses/LING-105-syntax-i/README.md) includes an offline tree editor. Compare two structures for the same sentence, build a small grammar and test its predictions about questions.
+
+[Semantics and Pragmatics I](courses/LING-106-semantics-pragmatics-i/README.md) includes an interactive model of quantifier scope. Use it to construct counterexamples before analyzing a conversation in the final examination.
+
+[Language in Society](courses/LING-107-language-society-discourse-power/README.md) uses fictional service records to examine how language affects institutional decisions. Compare speaker rates, analyze a conversation and write a research paper without collecting personal data.
+
+[Core Issues and Academic Practice](courses/LING-108-core-issues-academic-practice/README.md) closes the first year with a critique, a defense and a paper on language learning. Use the final section to review your writing across all eight courses and export it as a text file. Only responses saved in this browser are available.
+
+## Second year
+
+[Acoustic and Experimental Phonetics](courses/LING-201-acoustic-experimental-phonetics/README.md) begins the second year. Measure a spectrum in the browser, analyze how listeners use competing cues and test whether a claim about aspiration survives a change in measurement method.
+
+[Phonology II](courses/LING-202-phonology-ii/README.md) asks why languages repair syllables in different ways. Compare ranked and weighted constraints in a lab, then test competing explanations for stress on new words.
+
+[Morphosyntactic Analysis](courses/LING-203-morphosyntactic-analysis/README.md) teaches you to write a grammar from a small corpus. Test case marking against competing models, revise your description as new evidence arrives and analyze a second language in the final examination.
+
+[Syntax II](courses/LING-204-syntax-ii/README.md) investigates why some questions can reach across several clauses while others cannot. Test a movement rule, analyze acceptability ratings and compare two explanations of quantifier scope.
+
+[Formal Semantics](courses/LING-205-formal-semantics/README.md) teaches you to calculate truth conditions, search for counterexamples to an inference and explain how beliefs, questions and context affect interpretation.
+
+[Historical Linguistics and Language Change](courses/LING-206-historical-linguistics-language-change/README.md) teaches you to reconstruct earlier forms, test the order of sound changes and distinguish shared ancestry from contact.
+
+[Psycholinguistics](courses/LING-207-psycholinguistics-acquisition-processing/README.md) uses a word recognition lab, speech errors and fictional learning records to test explanations of comprehension, production and acquisition.
+
+[Research Methods and Statistics](courses/LING-208-research-methods-statistics/README.md) closes the second year. Audit a dataset, run an exact randomization test, code interview extracts and defend a research proposal. The final section lets you export your saved writing from all eight second-year courses.
+
+## Third year
+
+[Linguistic Typology and Diversity](courses/LING-301-linguistic-typology-diversity/README.md) begins the third year. Test a word-order claim against 1,582 published language records from the World Atlas of Language Structures. Compare results by region and language family, then defend your own grammar profile.
+
+[Corpus Linguistics](courses/LING-302-corpus-linguistics/README.md) includes a searchable collection of chapters from two Jane Austen novels. Compare word frequencies, inspect each occurrence in context and test whether a difference in wording supports a claim about meaning.
+
+[Linguistics of Sign Languages](courses/BREADTH-1-linguistics-of-sign-languages/README.md) examines signing space, depiction and interaction. Use a timing diagram to inspect simultaneous activity and compare published classifications of question particles and irregular negatives.
+
+[Language Documentation and Field Methods](courses/BREADTH-2-language-documentation-field-methods/README.md) uses a fictional archive. Repair a timed transcript, link dictionary entries to evidence and prepare a reading edition that respects changing permissions.
+
+[Advanced Syntactic Theory I](courses/DEPTH-1-advanced-syntactic-theory-i/README.md) compares accounts of binding, agreement and argument structure. Test how a subject receives Case and defend an analysis of raising and control in an unfamiliar language.
+
+[Advanced Syntactic Theory II](courses/DEPTH-2-advanced-syntactic-theory-ii/README.md) asks when a question phrase can cross a clause boundary. Trace competing derivations and write a referee report on a fictional research note.
+
+[Honours Research Project](courses/LING-399-honours-research-project/README.md) asks whether a word-order association holds within language families. Write two reports, a 5,000–7,000 word paper and a defense. Export your final-year portfolio from the last section.
+
+## Optional: practice in the terminal
+
+The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.
+
+<details>
+<summary>Set up the Python tools on macOS or Linux</summary>
+
+From the repository root, use Python 3.11 or newer:
 
 ```sh
-bash scripts/fetch-mit-24-900.sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install PyYAML
+python flc.py exercises
+python flc.py show morphology-esperanto
 ```
 
-The 24 MB package is unpacked under `.sources/`, which is intentionally ignored by
-Git. Videos remain available from MIT's download page and are not included in the
-offline archive.
+Use the answer format in the prompt. Save your answer as `answer.yml`, then run:
 
-Additional source-faithful scaffolds are
-[LING-102 Phonetics and Transcription](courses/LING-102-phonetics-transcription/README.md),
-[LING-103 Phonology I](courses/LING-103-phonology-i/README.md),
-[LING-104 Morphology I](courses/LING-104-morphology-i/README.md),
-[LING-105 Syntax I](courses/LING-105-syntax-i/README.md),
-[LING-106 Semantics and Pragmatics I](courses/LING-106-semantics-pragmatics-i/README.md),
-[LING-107 Language in Society: Discourse and Power](courses/LING-107-language-society-discourse-power/README.md),
-[LING-108 Core Issues and Academic Practice](courses/LING-108-core-issues-academic-practice/README.md),
-[LING-201 Acoustic and Experimental Phonetics](courses/LING-201-acoustic-experimental-phonetics/README.md),
-[LING-202 Phonology II: Prosodic Structure and Constraint-Based Analysis](courses/LING-202-phonology-ii/README.md),
-[LING-203 Morphosyntactic Analysis](courses/LING-203-morphosyntactic-analysis/README.md),
-[LING-204 Syntax II: Locality and Scope](courses/LING-204-syntax-ii/README.md),
-[LING-205 Formal Semantics](courses/LING-205-formal-semantics/README.md),
-[LING-206 Historical Linguistics and Language Change](courses/LING-206-historical-linguistics-language-change/README.md),
-[LING-207 Psycholinguistics](courses/LING-207-psycholinguistics-acquisition-processing/README.md),
-[LING-208 Research Methods and Statistics](courses/LING-208-research-methods-statistics/README.md),
-[LING-301 Linguistic Typology and Diversity](courses/LING-301-linguistic-typology-diversity/README.md),
-[LING-302 Corpus Linguistics](courses/LING-302-corpus-linguistics/README.md),
-[DEPTH-1 Advanced Syntactic Theory I](courses/DEPTH-1-advanced-syntactic-theory-i/README.md),
-[DEPTH-2 Advanced Syntactic Theory II](courses/DEPTH-2-advanced-syntactic-theory-ii/README.md),
-[BREADTH-1 Linguistics of Sign Languages](courses/BREADTH-1-linguistics-of-sign-languages/README.md), and
-[BREADTH-2 Language Documentation and Field Methods](courses/BREADTH-2-language-documentation-field-methods/README.md).
-The [LING-399 Honours Research Project](courses/LING-399-honours-research-project/README.md)
-is a source-compared governance scaffold and remains unusable until qualified
-supervision, ethics review, and independent examination actually exist.
+```sh
+python flc.py check morphology-esperanto answer.yml
+```
 
-## Validate the architecture
+Run `python flc.py path` to see the full program. Run `python flc.py --help` for source downloads and other commands.
 
-Run all four structural checks after changing the programme or a course record:
+</details>
+
+## Contribute
+
+A useful bug report includes the lesson, your answer, and the feedback you expected. If another analysis fits the data, show which examples support it. [Open an issue](https://github.com/cemreefe/free-linguistics-curriculum/issues/new) or read the [contribution guide](CONTRIBUTING.md).
+
+For new academic material, document authorship, sources, reuse rights, and verification. See the [reuse policy](docs/REUSE_POLICY.md) and [source record template](SOURCE_RECORD_TEMPLATE.yml).
+
+<details>
+<summary>Curriculum design and validation</summary>
+
+The [program specification](programme.yml) sets a planning target of 3,600 hours. The [architecture review](docs/ARCHITECTURE_REVIEW.md) explains the university comparisons behind that target. The [outcome map](docs/PROGRAMME_OUTCOMES.md) and [assessment map](docs/ASSESSMENT_MAP.md) describe what students would need to demonstrate. See the [audit](docs/PARITY_AUDIT.md) and [delivery plan](docs/DELIVERY_READINESS_PLAN.md) for gaps.
+
+After changing a course record or the program structure, run:
 
 ```sh
 ruby scripts/check-programme.rb
@@ -103,30 +119,12 @@ ruby scripts/check-course-status.rb
 ruby scripts/check-yaml-duplicates.rb
 ```
 
-These checks detect inconsistent credits, levels, module IDs, source-comparison
-counts, parity-gate metadata, incomplete scaffold file sets, duplicate YAML
-keys, and drift between course records and the public completion ledger. Passing
-them does not turn a failed academic gate into a pass.
+These checks catch inconsistent records. They do not establish academic quality.
 
-## Rules of the project
+</details>
 
-- Read [the reuse policy](docs/REUSE_POLICY.md) before importing anything.
-- Record each source using [the source record template](SOURCE_RECORD_TEMPLATE.yml).
-- Publicly visible does not mean openly licensed.
-- Commercial textbook references may be retained, but their contents may not be
-  copied without permission.
-- New academic content requires a named human reviewer with relevant expertise.
-- Contributions must follow [CONTRIBUTING.md](CONTRIBUTING.md).
+## License and attribution
 
-## Independence
+Unless otherwise marked, educational content uses [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Utilities in `scripts/` use the MIT License. External materials retain their own terms. See [LICENSE.md](LICENSE.md).
 
-This project is independent. Attribution to a university or instructor identifies
-a source; it does not imply sponsorship, affiliation, approval, or endorsement.
-University names and logos must not be used as project branding.
-
-## Licence
-
-Except where an item says otherwise, educational content is available under
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Small
-software utilities in `scripts/` are available under the MIT License. See
-[LICENSE.md](LICENSE.md) for details.
+This is an independent project. Naming a university or instructor identifies a source and does not imply endorsement.

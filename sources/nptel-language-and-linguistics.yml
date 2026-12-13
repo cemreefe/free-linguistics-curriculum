@@ -1,0 +1,22 @@
+id: nptel-language-and-linguistics
+title: Introduction to Language and Linguistics
+kind: course
+institution: NPTEL / IIT Kharagpur
+language: en
+url: https://onlinecourses.nptel.ac.in/noc23_hs87/preview
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-101
+- LING-104
+note: Twelve weeks with assignments; explicitly covers IPA transcription and basic syntax
+  trees, so it lines up with the checkers here.
+acquisition:
+  method: manual
+  instructions: 'Open https://onlinecourses.nptel.ac.in/noc23_hs87/preview and follow the
+    platform''s own enrolment or download route.
+
+    These platforms stream rather than publish archives; nothing here is
+
+    redistributed, and free registration may be required.'

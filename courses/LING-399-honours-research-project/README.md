@@ -1,6 +1,11 @@
 # LING-399 Honours Research Project
 
-Status: **source-compared governance scaffold; delivery fails**  
+Open `desk/index.html` and choose **Courses → Honours Research Project**. Complete LING-208 and LING-301 first. Use the supplied WALS records to compare word orders within language families. Submit two reports to your own portfolio, write a 5,000–7,000 word paper and defend your analysis. Export the third-year portfolio from the final section.
+
+This AI-written workbook has not received external academic review. It uses published data only and provides neither supervision nor institutional assessment. The comparison below concerns supervised university research.
+
+## Comparison target
+
 Planning value: **30 UK credits / 15 ECTS-equivalent / 300 hours**  
 Level: **FHEQ Level 6**
 

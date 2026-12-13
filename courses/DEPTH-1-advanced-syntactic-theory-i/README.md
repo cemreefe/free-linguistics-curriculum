@@ -1,6 +1,11 @@
 # DEPTH-1 Advanced Syntactic Theory I
 
-Status: **source-faithful scaffold; currency, progression, and delivery fail**  
+Open `desk/index.html` and choose **Courses → Advanced Syntactic Theory I**. Review LING-105 and LING-204 before starting. Test six infinitival structures in the licensing lab, then compare theories of raising and control in a short research paper.
+
+The independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 6**
 

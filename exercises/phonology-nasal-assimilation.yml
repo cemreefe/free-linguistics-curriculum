@@ -1,0 +1,33 @@
+id: phonology-nasal-assimilation
+title: English nasal place assimilation
+module: LING-103
+skill: phonology
+kind: phonology.rules
+level: introductory
+brief: 'The negative prefix *in-* surfaces with different nasals depending on
+
+  what follows. Write one rule, using alpha notation or place features, that
+
+  covers every case. Listing three rules will work, and the checker will point out
+
+  that you have missed a generalisation.'
+answer_template: "rules:\n  - \"Place assimilation: ...\"\n"
+data:
+- underlying: ɪntɑlərənt
+  surface: ɪntɑlərənt
+  gloss: intolerant
+- underlying: ɪnpɑsəbəl
+  surface: ɪmpɑsəbəl
+  gloss: impossible
+- underlying: ɪnbæləns
+  surface: ɪmbæləns
+  gloss: imbalance
+- underlying: ɪnkəmpliːt
+  surface: ɪŋkəmpliːt
+  gloss: incomplete
+- underlying: ɪndɪsiːt
+  surface: ɪndɪsiːt
+  gloss: indecent
+- underlying: ɪnɡlɔːriəs
+  surface: ɪŋɡlɔːriəs
+  gloss: inglorious

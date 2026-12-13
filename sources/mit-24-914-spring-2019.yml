@@ -1,0 +1,27 @@
+id: mit-24-914-spring-2019
+title: 24.914 Language Variation and Change
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.914'
+term: Spring 2019
+language: en
+url: https://ocw.mit.edu/courses/24-914-language-variation-and-change-spring-2019/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-107
+- LING-206
+note: Sociolinguistic variation and the mechanisms of change, with quantitative method.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-914-language-variation-and-change-spring-2019/24.914-spring-2019.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

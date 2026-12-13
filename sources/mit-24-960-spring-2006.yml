@@ -1,0 +1,26 @@
+id: mit-24-960-spring-2006
+title: 24.960 Syntactic Models
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.960'
+term: Spring 2006
+language: en
+url: https://ocw.mit.edu/courses/24-960-syntactic-models-spring-2006/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- DEPTH-1
+note: 'Compares frameworks: LFG, HPSG, and minimalist syntax side by side.'
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-960-syntactic-models-spring-2006/24.960-spring-2006.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

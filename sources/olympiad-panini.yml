@@ -1,0 +1,21 @@
+id: olympiad-panini
+title: Panini Linguistics Olympiad (India)
+kind: problems
+language: mul
+url: https://ltrc.iiit.ac.in/plo/
+licence:
+  name: © the competition and problem authors; free to use for study, not to republish
+  redistributable: false
+modules:
+- LING-101
+- LING-104
+- LING-301
+note: Indian national olympiad, with a problem set drawing heavily on South Asian languages
+  — a useful corrective to archives centred on Europe.
+acquisition:
+  method: manual
+  instructions: 'Open https://ltrc.iiit.ac.in/plo/ and download the years you want into
+
+    .sources/olympiad-panini/ . Problems come with official solutions; work the
+
+    problem fully before opening one.'

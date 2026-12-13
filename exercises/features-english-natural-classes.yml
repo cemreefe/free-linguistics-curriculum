@@ -1,0 +1,27 @@
+id: features-english-natural-classes
+title: Natural classes in English
+module: LING-103
+skill: features
+kind: features.natural_class
+level: introductory
+brief: 'For each set below, give the smallest feature bundle that picks out
+exactly those segments from the inventory — no more and no fewer.
+One of the sets is a trap: it is not a natural class at all. Answer that one
+with `none`. Being able to tell the difference is the whole point of the
+feature system: a rule can refer to a natural class, and cannot refer to an
+arbitrary list.'
+answer_template: "classes:\n  stops: \"[...]\"\n  nasals: \"[...]\"\n  voiceless fricatives:\n  \"[...]\"\n  coronal obstruents: \"[...]\"\n  tense high vowels: \"[...]\"\n  p and i: \"none\"\n"
+inventory: pbtdkgfvszʃʒθðmnŋlɹjwhiɪeɛæuʊoɔɑʌə
+data:
+- name: stops
+  segments: pbtdkg
+- name: nasals
+  segments: mnŋ
+- name: voiceless fricatives
+  segments: fsʃθ
+- name: coronal obstruents
+  segments: tdszʃʒθð
+- name: tense high vowels
+  segments: iu
+- name: p and i
+  segments: pi

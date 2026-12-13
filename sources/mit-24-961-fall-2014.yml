@@ -1,0 +1,27 @@
+id: mit-24-961-fall-2014
+title: 24.961 Introduction to Phonology (graduate)
+kind: course
+institution: Massachusetts Institute of Technology
+department: Linguistics and Philosophy
+course_code: '24.961'
+term: Fall 2014
+language: en
+url: https://ocw.mit.edu/courses/24-961-introduction-to-phonology-fall-2014/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- LING-103
+- LING-202
+note: Graduate-level introduction; the bridge from rules to constraint-based analysis.
+acquisition:
+  method: archive
+  url: https://ocw.mit.edu/courses/24-961-introduction-to-phonology-fall-2014/24.961-fall-2014.zip
+extract:
+  include:
+  - '**/static_resources/*.pdf'
+  - '**/pages/**/*.html'
+  exclude:
+  - static_shared
+  into: ''

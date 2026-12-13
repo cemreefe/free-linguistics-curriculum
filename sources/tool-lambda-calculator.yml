@@ -1,0 +1,16 @@
+id: tool-lambda-calculator
+title: Lambda Calculator
+kind: tool
+language: en
+url: https://lambdacalculator.com/
+licence:
+  name: see the project's own licence
+  redistributable: false
+modules:
+- LING-205
+- LING-106
+note: Checks semantic composition interactively. Overlaps with this repository's semantics
+  checker; use both — it is good practice to have a second opinion on a derivation.
+acquisition:
+  method: manual
+  instructions: Install from https://lambdacalculator.com/.

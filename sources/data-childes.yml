@@ -1,0 +1,25 @@
+id: data-childes
+title: CHILDES / TalkBank
+kind: dataset
+language: mul
+url: https://childes.talkbank.org/
+licence:
+  name: all rights reserved
+  redistributable: false
+modules:
+- LING-207
+note: The child-language corpus every acquisition paper is built on. Free to use for research
+  and study; registration and per-corpus terms apply, so it is fetched by hand.
+acquisition:
+  method: manual
+  instructions: 'Browse https://childes.talkbank.org/ , accept the terms, and download the
+
+    corpora you need into .sources/data-childes/ . Cite the individual corpus
+
+    contributors, not just CHILDES.'
+extract:
+  include:
+  - '**/*.csv'
+  - '**/*.md'
+  into: ''
+  flatten: false

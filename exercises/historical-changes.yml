@@ -1,0 +1,44 @@
+id: historical-changes
+title: English final-obstruent devoicing
+module: LING-206
+skill: historical
+kind: historical.changes
+level: introductory
+brief: 'English has lost most of its inflectional morphology, but traces of
+final-obstruent devoicing are still visible. Underlyingly English has a
+voiced plural suffix; after a voiceless stem-final it surfaces as [s]; after
+a voiced one as [z]; and an epenthetic [ɪ] appears after sibilants.
+
+Apply the two rules — devoicing and epenthesis — to the data. The checker
+will tell you which ordering is forced by the data.
+'
+language: English
+data:
+- gloss: "cat (pl.)"
+  proto: "kætz"
+  reflexes: {English: "kæts"}
+- gloss: "dog (pl.)"
+  proto: "dɔɡz"
+  reflexes: {English: "dɔɡz"}
+- gloss: "bush (pl.)"
+  proto: "bʊʃz"
+  reflexes: {English: "bʊʃɪz"}
+- gloss: "bus (pl.)"
+  proto: "bʌsz"
+  reflexes: {English: "bʌsɪz"}
+- gloss: "kid (pl.)"
+  proto: "kɪdz"
+  reflexes: {English: "kɪdz"}
+- gloss: "judge (pl.)"
+  proto: "dʒʌdʒz"
+  reflexes: {English: "dʒʌdʒɪz"}
+- gloss: "book (pl.)"
+  proto: "bʊkz"
+  reflexes: {English: "bʊks"}
+- gloss: "boy (pl.)"
+  proto: "bɔjz"
+  reflexes: {English: "bɔjz"}
+- gloss: "myth (pl.)"
+  proto: "mɪθz"
+  reflexes: {English: "mɪθs"}
+answer_template: "changes:\n  - \"...\"\n  - \"...\"\n"

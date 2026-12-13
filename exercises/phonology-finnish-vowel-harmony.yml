@@ -1,0 +1,57 @@
+id: phonology-finnish-vowel-harmony
+title: Finnish vowel harmony
+module: LING-103
+skill: phonology
+kind: phonology.rules
+level: intermediate
+brief: 'Finnish suffix vowels agree in backness with the vowels of the stem.
+
+  The partitive suffix appears as -ɑ or -æ, the inessive as -ssɑ or -ssæ.
+
+
+  Rather than listing two suffixes, posit **one** underlying suffix containing an
+
+  *archiphoneme*: a vowel underspecified for backness, which the harmony rule
+
+  fills in. The symbol /A/ is declared for you below as a low unrounded vowel with
+
+  no value for backness.
+
+
+  To refer to the same variable value on both sides of a rule, use alpha notation:
+
+  `[alpha back]` in the environment binds the variable, and `[alpha back]` in the
+
+  change uses it. Write `-alpha back` for the opposite value.'
+answer_template: "rules:\n  - \"Harmony: A -> [alpha back, -alpha front] / ... _\"\n"
+symbols:
+  A:
+    base: ɑ
+    features:
+      back: 0
+      front: 0
+data:
+- underlying: tɑloA
+  surface: tɑloɑ
+  gloss: house-PART
+- underlying: kylæA
+  surface: kylææ
+  gloss: village-PART
+- underlying: pøytæA
+  surface: pøytææ
+  gloss: table-PART
+- underlying: kɑtuA
+  surface: kɑtuɑ
+  gloss: street-PART
+- underlying: tɑlossA
+  surface: tɑlossɑ
+  gloss: house-INE
+- underlying: kylæssA
+  surface: kylæssæ
+  gloss: village-INE
+- underlying: pøytæssA
+  surface: pøytæssæ
+  gloss: table-INE
+- underlying: kɑtussA
+  surface: kɑtussɑ
+  gloss: street-INE

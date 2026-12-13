@@ -1,0 +1,21 @@
+id: sign-corpus-ngt
+title: Corpus NGT (Sign Language of the Netherlands)
+kind: dataset
+language: sgn
+url: https://www.ru.nl/corpusngtuk/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- BREADTH-1
+note: 'The first open-access sign language corpus: video dialogues between native NGT signers
+  with ELAN annotation. Openly licensed, which almost no signed-language video corpus is.'
+acquisition:
+  method: manual
+  instructions: 'Open https://www.ru.nl/corpusngtuk/ , accept the terms, and download into
+    .sources/sign-corpus-ngt/ .
+
+    Signed-language video carries identifiable images of real people:
+
+    treat consent and re-use terms as binding, not as boilerplate.'

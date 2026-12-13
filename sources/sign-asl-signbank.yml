@@ -1,0 +1,21 @@
+id: sign-asl-signbank
+title: ASL Signbank
+kind: dataset
+language: sgn
+url: https://aslsignbank.com/
+licence:
+  name: CC BY-NC-SA 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  redistributable: true
+modules:
+- BREADTH-1
+note: ID-glossed ASL lexicon designed for ELAN annotation. Use it with ELAN to do real signed-language
+  annotation rather than reading about it.
+acquisition:
+  method: manual
+  instructions: 'Open https://aslsignbank.com/ , accept the terms, and download into .sources/sign-asl-signbank/
+    .
+
+    Signed-language video carries identifiable images of real people:
+
+    treat consent and re-use terms as binding, not as boilerplate.'

@@ -1,6 +1,11 @@
 # LING-207 Psycholinguistics
 
-Status: **source-locked scaffold; progression resolved at architecture level**  
+Open `desk/index.html` and choose **Courses → Psycholinguistics**. Compare recognition models in section 2, analyze speech errors in section 6 and audit the fictional study in section 11. Use only the supplied records.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 5**
 

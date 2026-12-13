@@ -1,0 +1,21 @@
+id: olympiad-uklo
+title: UK Linguistics Olympiad
+kind: problems
+language: mul
+url: https://www.uklo.org/past-exam-papers/
+licence:
+  name: © the competition and problem authors; free to use for study, not to republish
+  redistributable: false
+modules:
+- LING-101
+- LING-104
+note: Four difficulty levels from Breakthrough to Advanced, all with answer schemes. Start
+  here if the IOL problems look impossible.
+acquisition:
+  method: manual
+  instructions: 'Open https://www.uklo.org/past-exam-papers/ and download the years you want
+    into
+
+    .sources/olympiad-uklo/ . Problems come with official solutions; work the
+
+    problem fully before opening one.'

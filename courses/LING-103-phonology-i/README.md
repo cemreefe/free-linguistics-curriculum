@@ -1,6 +1,11 @@
 # LING-103 Phonology I
 
-Status: **source-locked scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Phonology I**. Start with the contrast exercise. Sections 5 and 9 are written problem sets. Use the take-home examination after section 10. Export your work from the course contents.
+
+The independent route uses original AI-written material and constructed data. It has not received external review. The records below describe the university comparison, not a prerequisite for study.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 4**
 

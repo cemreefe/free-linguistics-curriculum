@@ -1,0 +1,52 @@
+id: phonology-german-final-devoicing
+title: German final devoicing
+module: LING-103
+skill: phonology
+kind: phonology.rules
+level: introductory
+brief: 'German words like *Tag* ''day'' and *Tage* ''days'' differ in the voicing of
+
+  their final consonant, but a native speaker treats them as containing the same
+
+  stem. Posit underlying forms and write the rule that relates them.
+
+
+  Write a single rule. Use a feature bundle rather than listing segments: an
+
+  analysis that says `g -> k`, `d -> t`, `b -> p` as three separate rules has
+
+  missed the generalisation, and the checker will tell you so by reporting rules
+
+  that could be merged away.'
+answer_template: "rules:\n  - \"Final devoicing: ... -> ... / ... _ ...\"\n"
+data:
+- underlying: taːɡ
+  surface: taːk
+  gloss: day
+- underlying: taːɡə
+  surface: taːɡə
+  gloss: days
+- underlying: bʊnd
+  surface: bʊnt
+  gloss: league
+- underlying: bʊndə
+  surface: bʊndə
+  gloss: leagues
+- underlying: ʁaːd
+  surface: ʁaːt
+  gloss: wheel
+- underlying: ʁɛːdɐ
+  surface: ʁɛːdɐ
+  gloss: wheels
+- underlying: liːb
+  surface: liːp
+  gloss: dear
+- underlying: liːbə
+  surface: liːbə
+  gloss: dear (inflected)
+- underlying: kɪnd
+  surface: kɪnt
+  gloss: child
+- underlying: kɪndɐ
+  surface: kɪndɐ
+  gloss: children

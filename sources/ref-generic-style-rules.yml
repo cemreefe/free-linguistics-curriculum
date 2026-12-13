@@ -1,0 +1,24 @@
+id: ref-generic-style-rules
+title: Generic Style Rules for Linguistics
+kind: reference
+authors:
+- Martin Haspelmath
+language: en
+url: https://www.eva.mpg.de/fileadmin/content_files/linguistics/pdf/GenericStyleRules.pdf
+licence:
+  name: free to read, no open licence stated
+  redistributable: false
+modules:
+- LING-108
+- LING-399
+note: The conventions the field actually writes to, in a form short enough to read in one
+  sitting. Read it before writing anything you intend anyone else to read.
+acquisition:
+  method: files
+  files:
+  - url: https://www.eva.mpg.de/fileadmin/content_files/linguistics/pdf/GenericStyleRules.pdf
+    as: generic-style-rules.pdf
+extract:
+  include:
+  - '*.pdf'
+  into: ''
