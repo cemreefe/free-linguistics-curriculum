@@ -1,42 +1,30 @@
 # Free Linguistics Curriculum
 
-A free curriculum for independent study in linguistics, organized around undergraduate courses and research methods. Its central aim is to teach students to analyze unfamiliar language data and defend their conclusions in writing.
+Study linguistics from your first analysis of a sentence to an independent research paper. All 23 courses run offline in a browser. No account, software installation, paid textbook or AI service is required.
 
-[First course](courses/LING-101-foundations/README.md) · [Program of study](docs/CURRICULUM.md) · [Module availability](docs/COURSE_STATUS.md)
+**[Download the curriculum](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/rebuild/verifiable-curriculum.zip)** · [First year](#first-year) · [Second year](#second-year) · [Third year](#third-year)
 
-## Program of study
+## Start here
 
-The [curriculum plan](programme.yml) covers 23 modules across three levels. The [learning outcomes](docs/PROGRAMME_OUTCOMES.md) describe what students should be able to demonstrate.
+Extract the ZIP and open `desk/index.html`. Start with **Evidence and explanation** in Foundations. No prior study of linguistics is necessary. Use **Courses** to move between workbooks.
 
-- Foundations: speech sounds, word and sentence structure, meaning, language in society, and academic writing.
-- Intermediate study: experimental phonetics, linguistic theory, language change, psycholinguistics, statistics, and research design.
-- Advanced study: typology, corpus analysis, syntax, signed languages, field methods, and an independent research project.
+Consider *The key to the cabinets is missing*. Why does the verb agree with *key* rather than the closer noun *cabinets*? In the first chapter, you compare explanations and design a sentence that makes them predict different results. Later, you use the same method to test claims about unfamiliar languages.
 
-All 23 modules have offline workbooks. The independent project uses published data. Fieldwork and research with participants require supervision and ethics review outside this curriculum. No module has completed external academic review. The project awards no degree or credit.
+![The offline study desk for Foundations of Linguistics](docs/study-desk.png)
 
-## Begin with LING-101
+## How to study
 
-[Foundations of Linguistics](courses/LING-101-foundations/README.md) follows Norvin Richards’s [MIT Introduction to Linguistics, Spring 2022](https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/). Start with the introductory lecture, then study the three lectures on morphology. No prior study of linguistics is necessary.
+Write your analysis before opening a model answer. Identify the evidence for each step, then find a case your explanation might get wrong. After comparing answers, revise the weakest step. A week later, try the problem again without your notes.
 
-For the first written analysis, use the supplied Iñupiaq data in Problem Set 1. Follow the [independent study guide](courses/LING-101-foundations/guides/self-check-guide.md) to identify the parts you can attempt without a language consultant. Set out your proposed morphemes, cite the forms that support each boundary, and test whether your rules reproduce the data. Record any exceptions.
+Each course ends with a substantial assignment or examination. Keep your first and revised drafts. The final sections of LING-108, LING-208 and LING-399 export a year's writing at a time. **Export regularly.** Drafts stay in the current browser and may disappear if you clear storage, move the folder or switch browsers. Download lab tables separately.
 
-The [problem bank](problem-bank/README.md) lists further exercises with published solutions. Compare the evidence used in each solution with your own, even when the answers agree.
+The workbooks are original AI-written instruction without external academic review. They do not award credit, reproduce a verified university workload or provide independent grading. Field methods use fictional records. The research project uses published data. Neither route authorizes work with participants or replaces supervision.
 
-## Offline study: LING-101
+## First year
 
-[Download the repository](https://github.com/cemreefe/free-linguistics-curriculum/archive/refs/heads/rebuild/verifiable-curriculum.zip), extract it, and open `desk/index.html` in a browser. The workbook requires no account, server, or AI service.
+[Foundations of Linguistics](courses/LING-101-foundations/README.md) introduces the field in 13 chapters and a six-problem examination. The [schedule](courses/LING-101-foundations/schedule.md) pairs each chapter with optional MIT lectures.
 
-The workbook covers the topics of all 26 lectures in 13 chapters. It starts with agreement and word structure. Later chapters cover sound, syntax, meaning, variation, change, transmission, acquisition and signed languages. Use the [schedule](courses/LING-101-foundations/schedule.md) to pair readings with lectures.
-
-Write your analysis before opening each model answer. The final examination includes six problems, a scoring guide and a revision assignment. Choose **Download written work** on the examination page to keep a copy of your responses. This shorter independent route does not reproduce the full university workload or provide instructor feedback.
-
-The workbook and some self-check guides are AI-written materials without external academic review. They are separate from the university materials. Your browser stores drafts and exercise progress locally. Clearing site data removes them.
-
-[Preview the workbook](docs/study-desk.png)
-
-## Continue studying
-
-Select **Courses** in the same browser window. [Phonetics and Transcription](courses/LING-102-phonetics-transcription/README.md) includes ten independent readings, a waveform exercise and a final practical. The original university materials remain separate.
+[Phonetics and Transcription](courses/LING-102-phonetics-transcription/README.md) includes ten independent readings, a waveform exercise and a final practical. The original university materials remain separate.
 
 [Phonology I](courses/LING-103-phonology-i/README.md) asks you to infer sound patterns and defend them against competing explanations. Check individual derivations in the browser, then write two problem sets and a take-home examination.
 
@@ -49,6 +37,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 [Language in Society](courses/LING-107-language-society-discourse-power/README.md) uses fictional service records to examine how language affects institutional decisions. Compare speaker rates, analyze a conversation and write a research paper without collecting personal data.
 
 [Core Issues and Academic Practice](courses/LING-108-core-issues-academic-practice/README.md) closes the first year with a critique, a defense and a paper on language learning. Use the final section to review your writing across all eight courses and export it as a text file. Only responses saved in this browser are available.
+
+## Second year
 
 [Acoustic and Experimental Phonetics](courses/LING-201-acoustic-experimental-phonetics/README.md) begins the second year. Measure a spectrum in the browser, analyze how listeners use competing cues and test whether a claim about aspiration survives a change in measurement method.
 
@@ -65,6 +55,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 [Psycholinguistics](courses/LING-207-psycholinguistics-acquisition-processing/README.md) uses a word recognition lab, speech errors and fictional learning records to test explanations of comprehension, production and acquisition.
 
 [Research Methods and Statistics](courses/LING-208-research-methods-statistics/README.md) closes the second year. Audit a dataset, run an exact randomization test, code interview extracts and defend a research proposal. The final section lets you export your saved writing from all eight second-year courses.
+
+## Third year
 
 [Linguistic Typology and Diversity](courses/LING-301-linguistic-typology-diversity/README.md) begins the third year. Test a word-order claim against 1,582 published language records from the World Atlas of Language Structures. Compare results by region and language family, then defend your own grammar profile.
 
