@@ -60,6 +60,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Formal Semantics](courses/LING-205-formal-semantics/README.md) teaches you to calculate truth conditions, search for counterexamples to an inference and explain how beliefs, questions and context affect interpretation.
 
+[Historical Linguistics and Language Change](courses/LING-206-historical-linguistics-language-change/README.md) teaches you to reconstruct earlier forms, test the order of sound changes and distinguish shared ancestry from contact.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

@@ -1,6 +1,11 @@
 # LING-206 Historical Linguistics and Language Change
 
-Status: **source-locked scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Historical Linguistics and Language Change**. Test rule order in section 2 and keep your reconstruction from section 5 for the subgroup analysis. The final dossier uses a separate language family.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 5**
 

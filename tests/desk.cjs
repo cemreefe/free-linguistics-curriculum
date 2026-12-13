@@ -127,7 +127,8 @@ const { resolve } = require('node:path');
         ['LING-202',['2','2']],
         ['LING-203',['mira-n sol-tu','T']],
         ['LING-204',['3','1','1','x']],
-        ['LING-205',['2','y','6']]
+        ['LING-205',['2','y','6']],
+        ['LING-206',['45','luta','40']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -146,6 +147,14 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-206/chronology') {
+            const lab = page.locator('#chronologyLab');
+            assert.match(await lab.innerText(), /All six predictions match/);
+            await lab.getByLabel('First change').selectOption('Final vowel loss');
+            assert.match(await lab.innerText(), /Mismatches: pati, lati/);
+            await lab.getByLabel('First change').selectOption('Intervocalic voicing');
+            assert.match(await lab.innerText(), /padi/);
           }
           if (route === '#LING-205/inference') {
             const lab = page.locator('#entailmentLab');
