@@ -119,7 +119,8 @@ const { resolve } = require('node:path');
       for (const [course,forms] of [
         ['LING-103',['saʃi','ʃiʃi','ʃiʃ','sesi','a.kra','ap.ra']],
         ['LING-104',['dom-et-o-j-n','gözü','gözleri','ilianguka','taomir','ra']],
-        ['LING-105',['on a shelf','3','written','have']]
+        ['LING-105',['on a shelf','3','written','have']],
+        ['LING-106',['TF','2','A']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -154,6 +155,15 @@ const { resolve } = require('node:path');
             assert.match(await page.innerText('#treeResult'), /Valid VP/);
             await page.click('#resetTree');
             assert.equal(await page.inputValue('#brackets'),original);
+          }
+          if (route === '#LING-106/quantifiers') {
+            const lab = page.locator('#scopeLab');
+            const result = lab.locator('[role=status]');
+            assert.match(await result.innerText(),/first: true.*first: false/);
+            await lab.getByLabel('Reviewer 3 read paper A').check();
+            assert.match(await result.innerText(),/first: true.*first: true/);
+            await lab.locator('button').click();
+            assert.match(await result.innerText(),/first: false.*first: false/);
           }
           await page.fill('#response',route);
           await page.click('article details summary');
