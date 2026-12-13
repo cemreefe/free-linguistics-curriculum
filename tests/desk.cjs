@@ -133,7 +133,8 @@ const { resolve } = require('node:path');
         ['LING-208',['64','6','4']],
         ['LING-301',['9','lina-n toma mir-ta','600']],
         ['LING-302',['3','2','34']],
-        ['BREADTH-1',['4','450','2']]
+        ['BREADTH-1',['4','450','2']],
+        ['BREADTH-2',['1','4200','sali baku miru']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -152,6 +153,22 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#BREADTH-2/alignment') {
+            const lab = page.locator('#transcriptLab');
+            const button = lab.getByRole('button',{name:'Export timing table'});
+            assert(await button.isDisabled());
+            for (const [label,value] of [['N2 end','2700'],['N3 start','2800'],['N4 end','6100']]) {
+              await lab.locator('summary').filter({hasText:label.slice(0,2)}).click();
+              await lab.getByLabel(label).fill(value);
+            }
+            assert.match(await lab.innerText(),/5700 ms annotated; 500 ms unassigned/);
+            const pending = page.waitForEvent('download');
+            await button.click();
+            const table = require('node:fs').readFileSync(await (await pending).path(),'utf8');
+            assert(table.includes('N3\t2800\t4200\tpaku rima'));
+            await lab.getByLabel('N3 start').fill('');
+            assert(await button.isDisabled());
           }
           if (route === '#BREADTH-1/tiers') {
             const lab = page.locator('#tierLab');

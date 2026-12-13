@@ -72,6 +72,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Linguistics of Sign Languages](courses/BREADTH-1-linguistics-of-sign-languages/README.md) examines signing space, depiction and interaction. Use a timing diagram to inspect simultaneous activity and compare published classifications of question particles and irregular negatives.
 
+[Language Documentation and Field Methods](courses/BREADTH-2-language-documentation-field-methods/README.md) uses a fictional archive. Repair a timed transcript, link dictionary entries to evidence and prepare a reading edition that respects changing permissions.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.
