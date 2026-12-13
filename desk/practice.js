@@ -176,11 +176,11 @@ Rate each dimension from zero to four: an explicit syntactic contrast, reproduci
 };
 
 function yearPortfolio(year = 1) {
-  const name = year === 1 ? 'First-year' : 'Second-year';
+  const name = ['First-year','Second-year','Third-year'][year-1];
   return {
     html:`<figure><figcaption>${name} writing portfolio</figcaption><div id="yearDrafts"></div><button class="secondary" id="yearExport">Export ${name.toLowerCase()} writing</button></figure>`,
     start(root) {
-      const books = modules.filter(m=>m.id.startsWith('LING-'+year+'0'));
+      const books = modules.filter(m=>year === 3 ? /^(LING-3|BREADTH-|DEPTH-)/.test(m.id) : m.id.startsWith('LING-'+year+'0'));
       const entries = () => {
         const work = books.map(m=>[m.id,moduleText(m)]);
         if (year === 1) work.unshift(['LING-101',foundationsText()]);

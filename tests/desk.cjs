@@ -136,7 +136,8 @@ const { resolve } = require('node:path');
         ['BREADTH-1',['4','450','2']],
         ['BREADTH-2',['1','4200','sali baku miru']],
         ['DEPTH-1',['2','2']],
-        ['DEPTH-2',['0','2']]
+        ['DEPTH-2',['0','2']],
+        ['LING-399',['2','0','601']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -155,6 +156,21 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-399/families') {
+            const lab = page.locator('#familyProject');
+            const result = lab.getByRole('status');
+            assert.match(await result.innerText(),/981 binary records. 19 matched families, 601 languages.*family mean 56.19/);
+            const pending = page.waitForEvent('download');
+            await lab.getByRole('button').click();
+            const table = require('node:fs').readFileSync(await (await pending).path(),'utf8');
+            assert.equal(table.split('\tYes\t').length-1,19);
+            await lab.locator('select').nth(1).selectOption('2');
+            assert.match(await result.innerText(),/12 matched families, 568 languages.*family mean 66.83/);
+            await lab.locator('select').first().selectOption('Africa');
+            await lab.locator('select').nth(1).selectOption('5');
+            assert.match(await result.innerText(),/53 languages.*family mean 78.57/);
+            assert((await lab.innerText()).includes('Undefined'));
           }
           if (route === '#DEPTH-2/transfer') {
             const lab = page.locator('#phaseSearch');
@@ -387,6 +403,15 @@ const { resolve } = require('node:path');
             await lab.getByLabel('A',{exact:true}).check();
           }
           await page.fill('#response',route);
+          if (route === '#LING-399/defense') {
+            assert.equal(await page.locator('#yearDrafts details').count(),7);
+            const pending = page.waitForEvent('download');
+            await page.click('#yearExport');
+            const year = require('node:fs').readFileSync(await (await pending).path(),'utf8');
+            for (const id of ['LING-301','LING-302','BREADTH-1','BREADTH-2','DEPTH-1','DEPTH-2','LING-399']) assert(year.includes('#'+id+'/'));
+            assert(!year.includes('#LING-20') && !year.includes('#LING-10'));
+            assert(year.includes(route));
+          }
           if (route === '#LING-208/proposal') {
             assert.equal(await page.locator('#yearDrafts details').count(),8);
             const pending = page.waitForEvent('download');

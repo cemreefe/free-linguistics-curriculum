@@ -10,9 +10,9 @@ The [curriculum plan](programme.yml) covers 23 modules across three levels. The 
 
 - Foundations: speech sounds, word and sentence structure, meaning, language in society, and academic writing.
 - Intermediate study: experimental phonetics, linguistic theory, language change, psycholinguistics, statistics, and research design.
-- Advanced study: typology, corpus analysis, syntax, signed languages, field methods, and a supervised research project.
+- Advanced study: typology, corpus analysis, syntax, signed languages, field methods, and an independent research project.
 
-The plan is more extensive than the material currently available for independent study. No module has completed academic review. The project awards no degree or credit. Fieldwork and independent research require supervision and ethics review that this repository cannot provide.
+All 23 modules have offline workbooks. The independent project uses published data. Fieldwork and research with participants require supervision and ethics review outside this curriculum. No module has completed external academic review. The project awards no degree or credit.
 
 ## Begin with LING-101
 
@@ -77,6 +77,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 [Advanced Syntactic Theory I](courses/DEPTH-1-advanced-syntactic-theory-i/README.md) compares accounts of binding, agreement and argument structure. Test how a subject receives Case and defend an analysis of raising and control in an unfamiliar language.
 
 [Advanced Syntactic Theory II](courses/DEPTH-2-advanced-syntactic-theory-ii/README.md) asks when a question phrase can cross a clause boundary. Trace competing derivations and write a referee report on a fictional research note.
+
+[Honours Research Project](courses/LING-399-honours-research-project/README.md) asks whether a word-order association holds within language families. Write two reports, a 5,000–7,000 word paper and a defense. Export your final-year portfolio from the last section.
 
 ## Optional: practice in the terminal
 
