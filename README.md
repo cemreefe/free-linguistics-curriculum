@@ -48,6 +48,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Language in Society](courses/LING-107-language-society-discourse-power/README.md) uses fictional service records to examine how language affects institutional decisions. Compare speaker rates, analyze a conversation and write a research paper without collecting personal data.
 
+[Core Issues and Academic Practice](courses/LING-108-core-issues-academic-practice/README.md) closes the first year with a critique, a defense and a paper on language learning. Use the final section to review your writing across all eight courses and export it as a text file. Only responses saved in this browser are available.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

@@ -24,10 +24,13 @@ function examination() {
 }
 
 function exportWork() {
+  downloadText('LING-101',foundationsText());
+}
+
+function foundationsText() {
   const entries = [['Evidence and explanation',state.analysis],['Morphology',state.draft],['Revision',state.revision],
     ...chapters.map(c => [c.title,state[c.id]]), ...exam.map(([title],i) => ['Exam: '+title,state['exam'+i]]), ['Final revision',state.essay]];
-  const text = entries.filter(([,v])=>v).map(([t,v])=>`${t}\n\n${v}`).join('\n\n');
-  downloadText('LING-101',text);
+  return entries.filter(([,v])=>v).map(([t,v])=>`${t}\n\n${v}`).join('\n\n');
 }
 
 function downloadText(id,text) {

@@ -121,7 +121,8 @@ const { resolve } = require('node:path');
         ['LING-104',['dom-et-o-j-n','gözü','gözleri','ilianguka','taomir','ra']],
         ['LING-105',['on a shelf','3','written','have']],
         ['LING-106',['TF','2','A']],
-        ['LING-107',['3','1','50']]
+        ['LING-107',['3','1','50']],
+        ['LING-108',['65','3','45']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -177,7 +178,16 @@ const { resolve } = require('node:path');
             await lab.getByLabel('A',{exact:true}).check();
           }
           await page.fill('#response',route);
-          await page.click('article details summary');
+          if (route === '#LING-108/paper') {
+            assert.equal(await page.locator('#yearDrafts details').count(),8);
+            const pending = page.waitForEvent('download');
+            await page.click('#yearExport');
+            const year = require('node:fs').readFileSync(await (await pending).path(),'utf8');
+            assert(year.includes('The head is route.') && year.includes('Phonetics 5'));
+            for (let n=3;n<=8;n++) assert(year.includes('#LING-10'+n+'/'));
+            assert(year.includes(route));
+          }
+          await page.click('article > details summary');
           await fit();
           await page.click('article a.action');
         }

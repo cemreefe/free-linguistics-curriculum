@@ -1,5 +1,9 @@
 // Native courses share the reader and the learner's local writing portfolio.
-const modules = [phoneticsModule, phonologyModule, morphologyModule, syntaxModule, meaningModule, societyModule];
+const modules = [phoneticsModule, phonologyModule, morphologyModule, syntaxModule, meaningModule, societyModule, academicModule];
+function moduleText(m) {
+  const notes = state.modules?.[m.id]?.notes || {};
+  return m.units.filter(u=>notes[u.id]?.trim()).map(u=>u.title+'\n\n'+notes[u.id]).join('\n\n');
+}
 function courseList() {
   main.innerHTML = `<article><div class="stamp">Independent study</div><h1>Course directory</h1>
     <p>Start with Foundations. Each course includes a written assessment. Save your work before changing browsers.</p>
@@ -19,8 +23,7 @@ function moduleView(m, part) {
       <h2>Reading and evidence</h2>${m.sources}<p><button class="action" id="portfolio">Export written work</button></p>
       <a href="#courses">All courses</a></article>`;
     main.querySelector('#portfolio').onclick = () => {
-      const text = m.units.map(u=>`${u.title}\n\n${book.notes[u.id] || ''}`).join('\n\n');
-      downloadText(m.id,text);
+      downloadText(m.id,moduleText(m));
     };
     return;
   }
