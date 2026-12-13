@@ -1,6 +1,11 @@
 # LING-104 Morphology I
 
-Status: **source-faithful scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Morphology I**. Work through the ten sections and design your own morphology problem with instructor notes. Use the course contents to export your work.
+
+The workbook includes original AI-written exercises without external review. It distinguishes named-language examples from constructed data. It does not reproduce the UCSC course files.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 4**
 

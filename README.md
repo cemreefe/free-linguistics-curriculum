@@ -40,6 +40,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Phonology I](courses/LING-103-phonology-i/README.md) asks you to infer sound patterns and defend them against competing explanations. Check individual derivations in the browser, then write two problem sets and a take-home examination.
 
+[Morphology I](courses/LING-104-morphology-i/README.md) examines how words express grammatical relationships. Analyze agreement, case and pronouns. For the final project, design a problem and write the instructor’s solution.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.
