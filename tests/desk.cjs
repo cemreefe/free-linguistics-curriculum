@@ -128,7 +128,8 @@ const { resolve } = require('node:path');
         ['LING-203',['mira-n sol-tu','T']],
         ['LING-204',['3','1','1','x']],
         ['LING-205',['2','y','6']],
-        ['LING-206',['45','luta','40']]
+        ['LING-206',['45','luta','40']],
+        ['LING-207',['210','60','30']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -147,6 +148,18 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-207/cohort') {
+            const lab = page.locator('#cohortLab');
+            assert.match(await lab.innerText(), /73.2%/);
+            await lab.getByLabel('Segments heard').selectOption('3');
+            assert.match(await lab.innerText(), /95.1%/);
+            await lab.getByLabel('Input').selectOption('pam');
+            assert.match(await lab.innerText(), /No strict candidate remains/);
+            await lab.getByLabel('Input').selectOption('bat');
+            assert.match(await lab.innerText(), /34.9%/);
+            await lab.getByLabel('Starting weights').selectOption('Equal');
+            assert.match(await lab.innerText(), /1.210/);
           }
           if (route === '#LING-206/chronology') {
             const lab = page.locator('#chronologyLab');

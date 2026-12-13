@@ -62,6 +62,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Historical Linguistics and Language Change](courses/LING-206-historical-linguistics-language-change/README.md) teaches you to reconstruct earlier forms, test the order of sound changes and distinguish shared ancestry from contact.
 
+[Psycholinguistics](courses/LING-207-psycholinguistics-acquisition-processing/README.md) uses a word recognition lab, speech errors and fictional learning records to test explanations of comprehension, production and acquisition.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.
