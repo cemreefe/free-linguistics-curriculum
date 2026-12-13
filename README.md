@@ -58,6 +58,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Syntax II](courses/LING-204-syntax-ii/README.md) investigates why some questions can reach across several clauses while others cannot. Test a movement rule, analyze acceptability ratings and compare two explanations of quantifier scope.
 
+[Formal Semantics](courses/LING-205-formal-semantics/README.md) teaches you to calculate truth conditions, search for counterexamples to an inference and explain how beliefs, questions and context affect interpretation.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.

@@ -1,6 +1,11 @@
 # LING-205 Formal Semantics
 
-Status: **source-locked scaffold; not delivery-ready**  
+Open `desk/index.html` and choose **Courses → Formal Semantics**. Start with the model in section 1 and keep its sets for the first six sections. Use the countermodel search in section 5 to test your proofs before the final examination.
+
+This independent AI-written workbook has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 5**
 

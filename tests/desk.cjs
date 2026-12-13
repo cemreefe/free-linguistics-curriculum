@@ -126,7 +126,8 @@ const { resolve } = require('node:path');
         ['LING-201',['400','425','-35']],
         ['LING-202',['2','2']],
         ['LING-203',['mira-n sol-tu','T']],
-        ['LING-204',['3','1','1','x']]
+        ['LING-204',['3','1','1','x']],
+        ['LING-205',['2','y','6']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -145,6 +146,21 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-205/inference') {
+            const lab = page.locator('#entailmentLab');
+            const result = () => lab.locator('p').innerText();
+            assert.match(await result(), /Premise true/);
+            await lab.getByLabel('Direction').selectOption('Downward');
+            assert.match(await result(), /^0 countermodels in 216 triples/);
+            await lab.getByLabel('Position').selectOption('Scope');
+            assert.match(await result(), /Premise true/);
+            await lab.getByLabel('Direction').selectOption('Upward');
+            await lab.getByLabel('Determiner').selectOption('Exactly one');
+            await lab.getByLabel('Individuals').selectOption('1');
+            assert.match(await result(), /^0 countermodels in 6 triples/);
+            await lab.getByLabel('Individuals').selectOption('2');
+            assert.match(await result(), /^2 countermodels in 36 triples/);
           }
           if (route === '#LING-204/cycle') {
             const lab = page.locator('#boundaryLab');
