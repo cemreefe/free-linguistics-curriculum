@@ -1,6 +1,11 @@
 # LING-105 Syntax I
 
-Status: **source-locked scaffold; not delivery-ready**  
+Open `desk/index.html` and select **Courses → Syntax I**. Section 3 includes a tree editor. Sections 5 and 11 contain the two written assessments. Export your work from the course contents.
+
+This AI-written workbook uses an independent teaching order and original examples. It has not received external academic review. The records below describe the university comparison.
+
+## Comparison target
+
 Planning value: **15 UK credits / 7.5 ECTS-equivalent / 150 hours**  
 Level: **FHEQ Level 4**
 

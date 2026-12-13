@@ -118,7 +118,8 @@ const { resolve } = require('node:path');
       assert(!notes.includes('The head is route.'));
       for (const [course,forms] of [
         ['LING-103',['saʃi','ʃiʃi','ʃiʃ','sesi','a.kra','ap.ra']],
-        ['LING-104',['dom-et-o-j-n','gözü','gözleri','ilianguka','taomir','ra']]
+        ['LING-104',['dom-et-o-j-n','gözü','gözleri','ilianguka','taomir','ra']],
+        ['LING-105',['on a shelf','3','written','have']]
       ]) {
         await page.click('nav a[href="#courses"]');
         await page.click('a[href="#'+course+'"]');
@@ -137,6 +138,22 @@ const { resolve } = require('node:path');
             await form.locator('input').fill(forms.shift());
             await form.locator('button').click();
             assert.match(await form.locator('[role=status]').innerText(),/^Correct/);
+          }
+          if (route === '#LING-105/trees') {
+            assert.match(await page.innerText('#treeResult'), /Valid NP/);
+            const original = await page.inputValue('#brackets');
+            const vp = '[S [NP [D the] [N dogs]] [VP [VP [V chased] [NP [D a] [N cat]]] [PP [P in] [NP [D the] [N yard]]]]]';
+            for (const invalid of [original.slice(0,-1),vp+' ]',vp.replace('dogs','cat'),vp.replace('VP','PP')]) {
+              await page.fill('#brackets',invalid);
+              await page.click('#drawTree');
+              assert.doesNotMatch(await page.innerText('#treeResult'), /Valid/);
+              assert.equal(await page.locator('.phraseTree').count(),0);
+            }
+            await page.fill('#brackets',vp);
+            await page.click('#drawTree');
+            assert.match(await page.innerText('#treeResult'), /Valid VP/);
+            await page.click('#resetTree');
+            assert.equal(await page.inputValue('#brackets'),original);
           }
           await page.fill('#response',route);
           await page.click('article details summary');

@@ -42,6 +42,8 @@ Select **Courses** in the same browser window. [Phonetics and Transcription](cou
 
 [Morphology I](courses/LING-104-morphology-i/README.md) examines how words express grammatical relationships. Analyze agreement, case and pronouns. For the final project, design a problem and write the instructor’s solution.
 
+[Syntax I](courses/LING-105-syntax-i/README.md) includes an offline tree editor. Compare two structures for the same sentence, build a small grammar and test its predictions about questions.
+
 ## Optional: practice in the terminal
 
 The command-line tool offers 17 additional exercises. For example, you can analyze Esperanto word structure or check an IPA transcription. These exercises and their progress records are separate from the browser lessons.
